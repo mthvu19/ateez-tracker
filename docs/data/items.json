@@ -1,6 +1,28 @@
 {
- "updated": "2026-11-28T22:17:01Z",
+ "updated": "2026-11-28T23:17:00Z",
  "items": [
+  {
+   "id": "news:gamesradarmarvelrivalsateezcollabputsdoomsdayontheplaylist",
+   "source": "news",
+   "platform": "News",
+   "account": "Digg",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBnSl9aUjh6aGUwWlBic1RpbEVwc3JRZ0Q2UFlKZF91VDBEV3BUTmd5ZUdPRGhlTlZubVZfMk8zVl9DamN5V0hV?oc=5",
+   "title": "GamesRadar+: Marvel Rivals’ ATEEZ collab puts Doomsday on the playlist",
+   "text": "GamesRadar+: Marvel Rivals’ ATEEZ collab puts Doomsday on the playlist Digg",
+   "images": [],
+   "published": "2026-11-28T22:20:54Z",
+   "category": "press",
+   "members": [],
+   "events": [],
+   "title_en": "GamesRadar+ spotlights ATEEZ's Marvel Rivals collab and its Doomsday track",
+   "summary_en": "GamesRadar+ reports on the Marvel Rivals collaboration with ATEEZ, highlighting how the game's playlist now features Doomsday.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-11-28T23:17:00Z",
+   "img_hash": [],
+   "topic": "t16bc6da03c"
+  },
   {
    "id": "news:marvelrivalsannouncesateezkpopcollabfordoomsdaysingle",
    "source": "news",
@@ -1276,6 +1298,30 @@
    "topic": "t6515f1664b"
   },
   {
+   "id": "news:리센느원이에이티즈산bts지민제쳤다",
+   "source": "news",
+   "platform": "News",
+   "account": "bnt뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nS2NQMlNqblo2ZmlWd3pCR3RJMWFqelE1c0tLWlRCdHo5dFlIY1c4M1luZFJTbS1NZnhYZlJFYkNUYXRZZVlsVm15Qm85LXdrWDQ4dDdyNlFpelN3bE5GaElyaEM?oc=5",
+   "title": "리센느 원이, 에이티즈 산·BTS 지민 제쳤다",
+   "text": "리센느 원이, 에이티즈 산·BTS 지민 제쳤다 bnt뉴스",
+   "images": [],
+   "published": "2026-11-26T21:50:32Z",
+   "category": "charts",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "Lisenne's Won-i (리센느 원이) overtakes ATEEZ's San and BTS's Jimin in buzz ranking",
+   "summary_en": "Won-i of Lisenne (리센느) reportedly ranked above ATEEZ's San and BTS's Jimin in a buzz ranking, according to bnt News.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-11-28T23:17:00Z",
+   "img_hash": [],
+   "topic": "td00d388324"
+  },
+  {
    "id": "news:1stplacerescenewoni2ndplaceateezsan3rdplacebtsjimin",
    "source": "news",
    "platform": "News",
@@ -2078,6 +2124,28 @@
     "e684dcd858185a58"
    ],
    "topic": "t766d241400"
+  },
+  {
+   "id": "news:투모로우바이투게더한류화제성1위에이티즈2위씨엘컴백",
+   "source": "news",
+   "platform": "News",
+   "account": "톱스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wdWF5eDNncWxXQVZZb2hlbHdlMGI3V3RiRmtWak1uZVpaQ1NzM29JOU1jLWhBUnJ1MnQxZ2dmUUZNRTdjMUlkTzNhaWhha1dFNWJCYk1VTEpTWS1iM2xYX3F0WmZCQzNMZDc0TGViZVdSZw?oc=5",
+   "title": "투모로우바이투게더 한류 화제성 1위…에이티즈 2위·씨엘 컴백",
+   "text": "투모로우바이투게더 한류 화제성 1위…에이티즈 2위·씨엘 컴백 톱스타뉴스",
+   "images": [],
+   "published": "2026-11-26T05:44:36Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "TXT tops K-wave buzz ranking, ATEEZ takes second",
+   "summary_en": "Tomorrow X Together ranked first and ATEEZ second in a K-wave buzz ranking reported by Top Star News, which also notes CL's upcoming comeback.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-11-28T23:17:00Z",
+   "img_hash": [],
+   "topic": "t16017e6891"
   },
   {
    "id": "news:2026년47주차써클차트베스티머무르txt에이티즈활약뜨거운인기",
