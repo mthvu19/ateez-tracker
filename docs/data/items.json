@@ -1,6 +1,28 @@
 {
- "updated": "2026-11-28T21:43:51Z",
+ "updated": "2026-11-28T22:17:01Z",
  "items": [
+  {
+   "id": "news:marvelrivalsannouncesateezkpopcollabfordoomsdaysingle",
+   "source": "news",
+   "platform": "News",
+   "account": "Insider Gaming",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyX2kwdFNTQUhCNnV6NnlUekt2WEZXLWotaEV0clB1Wldldm5ndE92S2loVUNUTkNtUTRrLVZlemJIdk0tcVFkeS1GLVp1VWtuM2drNEpVMDdmXzlBSmRrUkloLXVOTkxRX2xkRTdsdkw5Zw?oc=5",
+   "title": "Marvel Rivals Announces ATEEZ K-Pop Collab for ‘Doomsday’ Single",
+   "text": "Marvel Rivals Announces ATEEZ K-Pop Collab for ‘Doomsday’ Single Insider Gaming",
+   "images": [],
+   "published": "2026-11-28T21:44:55Z",
+   "category": "release",
+   "members": [],
+   "events": [],
+   "title_en": "Marvel Rivals Announces ATEEZ K-Pop Collab for 'Doomsday' Single",
+   "summary_en": "Marvel Rivals has announced a K-pop collaboration with ATEEZ for their single \"Doomsday.\" The report, published by Insider Gaming, does not give a release date or other milestones.",
+   "ai": "en",
+   "category_label": "Release",
+   "fetched": "2026-11-28T22:17:01Z",
+   "img_hash": [],
+   "topic": "tdb6daa5f15"
+  },
   {
    "id": "news:marvelrivalsteamsupwithateezforkpopcollaboration",
    "source": "news",
@@ -45,35 +67,6 @@
    "summary_en": "Marvel Rivals has revealed its ATEEZ collaboration featuring Seonghwa, Yunho and Yeosang.",
    "ai": "en",
    "category_label": "Official Announcement",
-   "fetched": "2026-11-28T21:43:51Z",
-   "img_hash": [],
-   "topic": "tdb6daa5f15"
-  },
-  {
-   "id": "news:marvelrivalsandateezteamuponanewcollabsingledoomsdayarrivingdecember4",
-   "source": "news",
-   "platform": "News",
-   "account": "GameFragger.com",
-   "tier": "news",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNd3BBUG1oY0xjV2ZRcHFmNHA5ejltakhZVU1NNU5XWGV5SmgyU3llcVE1QmppOF91UXRVazJHUG1VTW9KeGJFWTlFUGJfLWtSelVRSUxIYTdUWVBBcnBja0toYjc4VWJLWUkxeEduY1djT0lYQkwtbkM4RjRwVEMxU1JmVkQ5MS1jQVdncGFJU1AxTWNZRWU0OS1JQ3pLLVRrdmJRSktfQ0NPVFMwdm15N09iT3JXUzZXazZVU3I1UklVZktYWVFhNHEzeVVoVC12M0JJY3pTeUcwZw?oc=5",
-   "title": "Marvel Rivals And ATEEZ Team Up On A New Collab Single, \"Doomsday,\" Arriving December 4",
-   "text": "Marvel Rivals And ATEEZ Team Up On A New Collab Single, \"Doomsday,\" Arriving December 4 GameFragger.com",
-   "images": [],
-   "published": "2026-11-28T19:15:00Z",
-   "category": "release",
-   "members": [],
-   "events": [
-    {
-     "label": "\"Doomsday\" collab single release",
-     "start": "2026-12-03T15:00:00Z",
-     "end": null,
-     "has_time": true
-    }
-   ],
-   "title_en": "Marvel Rivals and ATEEZ Team Up on Collab Single \"Doomsday\"",
-   "summary_en": "Marvel Rivals and ATEEZ have teamed up on a new collaboration single titled \"Doomsday,\" which arrives on December 4.",
-   "ai": "en",
-   "category_label": "Release",
    "fetched": "2026-11-28T21:43:51Z",
    "img_hash": [],
    "topic": "tdb6daa5f15"
