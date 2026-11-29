@@ -1,7 +1,9 @@
 {
  "reminded": [
   "x:2125545457917296700|Entry deadline for UP streaming event 1 (GOLDEN HOUR : Part.6)|2026-11-29T14:59:00Z",
-  "x:2125545748251148538|Entry deadline for UP streaming event 2 (GOLDEN HOUR : Part.6)|2026-11-29T14:59:00Z"
+  "x:2125545748251148538|Entry deadline for UP streaming event 2 (GOLDEN HOUR : Part.6)|2026-11-29T14:59:00Z",
+  "x:2126194310789951677|Meet & Call entry period|2026-11-29T14:59:00Z",
+  "x:2126873798070682111|Meet & Call entry deadline|2026-11-29T14:59:00Z"
  ],
  "x_user_ids": {
   "ateezofficial": "923415570522914819",
@@ -14,13 +16,14 @@
  },
  "x_since": {
   "ATEEZofficial": "2126888887574487216",
-  "ATEEZofficialjp": "2126272529509843214",
+  "ATEEZofficialjp": "2126888937075716172",
   "ATEEZstaff": "2121650164746322402",
   "ATEEZUD": "2126978986924486803",
   "1024updates": "2126973225733390725",
-  "ateez_charts": "2126407897219252602"
+  "ateez_charts": "2126407897219252602",
+  "kqent": "2125948576836755515"
  },
- "x_reads_total": 83,
+ "x_reads_total": 143,
  "dropped_ids": [
   "news:ateezscoresfourthno1onbillboard200withgoldenhourpart6",
   "news:ateezswooyoungturns27postsurpasses270000likes",
@@ -112,6 +115,14 @@
   "news:에이티즈유럽대형아레나7곳접수월드클래스의위엄",
   "news:에이티즈유럽투어런던시작해6개국돈다연예",
   "news:에이티즈유럽투어출발런던등7개도시아레나공연연예",
-  "news:에이티즈일냈다美빌보드200핫100동시정복"
- ]
+  "news:에이티즈일냈다美빌보드200핫100동시정복",
+  "x:2126134926684946468",
+  "x:2126511405130260936",
+  "x:2126817576634515830"
+ ],
+ "x_repost_init": {
+  "ATEEZofficial": true,
+  "ATEEZofficialjp": true,
+  "kqent": true
+ }
 }

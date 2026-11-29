@@ -1,6 +1,17 @@
 {
- "updated": "2026-11-29T12:39:45Z",
+ "updated": "2026-11-29T13:02:36Z",
  "events": [
+  {
+   "label": "ATEEZ 2027 SEASON'S GREETINGS pre-orders (UNIVERSAL MUSIC STORE)",
+   "start": "2026-11-25T04:00:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2125439670175846624",
+   "title": "ATEEZ 2027 SEASON'S GREETINGS pre-orders open at UNIVERSAL MUSIC STORE Japan",
+   "url": "https://x.com/UM_STORE_JP/status/2125439670175846624",
+   "category": "merch",
+   "members": []
+  },
   {
    "label": "2027 SEASON'S GREETINGS pre-order opens",
    "start": "2026-11-25T04:00:00Z",
@@ -24,6 +35,41 @@
    "members": []
   },
   {
+   "label": "Season's Greetings pre-order (ongoing)",
+   "start": "2026-11-25T04:00:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2123627996527648830",
+   "title": "ATEEZ 2027 Season's Greetings Pre-Orders Open, Ships December 29",
+   "url": "https://x.com/ATEEZofficial/status/2123627996527648830",
+   "category": "merch",
+   "members": []
+  },
+  {
+   "label": "Pre-order opens (ongoing)",
+   "start": "2026-11-25T04:00:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2123627736950612100",
+   "title": "San's 2027 Season's Greetings pre-orders are open, releasing December 29",
+   "url": "https://x.com/ATEEZofficial/status/2123627736950612100",
+   "category": "merch",
+   "members": [
+    "San"
+   ]
+  },
+  {
+   "label": "Third sales round for GOLDEN HOUR : Part.6 at UM STORE",
+   "start": "2026-11-25T15:00:00Z",
+   "end": "2026-12-02T14:59:00Z",
+   "has_time": false,
+   "item_id": "x:2125786884635025706",
+   "title": "GOLDEN HOUR : Part.6 third sales round at UM STORE with serial number lucky draw benefit",
+   "url": "https://x.com/UM_STORE_JP/status/2125786884635025706",
+   "category": "event",
+   "members": []
+  },
+  {
    "label": "Wooyoung birthday MD 'WRAP ME UP' on sale at Berriz Shop",
    "start": "2026-11-26T04:00:00Z",
    "end": null,
@@ -35,6 +81,28 @@
    "members": [
     "Wooyoung"
    ]
+  },
+  {
+   "label": "TIMEPIECE sale period",
+   "start": "2026-11-26T15:00:00Z",
+   "end": "2026-12-09T15:00:00Z",
+   "has_time": false,
+   "item_id": "x:2126247162124153054",
+   "title": "HIGHER Sells Exclusive Show! Music Core 970th Unreleased Selfie TIMEPIECE",
+   "url": "https://x.com/HIGHER_twt/status/2126247162124153054",
+   "category": "merch",
+   "members": []
+  },
+  {
+   "label": "Meet & Call entry period",
+   "start": "2026-11-27T06:00:00Z",
+   "end": "2026-11-29T14:59:00Z",
+   "has_time": true,
+   "item_id": "x:2126194310789951677",
+   "title": "NYMUSIC x ATEEZ GOLDEN HOUR Part.6 Meet & Call entries are open until November 29",
+   "url": "https://x.com/nymusickr/status/2126194310789951677",
+   "category": "event",
+   "members": []
   },
   {
    "label": "ATINY Membership presale survey",
@@ -56,6 +124,17 @@
    "title": "ANITEEZ x Tower Records Cafe Reservations Now Open in Japan",
    "url": "https://x.com/ATEEZofficialjp/status/2126272529509843214",
    "category": "official",
+   "members": []
+  },
+  {
+   "label": "Meet & Call entry deadline",
+   "start": "2026-11-29T14:59:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2126873798070682111",
+   "title": "NYMUSIC x ATEEZ GOLDEN HOUR Part.6 Meet & Call entries close tonight at 23:59 KST",
+   "url": "https://x.com/nymusickr/status/2126873798070682111",
+   "category": "event",
    "members": []
   },
   {
@@ -125,6 +204,17 @@
    "members": []
   },
   {
+   "label": "ANITEEZ x TOWER RECORDS CAFE and POP-UP run (Osaka and Ikebukuro)",
+   "start": "2026-12-02T15:00:00Z",
+   "end": "2026-12-19T15:00:00Z",
+   "has_time": false,
+   "item_id": "x:2126134935568384229",
+   "title": "ANITEEZ x TOWER RECORDS CAFE collab cafe and pop-up open in Ikebukuro and Osaka",
+   "url": "https://x.com/TRC_osaka_SC/status/2126134935568384229",
+   "category": "event",
+   "members": []
+  },
+  {
    "label": "Domestic Membership Presale Tickets",
    "start": "2026-12-03T11:00:00Z",
    "end": "2026-12-03T14:59:00Z",
@@ -134,21 +224,6 @@
    "url": "https://ateez.kqent.com/contents/6ae94a808d38027a8d6b8b65",
    "category": "tour",
    "members": []
-  },
-  {
-   "label": "Official track 'DOOMSDAY' release",
-   "start": "2026-12-03T15:00:00Z",
-   "end": null,
-   "has_time": false,
-   "item_id": "x:2126817576634515830",
-   "title": "Seonghwa, Yunho and Yeosang team up with Marvel Rivals on 'DOOMSDAY'",
-   "url": "https://x.com/ATEEZUD/status/2126817576634515830",
-   "category": "release",
-   "members": [
-    "Seonghwa",
-    "Yunho",
-    "Yeosang"
-   ]
   },
   {
    "label": "Global Membership Presale Tickets",
@@ -237,6 +312,19 @@
    "url": "https://ateez.kqent.com/contents/6b055a0400027c0e6d142829",
    "category": "merch",
    "members": []
+  },
+  {
+   "label": "2027 Season's Greetings release",
+   "start": "2026-12-28T15:00:00Z",
+   "end": null,
+   "has_time": false,
+   "item_id": "x:2123627736950612100",
+   "title": "San's 2027 Season's Greetings pre-orders are open, releasing December 29",
+   "url": "https://x.com/ATEEZofficial/status/2123627736950612100",
+   "category": "merch",
+   "members": [
+    "San"
+   ]
   },
   {
    "label": "2027 ZERO TO ALL in Incheon",
