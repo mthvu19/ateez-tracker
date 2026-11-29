@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:01:58Z",
+ "updated": "2026-11-29T03:17:00Z",
  "items": [
   {
    "id": "news:기혼상이선민에이티즈김유정제치고라이징스타파워1위",
@@ -44,6 +44,45 @@
    "fetched": "2026-11-29T00:17:01Z",
    "img_hash": [],
    "topic": "tf8fbc135e3"
+  },
+  {
+   "id": "x:2126817576634515830",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2126817576634515830",
+   "title": "[📢] ATEEZ (SEONGHWA, YUNHO and YEOSANG) collaboration with Marvel Rivals.",
+   "text": "[📢] ATEEZ (SEONGHWA, YUNHO and YEOSANG) collaboration with Marvel Rivals. \n\nTitle: 'DOOMSDAY'\n\n• Galactic Beats Update: November 26\n• Official Track released: December 4\n\nAvengers: Doomsday movie arrives in theaters on December 18 (atinys iykyk)\n.\n#ATEEZ #에이티즈 @ATEEZofficial #SEONGHWA #YUNHO #YEOSANG",
+   "images": [
+    "https://pbs.twimg.com/media/HYP5TkfbAAAnw9P.jpg",
+    "https://pbs.twimg.com/media/HYP5T8tasAAw8rR.jpg"
+   ],
+   "published": "2026-11-28T23:16:39Z",
+   "category": "release",
+   "members": [
+    "Seonghwa",
+    "Yunho",
+    "Yeosang"
+   ],
+   "events": [
+    {
+     "label": "Official track 'DOOMSDAY' release",
+     "start": "2026-12-03T15:00:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "Seonghwa, Yunho and Yeosang team up with Marvel Rivals on 'DOOMSDAY'",
+   "summary_en": "Seonghwa, Yunho and Yeosang are collaborating with Marvel Rivals on the track 'DOOMSDAY,' which is set to release on December 4. A Galactic Beats update already went live on November 26, and Avengers: Doomsday hits theaters on December 18.",
+   "ai": "en",
+   "category_label": "Release",
+   "fetched": "2026-11-29T03:17:00Z",
+   "img_hash": [
+    "d0d4ccc4d4d4ccd4",
+    "46060620a4601019"
+   ],
+   "topic": "tdb6daa5f15"
   },
   {
    "id": "news:gamesradarmarvelrivalsateezcollabputsdoomsdayontheplaylist",

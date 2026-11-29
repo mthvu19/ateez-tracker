@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:01:58Z",
+ "updated": "2026-11-29T03:17:00Z",
  "events": [
   {
    "label": "2027 SEASON'S GREETINGS pre-order opens",
@@ -134,6 +134,21 @@
    "url": "https://ateez.kqent.com/contents/6ae94a808d38027a8d6b8b65",
    "category": "tour",
    "members": []
+  },
+  {
+   "label": "Official track 'DOOMSDAY' release",
+   "start": "2026-12-03T15:00:00Z",
+   "end": null,
+   "has_time": false,
+   "item_id": "x:2126817576634515830",
+   "title": "Seonghwa, Yunho and Yeosang team up with Marvel Rivals on 'DOOMSDAY'",
+   "url": "https://x.com/ATEEZUD/status/2126817576634515830",
+   "category": "release",
+   "members": [
+    "Seonghwa",
+    "Yunho",
+    "Yeosang"
+   ]
   },
   {
    "label": "Global Membership Presale Tickets",
