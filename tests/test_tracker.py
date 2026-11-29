@@ -104,7 +104,7 @@ def test_classify_kq_titles(title, cat):
 
 def test_classify_x_and_news():
     assert classify({"source": "x", "title": "UP debuts at #1 on Billboard 200", "text": ""}) == "charts"
-    assert classify({"source": "x", "title": "Throwback to 2019 when Mingi said", "text": ""}) == "funfact"
+    assert classify({"source": "x", "title": "[⌛] #NYMUSIC x #ATEEZ GOLDEN HOUR : Part.6 MEET & CALL EVENT OPEN", "text": ""}) == "event"
     assert classify({"source": "x", "title": "SAN Instagram story update", "text": ""}) == "sns"
     assert classify({"source": "youtube", "title": "[WANTEEZ] EP.99", "text": ""}) == "video"
 
@@ -234,3 +234,17 @@ def test_topics_assign(monkeypatch):
     assert topics[new[0]["topic"]]["title"].startswith("ATEEZ confirm")
     fin = T.finalize(items, topics)
     assert fin[new[0]["topic"]]["count"] == 2 and fin["t_old"]["count"] == 2
+
+
+def test_x_reposts():
+    acct = {"username": "ATEEZofficial", "tier": "official", "include_reposts": True}
+    js = {"data": [{"id": "9", "created_at": "2026-11-29T01:00:00.000Z", "text": "RT @nymusickr: MEET & CALL",
+                    "referenced_tweets": [{"type": "retweeted", "id": "77"}]}],
+          "includes": {"tweets": [{"id": "77", "author_id": "500", "created_at": "2026-11-28T15:00:00.000Z",
+                                   "text": "[⌛] #NYMUSIC x #ATEEZ MEET & CALL EVENT OPEN", "attachments": {"media_keys": ["3_7"]}}],
+                       "users": [{"id": "500", "username": "nymusickr"}],
+                       "media": [{"media_key": "3_7", "type": "photo", "url": "https://pbs.twimg.com/media/ny.jpg"}]}}
+    out = collect_x.parse_timeline(js, acct)
+    assert out[0]["id"] == "x:77" and out[0]["url"] == "https://x.com/nymusickr/status/77"
+    assert out[0]["account"] == "@nymusickr (repost by @ATEEZofficial)" and out[0]["images"] == ["https://pbs.twimg.com/media/ny.jpg"]
+    assert collect_x.parse_timeline(js, dict(acct, include_reposts=False)) == []

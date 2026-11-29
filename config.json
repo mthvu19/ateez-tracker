@@ -78,16 +78,19 @@
     "accounts": [
       {
         "username": "ATEEZofficial",
-        "tier": "official"
+        "tier": "official",
+        "include_reposts": true
       },
       {
         "username": "ATEEZofficialjp",
-        "tier": "official"
+        "tier": "official",
+        "include_reposts": true
       },
       {
         "username": "kqent",
         "tier": "official",
-        "only_ateez": true
+        "only_ateez": true,
+        "include_reposts": true
       },
       {
         "username": "ATEEZstaff",

@@ -1,5 +1,6 @@
 """X API v2 (tra phi theo so bai doc). Chi doc timeline cua cac tai khoan trong config.
-Bo retweet va reply. Moi tai khoan toi da `max_per_account` bai moi luot."""
+Bo reply. Bo retweet, tru tai khoan co `include_reposts` (repost cua official thuong la fan event,
+collab voi brand...): khi do lay noi dung bai GOC (tac gia goc, anh, link toi bai goc)."""
 import os
 
 from .common import clip, iso, parse_iso
@@ -28,9 +29,19 @@ def resolve_users(http, usernames, cache, log=print):
 
 
 def parse_timeline(js, acct):
-    media = {m["media_key"]: m for m in (js.get("includes") or {}).get("media", [])}
+    inc = js.get("includes") or {}
+    media = {m["media_key"]: m for m in inc.get("media", [])}
+    ref_tweets = {t["id"]: t for t in inc.get("tweets", [])}
+    users = {u["id"]: u["username"] for u in inc.get("users", [])}
     out = []
     for t in js.get("data", []) or []:
+        author, reposted = acct["username"], False
+        rt = next((r for r in t.get("referenced_tweets") or [] if r.get("type") == "retweeted"), None)
+        if rt:
+            if not acct.get("include_reposts") or rt["id"] not in ref_tweets:
+                continue
+            t = ref_tweets[rt["id"]]
+            author, reposted = users.get(t.get("author_id"), "i"), True
         text = ((t.get("note_tweet") or {}).get("text")) or t.get("text", "")
         imgs = []
         for k in (t.get("attachments") or {}).get("media_keys", []):
@@ -51,9 +62,9 @@ def parse_timeline(js, acct):
             "id": f"x:{t['id']}",
             "source": "x",
             "platform": "X",
-            "account": "@" + acct["username"],
+            "account": "@" + author + (f" (repost by @{acct['username']})" if reposted else ""),
             "tier": acct.get("tier", "fan"),
-            "url": f"https://x.com/{acct['username']}/status/{t['id']}",
+            "url": f"https://x.com/{author}/status/{t['id']}",
             "title": clip(first, 140),
             "text": clip(clean, 2000),
             "images": imgs,
@@ -76,12 +87,18 @@ def collect(cfg, http, state, log=print, about_group=None):
             continue
         params = {
             "max_results": max(5, xcfg["max_per_account"] if a["username"] in since else xcfg["first_run_max"]),
-            "exclude": "retweets,replies",
-            "tweet.fields": "created_at,entities,attachments,note_tweet",
-            "expansions": "attachments.media_keys",
+            "exclude": "replies" if a.get("include_reposts") else "retweets,replies",
+            "tweet.fields": "created_at,entities,attachments,note_tweet,referenced_tweets,author_id",
+            "expansions": "attachments.media_keys" + (",referenced_tweets.id,referenced_tweets.id.attachments.media_keys,referenced_tweets.id.author_id" if a.get("include_reposts") else ""),
+            "user.fields": "username",
             "media.fields": "url,preview_image_url,type",
         }
-        if since.get(a["username"]):
+        rinit = state.setdefault("x_repost_init", {})
+        if a.get("include_reposts") and not rinit.get(a["username"]):
+            # lan dau bat repost: lay lai 20 bai gan nhat (ke ca repost cu), khong dung since_id
+            params["max_results"] = 20
+            rinit[a["username"]] = True
+        elif since.get(a["username"]):
             params["since_id"] = since[a["username"]]
         try:
             r = http.get(f"{API}/users/{uid}/tweets", headers=_auth(), params=params, timeout=30)

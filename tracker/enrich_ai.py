@@ -14,7 +14,8 @@ API = "https://api.anthropic.com/v1/messages"
 PROMPT = """You process news about the K-pop group ATEEZ for a fan's personal tracking page.
 Members: Hongjoong, Seonghwa, Yunho, Yeosang, San, Mingi, Wooyoung, Jongho.
 Valid categories (use the exact code): {cats}
-- funfact: throwbacks dug up by fans, TMI, quotes from past interviews.
+- event: fan events and partnerships - fansigns, video calls/meet & call, lucky draws, pop-up stores, cafes,
+  brand/character collaborations (e.g. an album store's event, a brand x ATEEZ collab).
 - sns: social media updates by members/the group (IG story/post, Weverse, TOKTOQ...).
 
 For EACH item below return one JSON object:

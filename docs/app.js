@@ -12,9 +12,9 @@
     video: { label: 'Video', bg: '#E2F3F7', fg: '#17606F' },
     press: { label: 'Press', bg: '#EEF0F3', fg: '#3D4656' },
     official: { label: 'Official Announcement', bg: '#ECECEC', fg: '#3D3F46' },
-    funfact: { label: 'Fun Facts', bg: '#FBF0D2', fg: '#7A5A00' }
+    event: { label: 'Events & Collabs', bg: '#FDE2E2', fg: '#9B1C1C' }
   };
-  var CAT_ORDER = ['schedule', 'release', 'tour', 'merch', 'charts', 'sns', 'video', 'press', 'official', 'funfact'];
+  var CAT_ORDER = ['schedule', 'release', 'tour', 'event', 'merch', 'charts', 'sns', 'video', 'press', 'official'];
   var MEMBERS = ['Hongjoong', 'Seonghwa', 'Yunho', 'Yeosang', 'San', 'Mingi', 'Wooyoung', 'Jongho'];
   var TIER = { official: 'Official', fan: 'Fan update', news: 'Press' };
   var WD = ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'];
@@ -30,7 +30,7 @@
     funfacts: '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9V16h7v-2.1A6 6 0 0 0 12 3z"/>',
     saved: '<path d="M6 3h12v18l-6-4-6 4z"/>'
   };
-  var VIEWS = [['today', 'Today'], ['calendar', 'Calendar'], ['news', 'All News'], ['photos', 'Photos'], ['funfacts', 'Fun Facts'], ['saved', 'Saved']];
+  var VIEWS = [['today', 'Today'], ['calendar', 'Calendar'], ['news', 'News'], ['photos', 'Photos'], ['saved', 'Saved']];
 
   var S = {
     items: [], events: [], facts: [], meta: {}, topics: {},
@@ -247,17 +247,6 @@
     if (!list.length) return '';
     return '<section class="sec strip" aria-labelledby="phT"><div class="sec-head"><h2 id="phT">Photos</h2><a href="#photos">See all ›</a></div>' + photoGrid(list.slice(0, n)) + '</section>';
   }
-  function factItems() {
-    var auto = S.items.filter(function (it) { return it.category === 'funfact' && matches(it); }).map(function (it) {
-      return { kind: 'Fan update', text: summary(it) || title(it), meta: (it.members || []).join(', '), url: it.url, date: it.published };
-    });
-    var manual = S.facts.filter(function (f) { return !S.member || (f.members || []).indexOf(S.member) >= 0; });
-    return manual.concat(auto);
-  }
-  function factCard(f) {
-    return '<a class="ff" href="' + esc(safeUrl(f.url)) + '" target="_blank" rel="noopener"><span class="k">' + esc(f.kind || 'Fun Fact') + '</span>' +
-      '<span class="x">' + esc(f.text) + '</span>' + (f.meta ? '<span class="meta">' + esc(f.meta) + '</span>' : '') + '</a>';
-  }
 
   // ---------- aside ----------
   function monthEvents(y, m) {
@@ -300,12 +289,6 @@
       return '<a class="up" href="' + esc(safeUrl(e.url)) + '" target="_blank" rel="noopener"><b>' + dm(ms, KST) + '</b><span><span class="a">' + esc(e.label) + '</span><span class="b">' + esc(e.title) + (e.has_time === false ? '' : ' · ' + hm(ms, KST) + ' KST') + '</span></span></a>';
     }).join('') + '</section>';
   }
-  function factsBox() {
-    var list = factItems().slice(0, 3);
-    var html = '<section class="box" aria-labelledby="ffT"><div class="box-head"><h2 id="ffT">Fun Facts</h2><a href="#funfacts" style="font-size:13px;font-weight:600;text-decoration:none">More ›</a></div>';
-    if (!list.length) return html + '<span class="status">Add fun facts to <code>docs/data/funfacts.json</code>, or wait for fan accounts to post throwbacks/TMI.</span></section>';
-    return html + list.map(factCard).join('') + '</section>';
-  }
   function statusBox() {
     var src = S.meta.sources || {}, names = { kq: 'KQ Web', youtube: 'YouTube', news: 'News', x: 'X' };
     var rows = Object.keys(names).filter(function (k) { return src[k]; }).map(function (k) {
@@ -316,7 +299,7 @@
   }
   function renderAside(view) {
     var a = document.getElementById('aside');
-    a.innerHTML = view === 'today' ? miniCal() + upcoming() + factsBox() + statusBox() : '';
+    a.innerHTML = view === 'today' ? miniCal() + upcoming() + statusBox() : '';
   }
 
   // ---------- views ----------
@@ -329,11 +312,6 @@
     var list = photoItems();
     return '<section class="sec"><div class="sec-head"><h2>Photos</h2><span class="note">' + list.length + ' posts</span></div>' +
       (list.length ? photoGrid(list.slice(0, 120)) : '<div class="empty">No photos yet.</div>') + '</section>';
-  }
-  function viewFacts() {
-    var list = factItems();
-    return '<section class="sec"><div class="sec-head"><h2>Fun Facts</h2></div>' +
-      (list.length ? '<div class="hl-grid">' + list.map(factCard).join('') + '</div>' : '<div class="empty">No fun facts yet. Add them to <code>docs/data/funfacts.json</code>.</div>') + '</section>';
   }
   function viewSaved() {
     var list = S.items.filter(function (it) { return S.saved[it.id]; });
@@ -375,10 +353,10 @@
     var view = currentView();
     var main = document.getElementById('main');
     main.className = 'main' + (view === 'today' ? '' : ' wide');
-    main.innerHTML = { today: viewToday, calendar: viewCalendar, news: viewNews, photos: viewPhotos, funfacts: viewFacts, saved: viewSaved }[view]();
+    main.innerHTML = { today: viewToday, calendar: viewCalendar, news: viewNews, photos: viewPhotos, saved: viewSaved }[view]();
     renderAside(view);
     var navHtml = function (short) {
-      return VIEWS.filter(function (v) { return !short || v[0] !== 'news'; }).map(function (v) {
+      return VIEWS.map(function (v) {
         return '<a href="#' + v[0] + '"' + (v[0] === view ? ' aria-current="page"' : '') + '>' + icon(v[0], short ? 22 : 18) + v[1] + '</a>';
       }).join('');
     };
@@ -426,7 +404,7 @@
   function load() {
     return Promise.all([
       getJSON('data/items.json', { items: [] }), getJSON('data/events.json', { events: [] }),
-      getJSON('data/meta.json', {}), getJSON('data/funfacts.json', { facts: [] }), getJSON('data/topics.json', { topics: {} })
+      getJSON('data/meta.json', {}), Promise.resolve({ facts: [] }), getJSON('data/topics.json', { topics: {} })
     ]).then(function (r) {
       S.items = r[0].items || []; S.events = r[1].events || []; S.meta = r[2] || {}; S.facts = r[3].facts || []; S.topics = (r[4] && r[4].topics) || {};
       var up = t(S.meta.updated || r[0].updated);

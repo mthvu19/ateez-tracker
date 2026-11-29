@@ -11,14 +11,14 @@ CATEGORIES = {
     "video": "Video",
     "press": "Press",
     "official": "Official Announcement",
-    "funfact": "Fun Facts",
+    "event": "Events & Collabs",
 }
 
 # Thu tu quan trong: luat dau tien khop se thang.
 RULES = [
     ("official", r"health|건강|부상|injur|legal action|법적|malicious|악성|cancell?ation|취소|hiatus|apolog|사과"),
-    ("funfact", r"throwback|#?onthisday|\btmi\b|years ago|년 전|fun fact|recall(ed|s)|flashback|#tbt"),
     ("tour", r"ticket|티켓|presale|선예매|예매"),
+    ("event", r"fansign|팬사인|meet ?& ?call|영상통화|video call|fan ?call|pop-?up|팝업|collab|콜라보|lucky draw|럭키드로우|응모|이벤트|event open|\bx\s*#?ateez\b|cafe|카페"),
     ("merch", r"pre-?order|예약 ?판매|\bmd\b|merch|photobook|포토북|dvd|playcode|membership kit|kit 판매|판매 안내|goods|굿즈|season'?s greetings|시즌 ?그리팅|concert box"),
     ("tour", r"world tour|\btour\b|concert|콘서트|투어|fan ?meeting|팬미팅|atiny zone|encore|setlist|soundcheck|arena|stadium|dome"),
     ("charts", r"chart|차트|billboard|빌보드|hanteo|한터|oricon|오리콘|\B#1\b|1위|no\. ?1|\brecords?\b|신기록|certif|first win|1st win"),
