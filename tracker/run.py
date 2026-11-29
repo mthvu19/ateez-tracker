@@ -213,6 +213,11 @@ def main():
     items.sort(key=lambda i: i.get("published") or "", reverse=True)
     canon = {m["en"].lower(): m["en"] for m in cfg["members"]}
     for it in items:
+        acc = it.get("account") or ""
+        if " (repost by @" in acc:  # bai goc cua chinh tai khoan dang theo doi -> khong can ghi "repost"
+            orig = acc.split(" (repost", 1)[0].lstrip("@").lower()
+            if orig in {a["username"].lower() for a in cfg["x"]["accounts"]}:
+                it["account"] = acc.split(" (repost", 1)[0]
         if it.get("category") == "funfact":  # muc Fun Facts da bo
             it["category"], it["category_label"] = "sns", "SNS"  # chuan hoa ten thanh vien (SAN -> San)
         it["members"] = list(dict.fromkeys(canon.get(m.lower(), m) for m in it.get("members") or []))
