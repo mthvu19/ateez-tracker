@@ -1,6 +1,28 @@
 {
- "updated": "2026-11-29T06:17:00Z",
+ "updated": "2026-11-29T07:17:00Z",
  "items": [
+  {
+   "id": "news:에이티즈내년3월유럽투어돌입",
+   "source": "news",
+   "platform": "News",
+   "account": "대구신문",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xN2ZVUlo4Ul9VcVBFdE9FLTJjTFhsMlFTdHBPUnRuRGhDTEFBMllOZUlXN2xjT05vSUhaVkplQ1RWN3FHakRTcERjNUR1THdiOVBsZ0g4bWVnbEI0dkJWWHU1ZTRzaGhFQXNn?oc=5",
+   "title": "에이티즈, 내년 3월 유럽 투어 돌입",
+   "text": "에이티즈, 내년 3월 유럽 투어 돌입 대구신문",
+   "images": [],
+   "published": "2026-11-29T07:02:00Z",
+   "category": "tour",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ to Kick Off European Tour in March",
+   "summary_en": "ATEEZ is set to start a European tour in March 2027, according to Daegu Shinmun. The report does not give specific dates or venues.",
+   "ai": "en",
+   "category_label": "Concert/Tour",
+   "fetched": "2026-11-29T07:17:00Z",
+   "img_hash": [],
+   "topic": "ta36456d286"
+  },
   {
    "id": "yt:Mrw4b59-j_w",
    "source": "youtube",
