@@ -70,6 +70,34 @@ def dedupe_news(items, days=3):
     return out
 
 
+def limit_news(items, new, topics_before, cfg):
+    """Bao chi: moi luot chi giu toi da N bai mo ra su kien MOI; bai trung su kien da co thi bo.
+    Moi chu de giu toi da 1 bai bao (tin chinh thuc/X cung chu de da du)."""
+    new_ids = {i["id"] for i in new}
+    keep_new, used_topics, n = set(), set(), cfg.get("news_keep_per_run", 3)
+    for it in new:
+        if it["source"] != "news":
+            continue
+        t = it.get("topic")
+        if t in topics_before or t in used_topics or len(keep_new) >= n:
+            continue
+        used_topics.add(t)
+        keep_new.add(it["id"])
+    out, news_in_topic = [], {}
+    # uu tien giu bai bao cu nhat trong moi chu de (bai dau tien dua tin)
+    for it in sorted(items, key=lambda i: i.get("published") or ""):
+        if it["source"] == "news":
+            if it["id"] in new_ids and it["id"] not in keep_new:
+                continue
+            t = it.get("topic") or it["id"]
+            if news_in_topic.get(t):
+                continue
+            news_in_topic[t] = True
+        out.append(it)
+    out.sort(key=lambda i: i.get("published") or "", reverse=True)
+    return out
+
+
 def build_events(items, now):
     """Gom moc thoi gian tu moi tin -> docs/data/events.json."""
     out, seen = [], set()
@@ -144,6 +172,8 @@ def main():
             elif src == "news":
                 got = collect_feeds.collect_news(cfg, http, known)
                 got = [g for g in got if is_about_group(f"{g['title']} {g['text']}", cfg, pats)]
+                # chi xet vai bai dau (Google News da xep theo do lien quan) de do ton AI
+                got = got[: cfg.get("news_candidates_per_run", 8)]
             elif src == "x":
                 got = collect_x.collect(cfg, http, state,
                                         about_group=lambda t: is_about_group(t, cfg, pats))
@@ -204,6 +234,7 @@ def main():
         topic_mod.assign(items, [i for i in items if not i.get("topic")], topics, cfg, http, now)
     except Exception as e:  # noqa: BLE001
         print(f"[topic] loi: {e}")
+    items = limit_news(items, new, topics_before, cfg)
     write_json(topics_path, {"updated": iso(now), "topics": topic_mod.finalize(items, topics)})
     gone = before_ids - {i["id"] for i in items}
     state["dropped_ids"] = (state.get("dropped_ids", []) + sorted(gone))[-3000:]

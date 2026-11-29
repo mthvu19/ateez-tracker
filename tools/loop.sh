@@ -10,9 +10,10 @@ while :; do
   git pull -q --rebase -X theirs origin main || true
   HOUR_VN=$(TZ=Asia/Ho_Chi_Minh date +%H)
   DAY_VN=$(TZ=Asia/Ho_Chi_Minh date +%F)
-  SOURCES="kq,youtube,news"
+  SOURCES="kq,youtube"
+  # bao chi & X: 2 lan/ngay (10h va 18h gio VN)
   if { [ "$HOUR_VN" = "10" ] || [ "$HOUR_VN" = "18" ]; } && [ "$LAST_X" != "$DAY_VN-$HOUR_VN" ]; then
-    SOURCES="$SOURCES,x"; LAST_X="$DAY_VN-$HOUR_VN"
+    SOURCES="$SOURCES,news,x"; LAST_X="$DAY_VN-$HOUR_VN"
   fi
   echo "=== $(date -u +%FT%TZ) nguon: $SOURCES"
   python -m tracker.run --sources "$SOURCES" || echo "luot chay loi, thu lai luot sau"

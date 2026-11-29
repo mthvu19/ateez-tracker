@@ -183,17 +183,21 @@
     if (shown.length > S.limit) html += '<button type="button" class="more" data-more="1">Load more (' + (shown.length - S.limit) + ')</button>';
     return html + '</section>';
   }
+  var HL_DAYS = 3; // chi hien moc con <= D-3
+  function ddayNum(ms) {
+    return Math.round((Date.parse(dayKey(ms, KST)) - Date.parse(dayKey(Date.now(), KST))) / DAY);
+  }
   function highlightList() {
-    var now = Date.now(), horizon = now + (S.meta.highlight_days || 30) * DAY;
+    var now = Date.now();
     return S.events.filter(function (e) {
       var d = deadlineOf(e);
-      return d >= now && t(e.start) <= horizon && eventMatches(e);
+      return d >= now && ddayNum(d) <= HL_DAYS && eventMatches(e);
     }).sort(function (a, b) { return deadlineOf(a) - deadlineOf(b); });
   }
   function highlight() {
-    var list = highlightList().slice(0, 8);
-    var html = '<section class="sec" aria-labelledby="hlT"><div class="sec-head"><h2 id="hlT">Highlight</h2><span class="note">KST · VN = KST − 2h</span></div>';
-    if (!list.length) return html + '<div class="empty">Nothing due in the next 30 days.</div></section>';
+    var list = highlightList().slice(0, 6);
+    if (!list.length) return ''; // khong co moc gap -> an han, News len tren
+    var html = '<section class="sec strip" aria-labelledby="hlT"><div class="sec-head"><h2 id="hlT">Highlight</h2><span class="note">D-3 or sooner · <a href="#calendar">Calendar ›</a></span></div>';
     html += '<div class="hl-grid">' + list.map(function (e) {
       var d = deadlineOf(e), urgent = d - Date.now() < 2 * DAY;
       var startMs = t(e.start), endMs = t(e.end);
@@ -210,30 +214,38 @@
     while (x) { n += Number(x & 1n); x >>= 1n; }
     return n;
   }
+  // Moi su kien/bai dang chi 1 o anh (vd. Seonghwa dang IG -> 10 fan account re-up = 1 o), kem so anh con lai
   function photoItems() {
-    var out = [], seen = [];
+    var out = [], seen = [], byTopic = {};
     S.items.forEach(function (it) {
-      if (it.source === 'youtube' || it.category === 'charts' || !matches(it)) return;
-      (it.images || []).forEach(function (u, i) {
-        var h = (it.img_hash || [])[i];
-        if (h && seen.some(function (s) { return hamming(s, h) <= 12; })) return; // anh trung
-        if (h) seen.push(h);
-        out.push({ u: u, it: it });
-      });
+      if (it.source === 'youtube' || it.category === 'charts' || !matches(it) || !(it.images || []).length) return;
+      var k = it.topic || it.id;
+      if (!byTopic[k]) { byTopic[k] = { items: [], urls: 0 }; }
+      byTopic[k].items.push(it);
     });
+    Object.keys(byTopic).forEach(function (k) {
+      var g = byTopic[k];
+      var rep = g.items.slice().sort(function (a, b) { return (TIER_RANK[a.tier] - TIER_RANK[b.tier]) || (b.images.length - a.images.length); })[0];
+      var h = (rep.img_hash || [])[0];
+      if (h && seen.some(function (x) { return hamming(x, h) <= 12; })) return; // cung anh voi o da co
+      g.items.forEach(function (it) { (it.img_hash || []).forEach(function (x) { if (x) seen.push(x); }); });
+      out.push({ u: rep.images[0], it: rep, n: rep.images.length });
+    });
+    out.sort(function (a, b) { return (b.it.published || '').localeCompare(a.it.published || ''); });
     return out;
   }
   function photoGrid(list) {
     return '<div class="ph-grid">' + list.map(function (p) {
       var ms = t(p.it.published);
-      return '<a class="ph" href="' + esc(safeUrl(p.it.url)) + '" target="_blank" rel="noopener"><img loading="lazy" src="' + esc(safeUrl(p.u)) + '" alt="">' +
+      return '<a class="ph" href="' + esc(safeUrl(p.it.url)) + '" target="_blank" rel="noopener"><span class="ph-img"><img loading="lazy" src="' + esc(safeUrl(p.u)) + '" alt="">' +
+        (p.n > 1 ? '<span class="ph-n">+' + (p.n - 1) + '</span>' : '') + '</span>' +
         '<span class="m">' + esc((p.it.members || []).join(', ') || 'ATEEZ') + '</span><span class="s">' + esc(TIER[p.it.tier] || '') + ' · ' + (isNaN(ms) ? '' : dm(ms, VN) + ' ' + hm(ms, VN)) + '</span></a>';
     }).join('') + '</div>';
   }
   function photosSection(n) {
     var list = photoItems();
     if (!list.length) return '';
-    return '<section class="sec" aria-labelledby="phT"><div class="sec-head"><h2 id="phT">Photos</h2><a href="#photos">See all ›</a></div>' + photoGrid(list.slice(0, n)) + '</section>';
+    return '<section class="sec strip" aria-labelledby="phT"><div class="sec-head"><h2 id="phT">Photos</h2><a href="#photos">See all ›</a></div>' + photoGrid(list.slice(0, n)) + '</section>';
   }
   function factItems() {
     var auto = S.items.filter(function (it) { return it.category === 'funfact' && matches(it); }).map(function (it) {
@@ -315,7 +327,7 @@
   function viewNews() { return feed(S.items.filter(matches), true, 'All News'); }
   function viewPhotos() {
     var list = photoItems();
-    return '<section class="sec"><div class="sec-head"><h2>Photos</h2><span class="note">' + list.length + ' photos</span></div>' +
+    return '<section class="sec"><div class="sec-head"><h2>Photos</h2><span class="note">' + list.length + ' posts</span></div>' +
       (list.length ? photoGrid(list.slice(0, 120)) : '<div class="empty">No photos yet.</div>') + '</section>';
   }
   function viewFacts() {

@@ -1,7 +1,7 @@
 name: Auto update loop
 
 # Lich "schedule" cua GitHub hay bi bo luot -> workflow nay tu chay vong lap:
-# cap nhat nguon mien phi moi gio (phut 17), X luc 10h & 18h gio VN,
+# cap nhat KQ & YouTube moi gio (phut 17), bao chi & X luc 10h & 18h gio VN,
 # chay ~5h40 roi tu goi lai chinh no (workflow_dispatch bang GITHUB_TOKEN duoc phep).
 on:
   workflow_dispatch:
