@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T09:17:22Z",
+ "updated": "2026-11-29T10:17:01Z",
  "items": [
   {
    "id": "news:ateeztokickoffeuropeanlegofzerotoallworldtourinmarch",
@@ -484,6 +484,28 @@
    "fetched": "2026-11-28T05:17:00Z",
    "img_hash": [],
    "topic": "tda8017da0b"
+  },
+  {
+   "id": "news:ateezconfirmsamsterdamandantwerpshowsfor2027tour",
+   "source": "news",
+   "platform": "News",
+   "account": "KarloBag.eu",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUEVrYjdWcGFpeG01R1VPeVhJaU1DLXFpeGZqZGZBQVlncjE0akJvaWZLQVRyU2hvbFN3OVlJVTAyVms3THFfZWF3YVIyTWxTdHZXV19jV0VFbHN0MUFqVUJiZXNfNFNOQ2pXNTd5clhTUTBYMHNITnhicVcwTVJJZXp5YVFTT1p3bHVvaXFDLXVWaldFS0FEVjVmMEFMOE1CQ3lvT2NtUUxMbmh5d2YtNG1SY1FqWWc?oc=5",
+   "title": "ATEEZ confirms Amsterdam and Antwerp shows for 2027 tour",
+   "text": "ATEEZ confirms Amsterdam and Antwerp shows for 2027 tour KarloBag.eu",
+   "images": [],
+   "published": "2026-11-28T03:58:52Z",
+   "category": "tour",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ confirms Amsterdam and Antwerp shows for 2027 tour",
+   "summary_en": "ATEEZ has confirmed concerts in Amsterdam and Antwerp as part of their 2027 tour, according to KarloBag.eu. No show dates or ticket details were included in the report.",
+   "ai": "en",
+   "category_label": "Concert/Tour",
+   "fetched": "2026-11-29T10:17:01Z",
+   "img_hash": [],
+   "topic": "ta36456d286"
   },
   {
    "id": "news:ateezsjungwooyoungcelebratesbirthdaywithroyalthemeandfanadvice",
