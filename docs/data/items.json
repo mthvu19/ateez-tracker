@@ -1,6 +1,78 @@
 {
- "updated": "2026-11-29T10:17:01Z",
+ "updated": "2026-11-29T11:17:00Z",
  "items": [
+  {
+   "id": "x:2126978986924486803",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2126978986924486803",
+   "title": "@ATEEZofficial #ATEEZ #에이티즈 #YUNHO @ATEEZofficial—2",
+   "text": "@ATEEZofficial #ATEEZ #에이티즈 #YUNHO @ATEEZofficial—2",
+   "images": [
+    "https://pbs.twimg.com/media/HYSMEhOa4AAvIb2.jpg",
+    "https://pbs.twimg.com/media/HYSME1EacAARYPQ.jpg",
+    "https://pbs.twimg.com/media/HYSMFH7bAAAbk-f.jpg",
+    "https://pbs.twimg.com/media/HYSMFa2boAE0IvL.jpg",
+    "https://pbs.twimg.com/media/HYSMFvgb0AAfmAS.jpg",
+    "https://pbs.twimg.com/media/HYSMGItasAAII7G.jpg",
+    "https://pbs.twimg.com/media/HYSMGcmbsAAEj-f.jpg",
+    "https://pbs.twimg.com/media/HYSMG1IaIAALv_V.jpg",
+    "https://pbs.twimg.com/media/HYSMHSAbIAAIUTd.jpg"
+   ],
+   "published": "2026-11-29T09:58:02Z",
+   "category": "sns",
+   "members": [
+    "Yunho"
+   ],
+   "events": [],
+   "title_en": "Yunho appears in new ATEEZ post on X",
+   "summary_en": "A post on X tagged with Yunho's name and the ATEEZ hashtags was shared, but the text gives no further details.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-11-29T11:17:00Z",
+   "img_hash": [
+    "100223e1d0c8e868",
+    "5b7b6971f9f9f0e4",
+    "3f7f366160606363",
+    "782000400109060e",
+    "78607139f9f9f8f0",
+    "023676f1d1e933b2",
+    "2109415363606177",
+    "18c8dcdcd4c1ab5b",
+    "1f7d34703131310f"
+   ],
+   "topic": "t90f2e24e8c"
+  },
+  {
+   "id": "x:2126978930452389952",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2126978930452389952",
+   "title": "[🎬]  On set with YUNHO for Maison Kitsuné Fall-Winter 2026.​An exclusive look behind the scenes.",
+   "text": "[🎬]  On set with YUNHO for Maison Kitsuné Fall-Winter 2026.​An exclusive look behind the scenes.\n.\n#ATEEZ #에이티즈 #YUNHO @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2126978899217448960/img/tNgpQmSO0-TratT_.jpg"
+   ],
+   "published": "2026-11-29T09:57:49Z",
+   "category": "video",
+   "members": [
+    "Yunho"
+   ],
+   "events": [],
+   "title_en": "Behind-the-scenes look at Yunho's Maison Kitsuné shoot",
+   "summary_en": "A behind-the-scenes video shows Yunho on set for the Maison Kitsuné Fall-Winter 2026 campaign. The clip was shared on X.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-11-29T11:17:00Z",
+   "img_hash": [
+    "1f31e9c938383c4c"
+   ],
+   "topic": "tcae931a0b0"
+  },
   {
    "id": "news:ateeztokickoffeuropeanlegofzerotoallworldtourinmarch",
    "source": "news",
@@ -24,6 +96,32 @@
    "topic": "ta36456d286"
   },
   {
+   "id": "x:2126891953380094362",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2126891953380094362",
+   "title": "[📷] 2027 SEASON'S GREETINGS PARALLELTEEZ",
+   "text": "[📷] 2027 SEASON'S GREETINGS PARALLELTEEZ\n\nHongjoong: Film Director\nSeonghwa: Model\nYunho: Doctor\nYeosang: Mechanic\nSan: Pilot\nMingi: Flight Attendant\nWooyoung: Operator\nJongho: Actor\n\n#ATEEZ #에이티즈 @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HYQ89KvaAAACCYS.jpg"
+   ],
+   "published": "2026-11-29T04:12:12Z",
+   "category": "official",
+   "members": [],
+   "events": [],
+   "title_en": "2027 Season's Greetings \"PARALLELTEEZ\" reveals alternate jobs",
+   "summary_en": "The 2027 Season's Greetings \"PARALLELTEEZ\" concept gives each member a different job: Hongjoong is a film director, Seonghwa a model, Yunho a doctor, Yeosang a mechanic, San a pilot, Mingi a flight attendant, Wooyoung an operator, and Jongho an actor.",
+   "ai": "en",
+   "category_label": "Official Announcement",
+   "fetched": "2026-11-29T11:17:00Z",
+   "img_hash": [
+    "24081d1d56d4db9b"
+   ],
+   "topic": "t2351c48efc"
+  },
+  {
    "id": "yt:Mrw4b59-j_w",
    "source": "youtube",
    "platform": "YouTube",
@@ -44,6 +142,32 @@
    "ai": "en",
    "category_label": "Video",
    "fetched": "2026-11-29T04:17:01Z",
+   "topic": "t50dfbf3f43"
+  },
+  {
+   "id": "x:2126888887574487216",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficial",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficial/status/2126888887574487216",
+   "title": "[🎬] ATEEZ(에이티즈) - 2027 SEASON’S GREETINGS Preview video",
+   "text": "[🎬] ATEEZ(에이티즈) - 2027 SEASON’S GREETINGS Preview video\n\nhttps://youtu.be/Mrw4b59-j_w\n\n#ATEEZ #에이티즈 #2027SEASONSGREETINGS",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2126264135428300800/img/b96_f58WBV4YRNbv.jpg"
+   ],
+   "published": "2026-11-29T04:00:01Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ drops preview video for 2027 Season's Greetings",
+   "summary_en": "ATEEZ's official X account shared a preview video for the group's 2027 SEASON'S GREETINGS. The clip is available on YouTube.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-11-29T11:17:00Z",
+   "img_hash": [
+    "272727aeeeecedeb"
+   ],
    "topic": "t50dfbf3f43"
   },
   {
@@ -194,6 +318,28 @@
    "fetched": "2026-11-28T22:17:01Z",
    "img_hash": [],
    "topic": "tdb6daa5f15"
+  },
+  {
+   "id": "news:ateezbad2026",
+   "source": "news",
+   "platform": "News",
+   "account": "IMDb",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWDJWaGsyS24wRzZNaUFmbFhndlEyOHJMdC1oWENqWmZuZDM1bE1QMzJuU3lxRDVqUXdqQ3hWUEN6YWhUTjhWcmZCSmlZVC1tUjNkMkdfa01IbGJ6NnVTRTdhaWN6UDZ4SzNkUnYyakpURUlMa1hpdFpYVjdfeWVfSGdEb0s5VTJF?oc=5",
+   "title": "Ateez: Bad (2026)",
+   "text": "Ateez: Bad (2026) IMDb",
+   "images": [],
+   "published": "2026-11-28T21:32:59Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "IMDb lists new ATEEZ title \"Ateez: Bad (2026)\"",
+   "summary_en": "IMDb has added an entry titled \"Ateez: Bad (2026).\" The listing has no further details such as a release date or description.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-11-29T11:17:00Z",
+   "img_hash": [],
+   "topic": "t103be221df"
   },
   {
    "id": "news:marvelrivalsteamsupwithateezforkpopcollaboration",
