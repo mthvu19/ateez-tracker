@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:50:01Z",
+ "updated": "2026-11-29T11:51:31Z",
  "items": [
   {
    "id": "x:2126978986924486803",
@@ -169,6 +169,28 @@
     "272727aeeeecedeb"
    ],
    "topic": "t50dfbf3f43"
+  },
+  {
+   "id": "news:ateezkhuấyđộng7thànhphốchâuâukhởiđầutạilondonvàotháng3",
+   "source": "news",
+   "platform": "News",
+   "account": "씨네플레이",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IMFZmeUNqWG5VWWRPeEFlcFU4MF9rTktMUXUxLW44d3VVU08weHV6Qk5KQVVSaldocjFSc3M3aDlRTG5GYXV2ODl0MjAtQ2V3a0xwRy1xYWM1T3M?oc=5",
+   "title": "ATEEZ khuấy động 7 thành phố châu Âu, khởi đầu tại London vào tháng 3",
+   "text": "ATEEZ khuấy động 7 thành phố châu Âu, khởi đầu tại London vào tháng 3 씨네플레이",
+   "images": [],
+   "published": "2026-11-29T03:25:26Z",
+   "category": "tour",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ to Hit 7 European Cities, Kicking Off in London in March",
+   "summary_en": "ATEEZ will bring their tour to seven cities across Europe, starting in London in March. The report does not give an exact date or year for the London show.",
+   "ai": "en",
+   "category_label": "Concert/Tour",
+   "fetched": "2026-11-29T11:51:31Z",
+   "img_hash": [],
+   "topic": "ta36456d286"
   },
   {
    "id": "news:ateeztobringzerotoalltoseveneuropeancitiesstartinginlondoninmarch",
