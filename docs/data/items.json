@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T04:17:21Z",
+ "updated": "2026-11-29T05:17:01Z",
  "items": [
   {
    "id": "yt:Mrw4b59-j_w",
@@ -23,6 +23,28 @@
    "category_label": "Video",
    "fetched": "2026-11-29T04:17:01Z",
    "topic": "t50dfbf3f43"
+  },
+  {
+   "id": "news:ateeztobringzerotoalltoseveneuropeancitiesstartinginlondoninmarch",
+   "source": "news",
+   "platform": "News",
+   "account": "씨네플레이",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wbUN3T3UwZURJTFljdThzTUVIWGsxandxQ3ZlQTl3YXZZSTR1MXNRQVJYbzRlV1ptcGgzRUlCRXZZLW4xY0pySEdJMnBNRzN6UWlpRU9zbW5UQ0U?oc=5",
+   "title": "ATEEZ to Bring 'ZERO TO ALL' to Seven European Cities, Starting in London in March",
+   "text": "ATEEZ to Bring 'ZERO TO ALL' to Seven European Cities, Starting in London in March 씨네플레이",
+   "images": [],
+   "published": "2026-11-29T03:25:26Z",
+   "category": "tour",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ to Bring ZERO TO ALL to Seven European Cities, Starting in London in March",
+   "summary_en": "ATEEZ will take their ZERO TO ALL tour to seven European cities, kicking off in London in March. No exact dates were given in the report.",
+   "ai": "en",
+   "category_label": "Concert/Tour",
+   "fetched": "2026-11-29T05:17:01Z",
+   "img_hash": [],
+   "topic": "ta36456d286"
   },
   {
    "id": "news:기혼상이선민에이티즈김유정제치고라이징스타파워1위",
