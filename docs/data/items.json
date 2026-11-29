@@ -1,6 +1,29 @@
 {
- "updated": "2026-11-29T03:17:00Z",
+ "updated": "2026-11-29T04:17:01Z",
  "items": [
+  {
+   "id": "yt:Mrw4b59-j_w",
+   "source": "youtube",
+   "platform": "YouTube",
+   "account": "ATEEZ",
+   "tier": "official",
+   "url": "https://www.youtube.com/watch?v=Mrw4b59-j_w",
+   "title": "ATEEZ(에이티즈) - 2027 SEASON’S GREETINGS Preview video",
+   "text": "▶ ATEEZ Official Platform:\nhttp://ateez.kqent.com\n▶ ATEEZ Official X:\nhttps://twitter.com/ATEEZofficial\n▶ ATEEZ Official Instagram:\nhttps://instagram.com/ATEEZ_official_\n▶ ATEEZ Official TikTok:\nhttps://www.tiktok.com/@ateez_official_\n▶ ATEEZ Official Facebook:\nhttps://facebook.com/ATEEZofficial\n\n#ATEEZ #에이티즈 #2027SEASONSGREETINGS",
+   "images": [
+    "https://i2.ytimg.com/vi/Mrw4b59-j_w/hqdefault.jpg"
+   ],
+   "published": "2026-11-29T04:00:02Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ Drops Preview Video for 2027 Season's Greetings",
+   "summary_en": "ATEEZ has shared a preview video for their 2027 SEASON'S GREETINGS on YouTube. The post's description lists the group's official links across X, Instagram, TikTok, and Facebook, but no release dates are given.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-11-29T04:17:01Z",
+   "topic": "t50dfbf3f43"
+  },
   {
    "id": "news:기혼상이선민에이티즈김유정제치고라이징스타파워1위",
    "source": "news",
