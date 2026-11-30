@@ -1,6 +1,129 @@
 {
- "updated": "2026-11-30T10:17:23Z",
+ "updated": "2026-11-30T11:17:00Z",
  "items": [
+  {
+   "id": "x:2127358934017352127",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2127358934017352127",
+   "title": "[🎬] No hands",
+   "text": "[🎬] No hands\n\n#ATEEZ #에이티즈 #CHOISAN",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2127358904220962817/img/RZuyhp5IQQRqB2S7.jpg"
+   ],
+   "published": "2026-11-30T11:07:48Z",
+   "category": "video",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San featured in new No hands video clip",
+   "summary_en": "A video titled No hands featuring San was posted, tagged with his name CHOISAN.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-11-30T11:17:00Z",
+   "img_hash": [
+    "0b4b360d0f0f8f0f"
+   ],
+   "topic": "td9c2d1ab64"
+  },
+  {
+   "id": "x:2127357857263972673",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficial",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficial/status/2127357857263972673",
+   "title": "[🎬] No hands",
+   "text": "[🎬] No hands\n\n🔗 https://youtu.be/FSkWupqalY4\n🔗 https://vt.tiktok.com/ZSsa8eLeQ/\n🔗 https://bit.ly/4tsQA2d \n\n#ATEEZ #에이티즈",
+   "images": [],
+   "published": "2026-11-30T11:03:32Z",
+   "category": "sns",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ shares 'No hands' video teaser links on X",
+   "summary_en": "ATEEZ's official X account posted a film-emoji update for 'No hands', linking to the YouTube Shorts video, a TikTok clip, and another link.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-11-30T11:17:00Z",
+   "img_hash": [],
+   "topic": "td9c2d1ab64"
+  },
+  {
+   "id": "yt:FSkWupqalY4",
+   "source": "youtube",
+   "platform": "YouTube",
+   "account": "ATEEZ",
+   "tier": "official",
+   "url": "https://www.youtube.com/shorts/FSkWupqalY4",
+   "title": "No hands #Shorts",
+   "text": "No hands\n\n#ATEEZ #에이티즈",
+   "images": [
+    "https://i3.ytimg.com/vi/FSkWupqalY4/hqdefault.jpg"
+   ],
+   "published": "2026-11-30T11:00:02Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ drops 'No hands' Shorts video on YouTube",
+   "summary_en": "ATEEZ posted a new YouTube Shorts video titled 'No hands' on their official channel.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-11-30T11:17:00Z",
+   "topic": "td9c2d1ab64"
+  },
+  {
+   "id": "x:2127348272880926731",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2127348272880926731",
+   "title": "[🎬] ATEEZ(에이티즈) log_logbook#241",
+   "text": "[🎬] ATEEZ(에이티즈) log_logbook#241\n\n• Men's Folio x YUNHO\n\n▶️ https://youtu.be/UgtYsmUqds4\n\n#ATEEZ #에이티즈 #ATEEZ_log @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2127348235366957056/img/USfddjrkWqTMK9mK.jpg"
+   ],
+   "published": "2026-11-30T10:25:27Z",
+   "category": "video",
+   "members": [
+    "Yunho"
+   ],
+   "events": [],
+   "title_en": "Yunho takes part in Men's Folio segment for ATEEZ log_logbook #241",
+   "summary_en": "Yunho is featured in a Men's Folio segment in the latest log_logbook #241 episode, shared by ATEEZ's Japanese fan account.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-11-30T11:17:00Z",
+   "img_hash": [
+    "07ceb238684ee4c4"
+   ],
+   "topic": "t1ac98bd18c"
+  },
+  {
+   "id": "x:2127341888063566260",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficial",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficial/status/2127341888063566260",
+   "title": "[🎬] ATEEZ(에이티즈) log_logbook#241",
+   "text": "[🎬] ATEEZ(에이티즈) log_logbook#241\n\nhttps://youtu.be/UgtYsmUqds4\n\n#ATEEZ #에이티즈 #ATEEZ_log",
+   "images": [],
+   "published": "2026-11-30T10:00:04Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ drops new log_logbook #241 video",
+   "summary_en": "ATEEZ released the latest episode of their log_logbook series, log_logbook #241, on YouTube.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-11-30T11:17:00Z",
+   "img_hash": [],
+   "topic": "tfc5a09c11b"
+  },
   {
    "id": "yt:UgtYsmUqds4",
    "source": "youtube",
@@ -23,6 +146,116 @@
    "category_label": "Video",
    "fetched": "2026-11-30T10:17:01Z",
    "topic": "tfc5a09c11b"
+  },
+  {
+   "id": "x:2127326775105790319",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficialjp",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficialjp/status/2127326775105790319",
+   "title": "[📢]「MUSIC EXPO 2026 in TAIPEI ARENA」放送決定！",
+   "text": "[📢]「MUSIC EXPO 2026 in TAIPEI ARENA」放送決定！\n\n📺 NHK総合「MUSIC EXPO 2026 in TAIPEI ARENA」\n📅 2026年12月11日(金)夜10:30～11:29\n\n📺 NHK BS 「MUSIC EXPO 2026 in TAIPEI ARENA SPECIAL EDETION」\n📅 2027年1月3日(日)0:00～1:59 ※1月2日(土)深夜\n\nhttps://t.co/ss7Qgcdurj\n\n#ATEEZ #에이티즈 #エイティーズ \n#MUSICEXPOLIVE2026",
+   "images": [],
+   "published": "2026-11-30T09:00:01Z",
+   "category": "press",
+   "members": [],
+   "events": [
+    {
+     "label": "MUSIC EXPO 2026 in TAIPEI ARENA broadcast on NHK General",
+     "start": "2026-12-11T13:30:00Z",
+     "end": "2026-12-11T14:29:00Z",
+     "has_time": true
+    },
+    {
+     "label": "MUSIC EXPO 2026 in TAIPEI ARENA SPECIAL EDITION on NHK BS",
+     "start": "2027-01-02T15:00:00Z",
+     "end": "2027-01-02T16:59:00Z",
+     "has_time": true
+    }
+   ],
+   "title_en": "MUSIC EXPO 2026 in TAIPEI ARENA set to air on NHK",
+   "summary_en": "ATEEZ's MUSIC EXPO 2026 in TAIPEI ARENA performance will air on NHK General on December 11 from 10:30 PM to 11:29 PM JST, with a special edition on NHK BS on January 3, 2027 from 0:00 to 1:59 AM.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-11-30T11:17:00Z",
+   "img_hash": [],
+   "topic": "t4ef789d60e"
+  },
+  {
+   "id": "x:2127281480665534662",
+   "source": "x",
+   "platform": "X",
+   "account": "@kpopstorecokr1 (repost by @ATEEZofficial)",
+   "tier": "official",
+   "url": "https://x.com/kpopstorecokr1/status/2127281480665534662",
+   "title": "#ATEEZ - 15TH MINI ALBUM [GOLDEN HOUR : Part.6] FAN SIGN EVENT 🏴‍☠️",
+   "text": "#ATEEZ - 15TH MINI ALBUM [GOLDEN HOUR : Part.6] FAN SIGN EVENT 🏴‍☠️\n\n📅응모 기간 : 11.30 (MON) 03:00PM ~ 12.02 (WED) 11:59PM(KST)  \n\n💌사인회 일정 : 12.17 (THU)\n * 이벤트 시작 시간은 당첨자에 한해 개별 안내 예정입니다.\n\n🫓전 구매 고객 특전 포토카드 호빵티즈 VER. 증정!\n\nLINK : https://t.co/lrRROVOQk1\n\n@ATEEZofficial\n\n#ATEEZ #에이티즈\n#GOLDENHOUR #GOLDENHOUR_Part6",
+   "images": [
+    "https://pbs.twimg.com/media/HYWd_ppbgAATjkI.jpg",
+    "https://pbs.twimg.com/media/HYWd_pma4AETi34.jpg",
+    "https://pbs.twimg.com/media/HYWd_pqacAA5oG-.jpg"
+   ],
+   "published": "2026-11-30T06:00:02Z",
+   "category": "event",
+   "members": [],
+   "events": [
+    {
+     "label": "Fan sign event application period",
+     "start": "2026-11-30T06:00:00Z",
+     "end": "2026-12-02T14:59:00Z",
+     "has_time": true
+    },
+    {
+     "label": "GOLDEN HOUR : Part.6 fan sign event",
+     "start": "2026-12-16T15:00:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "GOLDEN HOUR : Part.6 fan sign event applications open until December 2",
+   "summary_en": "Applications for the GOLDEN HOUR : Part.6 fan sign event run from November 30 at 3:00 PM to December 2 at 11:59 PM KST, with the signing session scheduled for December 17. Every buyer also gets a Hobbang Teez photocard version as a purchase benefit, and event start times will be shared individually with winners.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-11-30T11:17:00Z",
+   "img_hash": [
+    "63e09c8686cc6931",
+    "b1cc8cac8e8ecad8",
+    "3bcccc889ccccc8c"
+   ],
+   "topic": "t788711aee4"
+  },
+  {
+   "id": "x:2127265213712052305",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2127265213712052305",
+   "title": "[📷] TEAL participated in ATEEZ GOLDEN HOUR : Part.6 Concept Photo Costume Design",
+   "text": "[📷] TEAL participated in ATEEZ GOLDEN HOUR : Part.6 Concept Photo Costume Design\n\n#ATEEZ #에이티즈 @ATEEZofficial\n#GOLDENHOUR #GOLDENHOUR_Part6",
+   "images": [
+    "https://pbs.twimg.com/media/HYWQZsrbYAALji7.jpg",
+    "https://pbs.twimg.com/media/HYWQaigboAAf-F1.jpg",
+    "https://pbs.twimg.com/media/HYWQbdGbMAErxq9.jpg",
+    "https://pbs.twimg.com/media/HYWQb04aoAAOoXz.jpg"
+   ],
+   "published": "2026-11-30T04:55:24Z",
+   "category": "release",
+   "members": [],
+   "events": [],
+   "title_en": "TEAL helped design costumes for GOLDEN HOUR : Part.6 concept photos",
+   "summary_en": "TEAL took part in the costume design for the concept photos of ATEEZ's GOLDEN HOUR : Part.6 album.",
+   "ai": "en",
+   "category_label": "Release",
+   "fetched": "2026-11-30T11:17:00Z",
+   "img_hash": [
+    "6169696979796979",
+    "626a6a6c646ae2c0",
+    "63e9e9e0c8e9e1e1",
+    "316072727279f160"
+   ],
+   "topic": "t9a9d8d2503"
   },
   {
    "id": "x:2127214055660343564",
@@ -258,37 +491,6 @@
    "fetched": "2026-11-30T03:17:00Z",
    "img_hash": [],
    "topic": "t9638d2a8a5"
-  },
-  {
-   "id": "news:ateezswooyoungtomakesurpriseonedayweathercastappearanceonjtbcsmorningondecember1",
-   "source": "news",
-   "platform": "News",
-   "account": "스타뉴스",
-   "tier": "news",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lelhnUHRJaHdCZFdyRFZGeHpkVjY1Y3ZyNUJsYl9lMnF6ZjBsb0ZUTDZaLU5yRmNidU1vb0IzTnNoUFBxMDRFdnVlWmNFUWVGZUZoX3FzUmFaN3dxenRsdjM5ZEJxS1VNZDdhR2xySXpCYXNDaTg4?oc=5",
-   "title": "ATEEZ's Wooyoung to make surprise one-day weather cast appearance on JTBC's \"Morning &\" on December 1",
-   "text": "ATEEZ's Wooyoung to make surprise one-day weather cast appearance on JTBC's \"Morning &\" on December 1 스타뉴스",
-   "images": [],
-   "published": "2026-11-29T23:11:14Z",
-   "category": "press",
-   "members": [
-    "Wooyoung"
-   ],
-   "events": [
-    {
-     "label": "Wooyoung weather caster appearance on JTBC's Morning &",
-     "start": "2026-11-30T15:00:00Z",
-     "end": null,
-     "has_time": true
-    }
-   ],
-   "title_en": "Wooyoung to make surprise one-day weather caster appearance on JTBC's Morning &",
-   "summary_en": "Wooyoung will make a surprise one-day appearance as a weather caster on JTBC's Morning & on December 1, delivering the forecast on air.",
-   "ai": "en",
-   "category_label": "Press",
-   "fetched": "2026-11-30T02:42:12Z",
-   "img_hash": [],
-   "topic": "tb6aa1d8c68"
   },
   {
    "id": "x:2127165447631954067",

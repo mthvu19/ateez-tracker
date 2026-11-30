@@ -19,15 +19,15 @@
   "ateez_charts": "1137652191886565376"
  },
  "x_since": {
-  "ATEEZofficial": "2127213219496497433",
-  "ATEEZofficialjp": "2126888937075716172",
+  "ATEEZofficial": "2127357857263972673",
+  "ATEEZofficialjp": "2127348932233814225",
   "ATEEZstaff": "2121650164746322402",
-  "ATEEZUD": "2127214055660343564",
-  "1024updates": "2127188871570166179",
+  "ATEEZUD": "2127348272880926731",
+  "1024updates": "2127358934017352127",
   "ateez_charts": "2127204721362608242",
   "kqent": "2125948576836755515"
  },
- "x_reads_total": 153,
+ "x_reads_total": 161,
  "dropped_ids": [
   "news:ateezscoresfourthno1onbillboard200withgoldenhourpart6",
   "news:ateezswooyoungturns27postsurpasses270000likes",
@@ -140,7 +140,16 @@
   "news:에이티즈k브랜드지수보이그룹부문첫정상bts코르티스제쳐",
   "news:에이티즈가부른마블게임신곡12월4일나온다",
   "news:에이티즈우영12월1일jtbc아침깜짝일일기상캐스터",
-  "news:에이티즈우영일일기상캐스터도전아침출격"
+  "news:에이티즈우영일일기상캐스터도전아침출격",
+  "news:ateezsmarvelrivalssongwhatactuallylauncheson4december",
+  "news:ateezswooyoungtobecomeonedayweathercasteronjtbcsmorningondecember1",
+  "news:ateezswooyoungtomakesurpriseonedayweathercastappearanceonjtbcsmorningondecember1",
+  "news:빌보드정상찍고뉴스까지접수에이티스우영내일jtbc아침일일기상캐스터출연",
+  "news:에이티즈10월보이그룹브랜드지수1위bts코르티스뒤이어",
+  "news:에이티즈k브랜드지수보이그룹첫1위세븐틴은10위권밖",
+  "news:에이티즈우영12월1일jtbc아침일일기상캐스터출격",
+  "news:에이티즈우영기상캐스터깜짝변신내일1일jtbc뜬다",
+  "news:에이티즈우영일일기상캐스터변신아침서색다른출근"
  ],
  "x_repost_init": {
   "ATEEZofficial": true,

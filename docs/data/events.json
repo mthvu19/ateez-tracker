@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:17:23Z",
+ "updated": "2026-11-30T11:17:00Z",
  "events": [
   {
    "label": "ATEEZ 2027 SEASON'S GREETINGS pre-orders (UNIVERSAL MUSIC STORE)",
@@ -160,6 +160,17 @@
    "members": []
   },
   {
+   "label": "Fan sign event application period",
+   "start": "2026-11-30T06:00:00Z",
+   "end": "2026-12-02T14:59:00Z",
+   "has_time": true,
+   "item_id": "x:2127281480665534662",
+   "title": "GOLDEN HOUR : Part.6 fan sign event applications open until December 2",
+   "url": "https://x.com/kpopstorecokr1/status/2127281480665534662",
+   "category": "event",
+   "members": []
+  },
+  {
    "label": "Wooyoung appears as weathercaster on JTBC Morning&",
    "start": "2026-11-30T15:00:00Z",
    "end": null,
@@ -180,19 +191,6 @@
    "item_id": "x:2127188871570166179",
    "title": "Wooyoung to appear as a one-day weathercaster on JTBC's Morning& on Dec 1",
    "url": "https://x.com/1024updates/status/2127188871570166179",
-   "category": "press",
-   "members": [
-    "Wooyoung"
-   ]
-  },
-  {
-   "label": "Wooyoung weather caster appearance on JTBC's Morning &",
-   "start": "2026-11-30T15:00:00Z",
-   "end": null,
-   "has_time": false,
-   "item_id": "news:ateezswooyoungtomakesurpriseonedayweathercastappearanceonjtbcsmorningondecember1",
-   "title": "Wooyoung to make surprise one-day weather caster appearance on JTBC's Morning &",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lelhnUHRJaHdCZFdyRFZGeHpkVjY1Y3ZyNUJsYl9lMnF6ZjBsb0ZUTDZaLU5yRmNidU1vb0IzTnNoUFBxMDRFdnVlWmNFUWVGZUZoX3FzUmFaN3dxenRsdjM5ZEJxS1VNZDdhR2xySXpCYXNDaTg4?oc=5",
    "category": "press",
    "members": [
     "Wooyoung"
@@ -331,6 +329,28 @@
    "members": []
   },
   {
+   "label": "MUSIC EXPO 2026 in TAIPEI ARENA broadcast on NHK General",
+   "start": "2026-12-11T13:30:00Z",
+   "end": "2026-12-11T14:29:00Z",
+   "has_time": true,
+   "item_id": "x:2127326775105790319",
+   "title": "MUSIC EXPO 2026 in TAIPEI ARENA set to air on NHK",
+   "url": "https://x.com/ATEEZofficialjp/status/2127326775105790319",
+   "category": "press",
+   "members": []
+  },
+  {
+   "label": "GOLDEN HOUR : Part.6 fan sign event",
+   "start": "2026-12-16T15:00:00Z",
+   "end": null,
+   "has_time": false,
+   "item_id": "x:2127281480665534662",
+   "title": "GOLDEN HOUR : Part.6 fan sign event applications open until December 2",
+   "url": "https://x.com/kpopstorecokr1/status/2127281480665534662",
+   "category": "event",
+   "members": []
+  },
+  {
    "label": "2027 SEASON'S GREETINGS release",
    "start": "2026-12-28T15:00:00Z",
    "end": null,
@@ -364,6 +384,17 @@
    "members": [
     "San"
    ]
+  },
+  {
+   "label": "MUSIC EXPO 2026 in TAIPEI ARENA SPECIAL EDITION on NHK BS",
+   "start": "2027-01-02T15:00:00Z",
+   "end": "2027-01-02T16:59:00Z",
+   "has_time": false,
+   "item_id": "x:2127326775105790319",
+   "title": "MUSIC EXPO 2026 in TAIPEI ARENA set to air on NHK",
+   "url": "https://x.com/ATEEZofficialjp/status/2127326775105790319",
+   "category": "press",
+   "members": []
   },
   {
    "label": "2027 ZERO TO ALL in Incheon",
