@@ -20,14 +20,14 @@
  },
  "x_since": {
   "ATEEZofficial": "2127357857263972673",
-  "ATEEZofficialjp": "2127348932233814225",
+  "ATEEZofficialjp": "2127361278234829150",
   "ATEEZstaff": "2121650164746322402",
-  "ATEEZUD": "2127348272880926731",
+  "ATEEZUD": "2127366836337709126",
   "1024updates": "2127358934017352127",
   "ateez_charts": "2127204721362608242",
   "kqent": "2125948576836755515"
  },
- "x_reads_total": 161,
+ "x_reads_total": 164,
  "dropped_ids": [
   "news:ateezscoresfourthno1onbillboard200withgoldenhourpart6",
   "news:ateezswooyoungturns27postsurpasses270000likes",
@@ -149,7 +149,8 @@
   "news:에이티즈k브랜드지수보이그룹첫1위세븐틴은10위권밖",
   "news:에이티즈우영12월1일jtbc아침일일기상캐스터출격",
   "news:에이티즈우영기상캐스터깜짝변신내일1일jtbc뜬다",
-  "news:에이티즈우영일일기상캐스터변신아침서색다른출근"
+  "news:에이티즈우영일일기상캐스터변신아침서색다른출근",
+  "x:2127358934017352127"
  ],
  "x_repost_init": {
   "ATEEZofficial": true,

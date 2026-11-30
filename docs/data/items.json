@@ -1,29 +1,84 @@
 {
- "updated": "2026-11-30T13:17:00Z",
+ "updated": "2026-11-30T13:26:32Z",
  "items": [
   {
-   "id": "x:2127358934017352127",
+   "id": "x:2127366836337709126",
    "source": "x",
    "platform": "X",
-   "account": "@1024updates",
+   "account": "@ATEEZUD",
    "tier": "fan",
-   "url": "https://x.com/1024updates/status/2127358934017352127",
-   "title": "[🎬] No hands",
-   "text": "[🎬] No hands\n\n#ATEEZ #에이티즈 #CHOISAN",
+   "url": "https://x.com/ATEEZUD/status/2127366836337709126",
+   "title": "[🎬] SAN and WOOYOUNG with Cookie and the owner update",
+   "text": "[🎬] SAN and WOOYOUNG with Cookie and the owner update\n.\n#ATEEZ #에이티즈 #CHOISAN #WOOYOUNG @ATEEZofficial",
    "images": [
-    "https://pbs.twimg.com/amplify_video_thumb/2127358904220962817/img/RZuyhp5IQQRqB2S7.jpg"
+    "https://pbs.twimg.com/amplify_video_thumb/2127366551192121344/img/YRzexxmLgHmD5ut_.jpg",
+    "https://pbs.twimg.com/media/HYXsoOJaIAAitEp.jpg",
+    "https://pbs.twimg.com/amplify_video_thumb/2127366596792668160/img/vCwQqPfRn2kQUpow.jpg",
+    "https://pbs.twimg.com/media/HYXsqvhb0AAnwJD.jpg",
+    "https://pbs.twimg.com/media/HYXsresaMAE-uPs.jpg",
+    "https://pbs.twimg.com/media/HYXssjTacAAmPIv.jpg",
+    "https://pbs.twimg.com/media/HYXstVra0AADDZP.jpg",
+    "https://pbs.twimg.com/media/HYXsurrbsAA7lv-.jpg",
+    "https://pbs.twimg.com/media/HYXsvasbAAAK2uH.jpg",
+    "https://pbs.twimg.com/amplify_video_thumb/2127366716661624832/img/nNR-coB3T0SEE4pc.jpg",
+    "https://pbs.twimg.com/amplify_video_thumb/2127366740531380224/img/uQ8kBxHRQlxXAAmA.jpg",
+    "https://pbs.twimg.com/amplify_video_thumb/2127366773918113792/img/ZiI8-q1rjZHD8_Di.jpg",
+    "https://pbs.twimg.com/media/HYXs1CAbkAA9qR5.jpg",
+    "https://pbs.twimg.com/media/HYXs10OawAAqD40.jpg"
    ],
-   "published": "2026-11-30T11:07:48Z",
+   "published": "2026-11-30T11:39:13Z",
+   "category": "video",
+   "members": [
+    "San",
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "San and Wooyoung share a new video with Cookie and the owner",
+   "summary_en": "San and Wooyoung posted a new video featuring Cookie and the owner, shared by the official ATEEZ account on X. No upcoming dates were mentioned.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-11-30T13:26:32Z",
+   "img_hash": [
+    "4e33f8ec7078dc48",
+    "4fc3da9911cbc88c",
+    "783238120f0a1554",
+    "d2599e9b9959ced8",
+    "afa39c39787878f8",
+    "0a084e1e0c0ca6e9",
+    "32245c3cbcfcde9b",
+    "f2f0d898dccc68ec",
+    "172c8c9c9c6c50b1",
+    "312999a3a3cb6161",
+    "f2f27fb333929097",
+    "64189eb69074c5c7",
+    "d2d2c323333307c0",
+    "1a1c1f1f33732b1d"
+   ],
+   "topic": "t9f7e4e6e3a"
+  },
+  {
+   "id": "x:2127364207498997770",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2127364207498997770",
+   "title": "[🎬] No hands",
+   "text": "[🎬] No hands\n\n🔗 https://youtube.com/shorts/FSkWupqalY4?si=wriyQKANG_x7zQ0\n🔗 https://vt.tiktok.com/ZSsaFA6YG/\n🔗 https://www.instagram.com/reel/DgXP48tBGrA/?gwpx=Ym44YmhkcmVxMHl2\n\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2127364182710636544/img/m2-RJWKzf1nHPtxH.jpg"
+   ],
+   "published": "2026-11-30T11:28:46Z",
    "category": "video",
    "members": [
     "San"
    ],
    "events": [],
-   "title_en": "San featured in new No hands video clip",
-   "summary_en": "A video titled No hands featuring San was posted, tagged with his name CHOISAN.",
+   "title_en": "San's new short video \"No Hands\" goes up on YouTube, TikTok and Instagram",
+   "summary_en": "A new short video titled \"No Hands\" featuring San has been released across YouTube Shorts, TikTok and Instagram Reels. No upcoming dates were mentioned.",
    "ai": "en",
    "category_label": "Video",
-   "fetched": "2026-11-30T11:17:00Z",
+   "fetched": "2026-11-30T13:26:32Z",
    "img_hash": [
     "0b4b360d0f0f8f0f"
    ],
