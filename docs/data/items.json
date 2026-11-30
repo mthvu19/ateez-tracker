@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:26:32Z",
+ "updated": "2026-11-30T13:30:03Z",
  "items": [
   {
    "id": "x:2127366836337709126",
@@ -279,6 +279,28 @@
     "3bcccc889ccccc8c"
    ],
    "topic": "t788711aee4"
+  },
+  {
+   "id": "news:플레이브스타트레이스스타덤차트음원부문1위탈환앤더블프렌치키싱2위에이티즈업3위",
+   "source": "news",
+   "platform": "News",
+   "account": "SPOTV NEWS",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SNFV5R2JnUy1OQkd4eENDcXJFemQzZ0c0a2dSMVZ6bllnS0JjWHpfMENUU3doaWJibzA3WkNCemRUWG5JeHpVNjk4YThuSnV6SDZ6Y1dqcXE1aTFfMDRobG1GdGR2a3pacE5fSFB3U0U?oc=5",
+   "title": "플레이브 '스타 트레이스', 스타덤차트 음원부문 1위 탈환…앤더블 '프렌치 키싱' 2위, 에이티즈 '업' 3위",
+   "text": "플레이브 '스타 트레이스', 스타덤차트 음원부문 1위 탈환…앤더블 '프렌치 키싱' 2위, 에이티즈 '업' 3위 SPOTV NEWS",
+   "images": [],
+   "published": "2026-11-30T05:59:36Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "PLAVE's 'Star Trace' Retakes No. 1 on Stardom Chart; ATEEZ's 'Up' Ranks Third",
+   "summary_en": "PLAVE's 'Star Trace' regained the No. 1 spot in the digital category of the Stardom chart, with 앤더블's 'French Kissing' in second place and ATEEZ's 'Up' in third.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-11-30T13:30:03Z",
+   "img_hash": [],
+   "topic": "t24ca47878e"
   },
   {
    "id": "x:2127265213712052305",
