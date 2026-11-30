@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:17:00Z",
+ "updated": "2026-11-30T02:42:12Z",
  "events": [
   {
    "label": "ATEEZ 2027 SEASON'S GREETINGS pre-orders (UNIVERSAL MUSIC STORE)",
@@ -158,6 +158,19 @@
    "url": "https://x.com/ATEEZofficial/status/2125545457917296700",
    "category": "release",
    "members": []
+  },
+  {
+   "label": "Wooyoung weather caster appearance on JTBC's Morning &",
+   "start": "2026-11-30T15:00:00Z",
+   "end": null,
+   "has_time": false,
+   "item_id": "news:ateezswooyoungtomakesurpriseonedayweathercastappearanceonjtbcsmorningondecember1",
+   "title": "Wooyoung to make surprise one-day weather caster appearance on JTBC's Morning &",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lelhnUHRJaHdCZFdyRFZGeHpkVjY1Y3ZyNUJsYl9lMnF6ZjBsb0ZUTDZaLU5yRmNidU1vb0IzTnNoUFBxMDRFdnVlWmNFUWVGZUZoX3FzUmFaN3dxenRsdjM5ZEJxS1VNZDdhR2xySXpCYXNDaTg4?oc=5",
+   "category": "press",
+   "members": [
+    "Wooyoung"
+   ]
   },
   {
    "label": "Domestic Membership Presale Verification",

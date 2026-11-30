@@ -1,6 +1,81 @@
 {
- "updated": "2026-11-30T02:17:00Z",
+ "updated": "2026-11-30T02:42:12Z",
  "items": [
+  {
+   "id": "news:마크에이티즈nct드림엠그라운드간판장식할마지막기회",
+   "source": "news",
+   "platform": "News",
+   "account": "iMBC 연예",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5LVBlOGZRNzFBRzZSa04wSl9VVTFWQnk5aVpnSG94QjJmeVZQVXFZMEpLenhxTUxselZSaEpGR19NT0xJbkp1ZVg2a1VpbVU4bDJRTENrRnNSakpXT1l0Mw?oc=5",
+   "title": "마크·에이티즈·NCT드림, '엠그라운드' 간판 장식할 마지막 기회",
+   "text": "마크·에이티즈·NCT드림, '엠그라운드' 간판 장식할 마지막 기회 iMBC 연예",
+   "images": [],
+   "published": "2026-11-30T01:09:00Z",
+   "category": "event",
+   "members": [],
+   "events": [],
+   "title_en": "Mark, ATEEZ and NCT DREAM get last chance to feature on M Ground signboard",
+   "summary_en": "Mark, ATEEZ and NCT DREAM have a final chance to have their names displayed on the M Ground signboard. The report gives no specific dates.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-11-30T02:42:12Z",
+   "img_hash": [],
+   "topic": "td5872b5b74"
+  },
+  {
+   "id": "news:에이티즈k브랜드지수보이그룹부문첫1위방탄소년단제쳤다",
+   "source": "news",
+   "platform": "News",
+   "account": "싱글리스트",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ENDUxX1BSVXc4LUwzcUVseTNxWW0xeW83eXdFVnR5dDY5ODN1MGZ3Y3FhMVBxSkFpaDVLbjR0aWMxV3lKY2RWTi1yMzFLVTJqUmFWdUViWVFuLWVuejhiNXZreFR1UQ?oc=5",
+   "title": "에이티즈, K-브랜드지수 보이그룹 부문 첫 1위…방탄소년단 제쳤다",
+   "text": "에이티즈, K-브랜드지수 보이그룹 부문 첫 1위…방탄소년단 제쳤다 싱글리스트",
+   "images": [],
+   "published": "2026-11-30T00:02:17Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ tops K-Brand Index boy group category for first time, beating BTS",
+   "summary_en": "ATEEZ ranked first in the boy group category of the K-Brand Index for the first time, overtaking BTS.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-11-30T02:42:12Z",
+   "img_hash": [],
+   "topic": "t70301e99f6"
+  },
+  {
+   "id": "news:ateezswooyoungtomakesurpriseonedayweathercastappearanceonjtbcsmorningondecember1",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lelhnUHRJaHdCZFdyRFZGeHpkVjY1Y3ZyNUJsYl9lMnF6ZjBsb0ZUTDZaLU5yRmNidU1vb0IzTnNoUFBxMDRFdnVlWmNFUWVGZUZoX3FzUmFaN3dxenRsdjM5ZEJxS1VNZDdhR2xySXpCYXNDaTg4?oc=5",
+   "title": "ATEEZ's Wooyoung to make surprise one-day weather cast appearance on JTBC's \"Morning &\" on December 1",
+   "text": "ATEEZ's Wooyoung to make surprise one-day weather cast appearance on JTBC's \"Morning &\" on December 1 스타뉴스",
+   "images": [],
+   "published": "2026-11-29T23:11:14Z",
+   "category": "press",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [
+    {
+     "label": "Wooyoung weather caster appearance on JTBC's Morning &",
+     "start": "2026-11-30T15:00:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "Wooyoung to make surprise one-day weather caster appearance on JTBC's Morning &",
+   "summary_en": "Wooyoung will make a surprise one-day appearance as a weather caster on JTBC's Morning & on December 1, delivering the forecast on air.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-11-30T02:42:12Z",
+   "img_hash": [],
+   "topic": "tb6aa1d8c68"
+  },
   {
    "id": "news:k팝대세에이티즈8인8색매력속으로",
    "source": "news",
