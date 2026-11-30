@@ -5,7 +5,9 @@
   "x:2125545457917296700|Entry deadline for UP streaming event 1 (GOLDEN HOUR : Part.6)|2026-11-29T14:59:00Z",
   "x:2125545748251148538|Entry deadline for UP streaming event 2 (GOLDEN HOUR : Part.6)|2026-11-29T14:59:00Z",
   "x:2126194310789951677|Meet & Call entry period|2026-11-29T14:59:00Z",
-  "x:2126873798070682111|Meet & Call entry deadline|2026-11-29T14:59:00Z"
+  "x:2126873798070682111|Meet & Call entry deadline|2026-11-29T14:59:00Z",
+  "x:2127188871570166179|Wooyoung one-day weathercaster appearance on JTBC Morning&|2026-11-30T15:00:00Z",
+  "x:2127214055660343564|Wooyoung appears as weathercaster on JTBC Morning&|2026-11-30T15:00:00Z"
  ],
  "x_user_ids": {
   "ateezofficial": "923415570522914819",
@@ -17,15 +19,15 @@
   "ateez_charts": "1137652191886565376"
  },
  "x_since": {
-  "ATEEZofficial": "2126888887574487216",
+  "ATEEZofficial": "2127213219496497433",
   "ATEEZofficialjp": "2126888937075716172",
   "ATEEZstaff": "2121650164746322402",
-  "ATEEZUD": "2126978986924486803",
-  "1024updates": "2126973225733390725",
-  "ateez_charts": "2126407897219252602",
+  "ATEEZUD": "2127214055660343564",
+  "1024updates": "2127188871570166179",
+  "ateez_charts": "2127204721362608242",
   "kqent": "2125948576836755515"
  },
- "x_reads_total": 143,
+ "x_reads_total": 153,
  "dropped_ids": [
   "news:ateezscoresfourthno1onbillboard200withgoldenhourpart6",
   "news:ateezswooyoungturns27postsurpasses270000likes",
@@ -130,7 +132,15 @@
   "news:에이티즈bts제쳤다k브랜드지수보이그룹1위세대교체가능성보여주는상징적변화",
   "news:에이티즈우영jtbc아침일일기상캐스터출연12월1일날씨전한다",
   "news:에이티즈우영빌보드정상찍고뉴스까지기상캐스터변신",
-  "news:에이티즈우영일일기상캐스터도전"
+  "news:에이티즈우영일일기상캐스터도전",
+  "news:wooyoungtransformsintoaweathercasterappearsonjtbcmorningnewsonthe1st",
+  "news:세븐틴k브랜드지수보이그룹부문top10이탈에이티즈첫1위등극",
+  "news:에이티즈k브랜드지수보이그룹부문첫1위bts2위",
+  "news:에이티즈k브랜드지수보이그룹부문첫1위방탄소년단제쳤다",
+  "news:에이티즈k브랜드지수보이그룹부문첫정상bts코르티스제쳐",
+  "news:에이티즈가부른마블게임신곡12월4일나온다",
+  "news:에이티즈우영12월1일jtbc아침깜짝일일기상캐스터",
+  "news:에이티즈우영일일기상캐스터도전아침출격"
  ],
  "x_repost_init": {
   "ATEEZofficial": true,
