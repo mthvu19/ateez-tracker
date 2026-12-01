@@ -22,15 +22,15 @@
   "ateez_charts": "1137652191886565376"
  },
  "x_since": {
-  "ATEEZofficial": "2127689168784416869",
+  "ATEEZofficial": "2127758002715599299",
   "ATEEZofficialjp": "2127696710965281149",
   "ATEEZstaff": "2121650164746322402",
-  "ATEEZUD": "2127710696599425368",
-  "1024updates": "2127676639719092536",
+  "ATEEZUD": "2127781357032296894",
+  "1024updates": "2127775063688544674",
   "ateez_charts": "2127661034731118944",
   "kqent": "2125948576836755515"
  },
- "x_reads_total": 209,
+ "x_reads_total": 218,
  "dropped_ids": [
   "news:ateezscoresfourthno1onbillboard200withgoldenhourpart6",
   "news:ateezswooyoungturns27postsurpasses270000likes",
@@ -178,7 +178,12 @@
   "x:2127662933736104267",
   "x:2127665757681258723",
   "x:2127689168784416869",
-  "x:2127710696599425368"
+  "x:2127710696599425368",
+  "x:2127739136086048889",
+  "x:2127748521029964281",
+  "x:2127748539229057446",
+  "x:2127748556379590888",
+  "x:2127775063688544674"
  ],
  "x_repost_init": {
   "ATEEZofficial": true,

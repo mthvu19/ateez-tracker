@@ -1,6 +1,145 @@
 {
- "updated": "2026-12-01T20:17:01Z",
+ "updated": "2026-12-01T20:54:38Z",
  "items": [
+  {
+   "id": "x:2127781357032296894",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2127781357032296894",
+   "title": "[📷] 261202 IG Story: SAN",
+   "text": "[📷] 261202 IG Story: SAN \n\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HYdl3WTacAAt-ha.jpg"
+   ],
+   "published": "2026-12-01T15:06:22Z",
+   "category": "sns",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San posts an Instagram story on December 2",
+   "summary_en": "San shared a new Instagram story dated December 2, 2026, tagged with the ATEEZ hashtags and the official account.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-01T20:54:38Z",
+   "img_hash": [
+    "00206d4531180431"
+   ],
+   "topic": "t01694ac3ca"
+  },
+  {
+   "id": "x:2127757109744042482",
+   "source": "x",
+   "platform": "X",
+   "account": "@HIGHER_twt (repost by @ATEEZofficial)",
+   "tier": "official",
+   "url": "https://x.com/HIGHER_twt/status/2127757109744042482",
+   "title": "🏴‍☠️ ATEEZ 'GOLDEN HOUR : Part.6'",
+   "text": "🏴‍☠️ ATEEZ 'GOLDEN HOUR : Part.6'\nSBS <인기가요> 1331회 컴백무대 독점 TIMEPIECE OPEN!\n\nSBS <인기가요> 1331회를 뜨겁게 장식한\nATEEZ의 ‘UP’ 컴백무대 TIMEPIECE가 오픈되었습니다 📸\n\nATEEZ의 ‘UP’ 컴백 무대를 담은 독점 TIMEPIECE를\n지금 바로 HIGHER에서 만나보세요 ✨\n\n🎁 ATINY를 위한 SPECIAL EVENT!\n12월 1일부터 12월 14일까지,\nHIGHER STORE에서 '[ATEEZ] SBS 인기가요 1331회 UP 컴백 스페셜 패키지' 를 구매하신 분들 중,\n추첨을 통해 ATEEZ 멤버들의 친필 사인이 담긴 TIMEPIECE 1종(랜덤)을 증정합니다!\n\n📅 12.01 ~ 12.14 | 'GOLDEN HOUR : Part.6' SBS <인기가요> 1331회 컴백무대 독점 TIMEPIECE\n📲 타임피스 바로가기 → https://t.co/fpIWdOh8im \n🛒 실물 타임피스 단독 판매 → https://t.co/TLWtkdi9le\n\n#ATEEZ #에이티즈 #GOLDENHOUR #GOLDENHOUR_Part6 #UP\n#TIMEPIECE #타임피스 #HIGHER #하이어",
+   "images": [
+    "https://pbs.twimg.com/media/HYdKonVbUAAM8fq.jpg",
+    "https://pbs.twimg.com/media/HYdKppjboAAF7E1.jpg",
+    "https://pbs.twimg.com/media/HYdKqaraQAAByD5.jpg"
+   ],
+   "published": "2026-12-01T13:30:01Z",
+   "category": "event",
+   "members": [],
+   "events": [
+    {
+     "label": "HIGHER Store signed TIMEPIECE lucky draw period",
+     "start": "2026-11-30T15:00:00Z",
+     "end": "2026-12-14T14:59:59Z",
+     "has_time": true
+    }
+   ],
+   "title_en": "HIGHER Store runs lucky draw for signed ATEEZ TIMEPIECE in 'UP' comeback package",
+   "summary_en": "HIGHER Store is running a special event for ATEEZ fans, where buyers of the 'ATEEZ SBS Inkigayo 1331 UP Comeback Special Package' from December 1 to 14 can enter a draw to win one random TIMEPIECE signed by the members. The 'GOLDEN HOUR : Part.6' TIMEPIECE featuring the SBS Inkigayo 1331 comeback stage is also sold separately.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-01T20:54:38Z",
+   "img_hash": [
+    "4e662f65658f0f0d",
+    "4e662f6b0f4f4349",
+    "2f4f6d6b0d1f4773"
+   ],
+   "topic": "t5e9636f66e"
+  },
+  {
+   "id": "x:2127750331589353888",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2127750331589353888",
+   "title": "[📷] 261201 IG: JONGHO",
+   "text": "[📷] 261201 IG: JONGHO\n\n\"겨울냄새\"\n.\nhttps://www.instagram.com/p/DgaBgr0E-wX/?lqvp=MXQzdW1sZTJteTVlbA==\n#ATEEZ #에이티즈 #JONGHO @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HYdJjSWaIAAoSgZ.jpg",
+    "https://pbs.twimg.com/media/HYdJj5ebwAAKY6X.jpg",
+    "https://pbs.twimg.com/media/HYdJkjAaMAAWIny.jpg",
+    "https://pbs.twimg.com/media/HYdJlJ8aAAAn8-r.jpg",
+    "https://pbs.twimg.com/media/HYdJl8jb0AEbp84.jpg",
+    "https://pbs.twimg.com/media/HYdJmpsaAAAR0ak.jpg",
+    "https://pbs.twimg.com/media/HYdJnZGaQAErt6f.jpg",
+    "https://pbs.twimg.com/media/HYdJn98acAE7wE-.jpg",
+    "https://pbs.twimg.com/media/HYdJooFbsAA1X7X.jpg",
+    "https://pbs.twimg.com/media/HYdJpQaaQAARnOi.jpg"
+   ],
+   "published": "2026-12-01T13:03:05Z",
+   "category": "sns",
+   "members": [
+    "Jongho"
+   ],
+   "events": [],
+   "title_en": "Jongho shares a winter-themed Instagram post captioned 'winter smell'",
+   "summary_en": "Jongho posted on Instagram on December 1 with the caption '겨울냄새' ('winter smell'), linking to the post.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-01T20:54:38Z",
+   "img_hash": [
+    "253175f0f1e96c64",
+    "96e2f1f874b3d8ec",
+    "1389b0f0e2e37a98",
+    "8856677179786070",
+    "315d9f93b9f973b8",
+    "1cabe2b1f4f4f4e8",
+    "8181512820749058",
+    "00008c19298b2d70",
+    "0b03211140687070",
+    "00e0c4e0e0d46cd0"
+   ],
+   "topic": "t9be592ebdf"
+  },
+  {
+   "id": "x:2127728628796727702",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2127728628796727702",
+   "title": "[🎬] 2026 GQ Night Event Preview Invitation — SAN Cut",
+   "text": "[🎬] 2026 GQ Night Event Preview Invitation — SAN Cut\n.\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2127728615228125184/img/giBJjgXRLlIjouca.jpg"
+   ],
+   "published": "2026-12-01T11:36:51Z",
+   "category": "video",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San features in a cut for the 2026 GQ Night Event preview invitation",
+   "summary_en": "A video cut of San was shared as part of the invitation for the 2026 GQ Night Event preview. No date or venue details are given in the post.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-01T20:54:38Z",
+   "img_hash": [
+    "32ce8c170383232b"
+   ],
+   "topic": "t78938c167e"
+  },
   {
    "id": "x:2127696710965281149",
    "source": "x",
