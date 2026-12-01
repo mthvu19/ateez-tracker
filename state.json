@@ -20,15 +20,15 @@
   "ateez_charts": "1137652191886565376"
  },
  "x_since": {
-  "ATEEZofficial": "2127594106801295387",
-  "ATEEZofficialjp": "2127601847531876770",
+  "ATEEZofficial": "2127689168784416869",
+  "ATEEZofficialjp": "2127696710965281149",
   "ATEEZstaff": "2121650164746322402",
-  "ATEEZUD": "2127537695677362337",
-  "1024updates": "2127540167863136258",
-  "ateez_charts": "2127587716522991658",
+  "ATEEZUD": "2127710696599425368",
+  "1024updates": "2127676639719092536",
+  "ateez_charts": "2127661034731118944",
   "kqent": "2125948576836755515"
  },
- "x_reads_total": 186,
+ "x_reads_total": 209,
  "dropped_ids": [
   "news:ateezscoresfourthno1onbillboard200withgoldenhourpart6",
   "news:ateezswooyoungturns27postsurpasses270000likes",
@@ -164,7 +164,19 @@
   "x:2127540167863136258",
   "news:ateezswooyoungtakesontheroleofweatherforecaster",
   "news:wooyoungtransformsintoaweathercasterappearsonjtbcmorningnewsondecember1",
-  "news:아시아아메리카를넘어유럽에닻을내린에이티즈내년3월유럽투어예고"
+  "news:아시아아메리카를넘어유럽에닻을내린에이티즈내년3월유럽투어예고",
+  "news:ateezaddextralondonandberlinshowstoeuropeanlegofworldtourzerotoall",
+  "news:브랜드평판라이징스타브랜드2026년11월빅데이터분석결과1위이선민2위에이티즈3위김유정",
+  "news:빅데이터로본다라이징스타2026년11월브랜드평판1위이선민2위에이티즈3위김유정",
+  "news:에이티즈우영날씨요정변신전국미세먼지bad수준",
+  "x:2127604636001734671",
+  "x:2127616678129471494",
+  "x:2127631410639028542",
+  "x:2127644859863605394",
+  "x:2127662933736104267",
+  "x:2127665757681258723",
+  "x:2127689168784416869",
+  "x:2127710696599425368"
  ],
  "x_repost_init": {
   "ATEEZofficial": true,

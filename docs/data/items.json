@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-01T10:17:00Z",
+ "updated": "2026-12-01T11:17:00Z",
  "items": [
+  {
+   "id": "x:2127696710965281149",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficialjp",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficialjp/status/2127696710965281149",
+   "title": "[📢] 西武新宿駅前のユニカビジョンにてATEEZ特集の放映決定！",
+   "text": "[📢] 西武新宿駅前のユニカビジョンにてATEEZ特集の放映決定！\n\n📅 2026年12月2日(水)～12月8日(火)\n🔗 https://ateez-official.jp/contents/1133577\n\n#ATEEZ #에이티즈 #エイティーズ \n#In_Your_Fantasy",
+   "images": [],
+   "published": "2026-12-01T09:30:01Z",
+   "category": "press",
+   "members": [],
+   "events": [
+    {
+     "label": "ATEEZ feature broadcast on Seibu Shinjuku Unicavision",
+     "start": "2026-12-01T15:00:00Z",
+     "end": "2026-12-07T15:00:00Z",
+     "has_time": true
+    }
+   ],
+   "title_en": "ATEEZ feature to air on Seibu Shinjuku station Unicavision screen",
+   "summary_en": "An ATEEZ feature will be broadcast on the Unicavision screen in front of Seibu Shinjuku Station in Japan from December 2 to 8, 2026.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-01T11:17:00Z",
+   "img_hash": [],
+   "topic": "t4cf155a910"
+  },
   {
    "id": "kq:6b0d3d708390fb64e9256325",
    "source": "kq",
@@ -49,6 +78,381 @@
    "topic": "t5585276914"
   },
   {
+   "id": "news:에이티즈우영길들여지지않은순수함과대담한에너지사이",
+   "source": "news",
+   "platform": "News",
+   "account": "W Korea",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOMVNXVVU1T3NRM0tyUmZRS2R5SlVSRWVuUUFfYTlwdFJWSmRsM1Y5MVVSSmpjcDd2Wl9kRmkyRW81MlBTSThVMEE0Wk94a0REdVlQa0tEMjBHQmx2SHpFbnpuaVptNmR0MFEyU0d6MHk3MGJDdmloUG5KZVJwQ3FPcmJEdUgtSzJvYW1IMjdfXzlWSDdXemJyRnBJc1dJTVNzSXpodEtlcVdCbFpvVzBxUzFKQThsNEhPWUxpMDVmRFZIYW5MR20tdGdlY0pNVm9NNWpZUlZLaGdkY0lmQzVKZFhhRGsyNnBMX0ZFaFN4NFVHLXVJZ2REOA?oc=5",
+   "title": "에이티즈 우영, 길들여지지 않은 순수함과 대담한 에너지 사이",
+   "text": "에이티즈 우영, 길들여지지 않은 순수함과 대담한 에너지 사이 W Korea",
+   "images": [],
+   "published": "2026-12-01T08:15:53Z",
+   "category": "press",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Wooyoung balances untamed innocence with bold energy in W Korea feature",
+   "summary_en": "W Korea highlights Wooyoung's mix of untamed purity and daring energy in a new feature.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-01T11:17:00Z",
+   "img_hash": [],
+   "topic": "ta6cc51931e"
+  },
+  {
+   "id": "news:sbs나인투식스첫ost에이티즈산18일오후6시공개",
+   "source": "news",
+   "platform": "News",
+   "account": "스페셜타임스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYaTV4aVlWb3lQanpWQXJJVUNFZWJaYzlCeWgzWTVkNDAxbG9tYXZvaENCWWtkOUN1bUNzRy1zd2dGR2dRSVkwbXk1LXpvWi0xcTJyOENHalk4Y1F2ZE5FdzJNTVk4WWQ2cmNrUkVYbGpxN0U?oc=5",
+   "title": "SBS ‘나인 투 식스’ 첫 OST, 에이티즈 산 18일 오후 6시 공개",
+   "text": "SBS ‘나인 투 식스’ 첫 OST, 에이티즈 산 18일 오후 6시 공개 스페셜타임스",
+   "images": [],
+   "published": "2026-12-01T08:14:46Z",
+   "category": "release",
+   "members": [
+    "San"
+   ],
+   "events": [
+    {
+     "label": "San's first Nine to Six OST release",
+     "start": "2026-12-18T09:00:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "San to release first OST for SBS drama Nine to Six on December 18",
+   "summary_en": "San's first OST for the SBS drama Nine to Six will be released on December 18 at 6 PM KST.",
+   "ai": "en",
+   "category_label": "Release",
+   "fetched": "2026-12-01T11:17:00Z",
+   "img_hash": [],
+   "topic": "ta3b6a1a854"
+  },
+  {
+   "id": "x:2127676639719092536",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2127676639719092536",
+   "title": "https://www.instagram.com/reel/DgZeoz2RzJ_/?evlk=N2MzZW4wNHk3bnE1",
+   "text": "https://www.instagram.com/reel/DgZeoz2RzJ_/?evlk=N2MzZW4wNHk3bnE1",
+   "images": [],
+   "published": "2026-12-01T08:10:15Z",
+   "category": "sns",
+   "members": [],
+   "events": [],
+   "title_en": "1024updates shares an Instagram reel link",
+   "summary_en": "1024updates posted a link to an Instagram reel with no accompanying text. The member or content in the reel cannot be confirmed from the post.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-01T11:17:00Z",
+   "img_hash": [],
+   "topic": "t0e89e190b6"
+  },
+  {
+   "id": "x:2127676574753591511",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2127676574753591511",
+   "title": "[🎬] STUDIO TOMBOY Global Ambassador Wooyoung for W Korea Digital Cover in 'The Black Collection'",
+   "text": "[🎬] STUDIO TOMBOY Global Ambassador Wooyoung for W Korea Digital Cover in 'The Black Collection'\n\n#ATEEZ #에이티즈 #WOOYOUNG #STUDIOTOMBOY",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2127676522576408576/img/1oxcuzAf2r7J2F6-.jpg"
+   ],
+   "published": "2026-12-01T08:10:00Z",
+   "category": "press",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Wooyoung named STUDIO TOMBOY global ambassador in W Korea digital cover",
+   "summary_en": "Wooyoung is featured on W Korea's digital cover in STUDIO TOMBOY's The Black Collection, and is identified as the brand's Global Ambassador.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-01T11:17:00Z",
+   "img_hash": [
+    "0000000c4c909010"
+   ],
+   "topic": "ta6cc51931e"
+  },
+  {
+   "id": "x:2127674089167036654",
+   "source": "x",
+   "platform": "X",
+   "account": "@ANITEEZinX (repost by @ATEEZofficial)",
+   "tier": "official",
+   "url": "https://x.com/ANITEEZinX/status/2127674089167036654",
+   "title": "포근포근한 애니티즈 겨울 배경화면 도착!❄️",
+   "text": "포근포근한 애니티즈 겨울 배경화면 도착!❄️\n올겨울도 애니티즈와 함께 따듯하고 행복하게 보내요!\n\nCozy ANITEEZ winter wallpapers are here! ❄️\nStay warm and happy with ANITEEZ this winter, too!\n\nWALLPAPER ⏬\nhttps://bit.ly/3XcvLw7 \n\n#ANITEEZ #애니티즈\n#ATEEZ #에이티즈",
+   "images": [
+    "https://pbs.twimg.com/media/HYcESlIa0AEHIAj.jpg"
+   ],
+   "published": "2026-12-01T08:00:07Z",
+   "category": "sns",
+   "members": [],
+   "events": [],
+   "title_en": "ANITEEZ shares cozy winter wallpapers for fans",
+   "summary_en": "The ANITEEZ fan club shared new cozy winter wallpapers, which ATEEZ reposted from its official account with a download link.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-01T11:17:00Z",
+   "img_hash": [
+    "9786cd11333333b3"
+   ],
+   "topic": "tb5684fb5c9"
+  },
+  {
+   "id": "news:kpop작은무대에서세계로에이티즈가개척한바닷길",
+   "source": "news",
+   "platform": "News",
+   "account": "뉴스플릭스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBndk5fNVJ6bmlyX1pnQTJzZUZFTk93cE1lQ2p6NDUzdGZVRUN2UGtnd3J0UFNOakphbV9Yb1BHOTNtTlpEVTYzNl9vU1RQSjNjSUxncm5RRFlDMVg5VEpWYU9iSWRJS2NGRENQVw?oc=5",
+   "title": "[KPOP] 작은 무대에서 세계로, 에이티즈가 개척한 바닷길",
+   "text": "[KPOP] 작은 무대에서 세계로, 에이티즈가 개척한 바닷길 뉴스플릭스",
+   "images": [],
+   "published": "2026-12-01T07:50:19Z",
+   "category": "press",
+   "members": [],
+   "events": [],
+   "title_en": "From small stages to the world, the path ATEEZ has carved out",
+   "summary_en": "News Flix looks back at how ATEEZ has grown from small stages to a global presence, charting the route they have pioneered.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-01T11:17:00Z",
+   "img_hash": [],
+   "topic": "t781c4c25fb"
+  },
+  {
+   "id": "x:2127662891570794903",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2127662891570794903",
+   "title": "[📷] Wooyoung for W Korea Digital Cover Untamed Energy in STUDIO TOMBOY 'The Black Collection'",
+   "text": "[📷] Wooyoung for W Korea Digital Cover Untamed Energy in STUDIO TOMBOY 'The Black Collection'\n\n#ATEEZ #에이티즈 #WOOYOUNG #STUDIOTOMBOY",
+   "images": [
+    "https://pbs.twimg.com/media/HYb6G63agAAby51.jpg",
+    "https://pbs.twimg.com/media/HYb6G66aQAA9LdJ.jpg",
+    "https://pbs.twimg.com/media/HYb6G61bQAAuVOl.jpg"
+   ],
+   "published": "2026-12-01T07:15:38Z",
+   "category": "press",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Wooyoung's Untamed Energy look in STUDIO TOMBOY for W Korea",
+   "summary_en": "A photo of Wooyoung for W Korea's digital cover shows an 'Untamed Energy' look from STUDIO TOMBOY's The Black Collection.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-01T11:17:00Z",
+   "img_hash": [
+    "333b78f0f2e0c8e8",
+    "1903e6a7c74688a2",
+    "b9b1f0d0d4d0d0e1"
+   ],
+   "topic": "ta6cc51931e"
+  },
+  {
+   "id": "x:2127661034731118944",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2127661034731118944",
+   "title": "BAD was the Most Popular Boy Group song on MelOn Chart November 2026",
+   "text": "BAD was the Most Popular Boy Group song on MelOn Chart November 2026  \n\n@ATEEZofficial \n#ATEEZ #에이티즈",
+   "images": [
+    "https://pbs.twimg.com/media/HYb4byfXoAAdm7e.jpg"
+   ],
+   "published": "2026-12-01T07:08:15Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "BAD was the most popular boy group song on MelOn in November 2026",
+   "summary_en": "ATEEZ's BAD ranked as the most popular boy group song on the MelOn chart for November 2026, according to a chart account.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-01T11:17:00Z",
+   "img_hash": [
+    "0b55d0f89898c064"
+   ],
+   "topic": "t6eddfff8e3"
+  },
+  {
+   "id": "x:2127646733329129976",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2127646733329129976",
+   "title": "https://www.instagram.com/p/DgZSM4eGLYD/?hvrq=aHIyazUxc2Jyd2U5",
+   "text": "https://www.instagram.com/p/DgZSM4eGLYD/?hvrq=aHIyazUxc2Jyd2U5",
+   "images": [],
+   "published": "2026-12-01T06:11:25Z",
+   "category": "sns",
+   "members": [],
+   "events": [],
+   "title_en": "New Instagram post shared by 1024updates, content unclear",
+   "summary_en": "The account shared an Instagram link with no accompanying text, so the poster and the post's content could not be confirmed.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-01T11:17:00Z",
+   "img_hash": [],
+   "topic": "t0e89e190b6"
+  },
+  {
+   "id": "x:2127646657311551668",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2127646657311551668",
+   "title": "[📷] Wooyoung for W Korea Digital Cover Untamed Energy in STUDIO TOMBOY 'The Black Collection'",
+   "text": "[📷] Wooyoung for W Korea Digital Cover Untamed Energy in STUDIO TOMBOY 'The Black Collection'\n\n#ATEEZ #에이티즈 #WOOYOUNG #STUDIOTOMBOY",
+   "images": [
+    "https://pbs.twimg.com/media/HYbrVdvaUAAWhiD.jpg",
+    "https://pbs.twimg.com/media/HYbrVdxa4AALQQ9.jpg",
+    "https://pbs.twimg.com/media/HYbrVd4asAARU9s.jpg"
+   ],
+   "published": "2026-12-01T06:11:07Z",
+   "category": "press",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Wooyoung covers W Korea digital issue for STUDIO TOMBOY's The Black Collection",
+   "summary_en": "Wooyoung appears on the W Korea digital cover, titled Untamed Energy, in STUDIO TOMBOY's The Black Collection. He is the brand's global ambassador.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-01T11:17:00Z",
+   "img_hash": [
+    "b98cae6eeae6cccb",
+    "f3797c1c1c103938",
+    "33787c98322c3233"
+   ],
+   "topic": "ta6cc51931e"
+  },
+  {
+   "id": "x:2127631500195901896",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2127631500195901896",
+   "title": "https://www.instagram.com/p/DgZLcHImFzb/?avpt=MXc0aDExajZ1cGNjOQ==",
+   "text": "https://www.instagram.com/p/DgZLcHImFzb/?avpt=MXc0aDExajZ1cGNjOQ==",
+   "images": [],
+   "published": "2026-12-01T05:10:53Z",
+   "category": "sns",
+   "members": [],
+   "events": [],
+   "title_en": "New Instagram post shared by 1024updates, content unclear",
+   "summary_en": "The account shared an Instagram link with no accompanying text, so the poster and the post's content could not be confirmed.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-01T11:17:00Z",
+   "img_hash": [],
+   "topic": "t0e89e190b6"
+  },
+  {
+   "id": "x:2127630882324500504",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2127630882324500504",
+   "title": "[📷] More of  WOOYOUNG in STUDIO TOMBOY's new collection 'The Black Collection' for W Korea Digital Cover Story",
+   "text": "[📷] More of  WOOYOUNG in STUDIO TOMBOY's new collection 'The Black Collection' for W Korea Digital Cover Story \n.\n#ATEEZ #에이티즈 #WOOYOUNG @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HYbc-y-bEAALJoQ.jpg",
+    "https://pbs.twimg.com/media/HYbc_qYbYAAJZjX.jpg",
+    "https://pbs.twimg.com/media/HYbdAUaaEAARg75.jpg"
+   ],
+   "published": "2026-12-01T05:08:26Z",
+   "category": "press",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "More photos of Wooyoung in STUDIO TOMBOY's The Black Collection for W Korea",
+   "summary_en": "ATEEZUD shared more photos of Wooyoung wearing STUDIO TOMBOY's new collection, The Black Collection, for W Korea's digital cover story.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-01T11:17:00Z",
+   "img_hash": [
+    "9289ecc66460f2d8",
+    "22525b8b39139318",
+    "f36364e03929e844"
+   ],
+   "topic": "ta6cc51931e"
+  },
+  {
+   "id": "x:2127629782481514956",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2127629782481514956",
+   "title": "[🎬] WOOYOUNG on JTBC News 'Morning&amp;' Behind The Scenes",
+   "text": "[🎬] WOOYOUNG on JTBC News 'Morning&amp;' Behind The Scenes\n\nWOOYOUNG ON JTBC MORNING\n#WOOYOUNG #우영 #아침앤_우영\n#WOOYOUNGxJTBC\n@ATEEZofficial @JTBC_news",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2127629745622003712/img/NPscy9ifcGnRJSeW.jpg"
+   ],
+   "published": "2026-12-01T05:04:04Z",
+   "category": "press",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Wooyoung appears on JTBC News Morning& with behind-the-scenes clip",
+   "summary_en": "A behind-the-scenes video from Wooyoung's appearance on JTBC News' Morning& was shared, tagged #WOOYOUNGxJTBC and #아침앤_우영. The post tags @ATEEZofficial and @JTBC_news.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-01T11:17:00Z",
+   "img_hash": [
+    "06031b1b1b331b9b"
+   ],
+   "topic": "t7d9f61a205"
+  },
+  {
+   "id": "x:2127628054772305988",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2127628054772305988",
+   "title": "#ATEEZ #에이티즈 #WOOYOUNG @ATEEZofficial",
+   "text": "#ATEEZ #에이티즈 #WOOYOUNG @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2127628038217371648/img/htKQ8yajgYT81H1P.jpg"
+   ],
+   "published": "2026-12-01T04:57:12Z",
+   "category": "press",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "ATEEZUD posts a Wooyoung-tagged update with hashtags only",
+   "summary_en": "ATEEZUD posted an update tagged with ATEEZ, Wooyoung, and the @ATEEZofficial handle. The post has no other text, so the exact content is unclear.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-01T11:17:00Z",
+   "img_hash": [
+    "89b3b371707078f0"
+   ],
+   "topic": "t2c8eb68bd9"
+  },
+  {
    "id": "news:imgc대상향한질주위태로운코르티스세븐틴엑소에이티즈",
    "source": "news",
    "platform": "News",
@@ -69,6 +473,78 @@
    "fetched": "2026-12-01T04:41:09Z",
    "img_hash": [],
    "topic": "t11a90ff927"
+  },
+  {
+   "id": "x:2127616725931950278",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2127616725931950278",
+   "title": "https://www.instagram.com/reel/DgZEUDZR8JY/?hvrq=MTYzYjU1Nnlzbzkwbg==",
+   "text": "https://www.instagram.com/reel/DgZEUDZR8JY/?hvrq=MTYzYjU1Nnlzbzkwbg==",
+   "images": [],
+   "published": "2026-12-01T04:12:11Z",
+   "category": "sns",
+   "members": [],
+   "events": [],
+   "title_en": "New Instagram reel shared by 1024updates, content unclear",
+   "summary_en": "The account shared an Instagram reel link with no accompanying text, so the poster and the reel's content could not be confirmed.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-01T11:17:00Z",
+   "img_hash": [],
+   "topic": "t0e89e190b6"
+  },
+  {
+   "id": "x:2127605990468301136",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2127605990468301136",
+   "title": "[📷] WOOYOUNG in STUDIO TOMBOY's new collection 'The Black Collection' for W Korea Digital Cover Story",
+   "text": "[📷] WOOYOUNG in STUDIO TOMBOY's new collection 'The Black Collection' for W Korea Digital Cover Story \n.\n#ATEEZ #에이티즈 #WOOYOUNG @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2127605972583727104/img/89yY2YY3OdhRSQBd.jpg"
+   ],
+   "published": "2026-12-01T03:29:31Z",
+   "category": "press",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Wooyoung features in STUDIO TOMBOY's The Black Collection for W Korea",
+   "summary_en": "ATEEZUD shared photos of Wooyoung in STUDIO TOMBOY's new collection, The Black Collection, for W Korea's digital cover story.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-01T11:17:00Z",
+   "img_hash": [
+    "8fa3f3f0fcdcf8f2"
+   ],
+   "topic": "ta6cc51931e"
+  },
+  {
+   "id": "x:2127604706860269780",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2127604706860269780",
+   "title": "https://www.instagram.com/reel/DgY9gmmR4qF/?lqvp=ejZuYnYwNnAwZDd1",
+   "text": "https://www.instagram.com/reel/DgY9gmmR4qF/?lqvp=ejZuYnYwNnAwZDd1",
+   "images": [],
+   "published": "2026-12-01T03:24:25Z",
+   "category": "sns",
+   "members": [],
+   "events": [],
+   "title_en": "New Instagram reel shared by 1024updates, content unclear",
+   "summary_en": "The account shared an Instagram reel link with no accompanying text, so the poster and the reel's content could not be confirmed.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-01T11:17:00Z",
+   "img_hash": [],
+   "topic": "t0e89e190b6"
   },
   {
    "id": "x:2127601761842257993",
@@ -1534,28 +2010,6 @@
    "fetched": "2026-11-29T00:17:01Z",
    "img_hash": [],
    "topic": "tab3b2f90bb"
-  },
-  {
-   "id": "news:브랜드평판라이징스타브랜드2026년11월빅데이터분석결과1위이선민2위에이티즈3위김유정",
-   "source": "news",
-   "platform": "News",
-   "account": "한국기업평판연구소 브랜드평판지수",
-   "tier": "news",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JaFFvQnIzVV9MX0ctWnhxTlNyM21OdlpoVHRtTDI1MGNQNmsyQmcyQ3lHdXA5eEtmc3MtY0JlT2NodURZZDh3cFFXcnBIeGRsb0RrRVphd1hCNjdRbjJSWFdoOUV5OTZnRWpZVQ?oc=5",
-   "title": "[브랜드평판] 라이징 스타 브랜드 2026년 11월 빅데이터 분석결과... 1위 이선민, 2위 에이티즈, 3위 김유정",
-   "text": "[브랜드평판] 라이징 스타 브랜드 2026년 11월 빅데이터 분석결과... 1위 이선민, 2위 에이티즈, 3위 김유정 한국기업평판연구소 브랜드평판지수",
-   "images": [],
-   "published": "2026-11-28T23:19:00Z",
-   "category": "charts",
-   "members": [],
-   "events": [],
-   "title_en": "ATEEZ Ranks 2nd in November 2026 Rising Star Brand Reputation Big Data Analysis",
-   "summary_en": "The Korea Corporate Reputation Research Institute's brand reputation index ranked ATEEZ second among rising star brands in its November 2026 big data analysis, behind Lee Sun-min and ahead of Kim Yoo-jung.",
-   "ai": "en",
-   "category_label": "Charts & Records",
-   "fetched": "2026-11-29T00:17:01Z",
-   "img_hash": [],
-   "topic": "tf8fbc135e3"
   },
   {
    "id": "news:ateezbad2026",

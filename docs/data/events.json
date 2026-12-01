@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:17:00Z",
+ "updated": "2026-12-01T11:17:00Z",
  "events": [
   {
    "label": "ATEEZ 2027 SEASON'S GREETINGS pre-orders (UNIVERSAL MUSIC STORE)",
@@ -230,6 +230,17 @@
    "members": []
   },
   {
+   "label": "ATEEZ feature broadcast on Seibu Shinjuku Unicavision",
+   "start": "2026-12-01T15:00:00Z",
+   "end": "2026-12-07T15:00:00Z",
+   "has_time": false,
+   "item_id": "x:2127696710965281149",
+   "title": "ATEEZ feature to air on Seibu Shinjuku station Unicavision screen",
+   "url": "https://x.com/ATEEZofficialjp/status/2127696710965281149",
+   "category": "press",
+   "members": []
+  },
+  {
    "label": "Blu-ray and DVD release of 2025 World Tour IN JAPAN",
    "start": "2026-12-01T15:00:00Z",
    "end": null,
@@ -430,6 +441,19 @@
    "url": "https://x.com/kpopstorecokr1/status/2127281480665534662",
    "category": "event",
    "members": []
+  },
+  {
+   "label": "San's first Nine to Six OST release",
+   "start": "2026-12-18T09:00:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "news:sbs나인투식스첫ost에이티즈산18일오후6시공개",
+   "title": "San to release first OST for SBS drama Nine to Six on December 18",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBYaTV4aVlWb3lQanpWQXJJVUNFZWJaYzlCeWgzWTVkNDAxbG9tYXZvaENCWWtkOUN1bUNzRy1zd2dGR2dRSVkwbXk1LXpvWi0xcTJyOENHalk4Y1F2ZE5FdzJNTVk4WWQ2cmNrUkVYbGpxN0U?oc=5",
+   "category": "release",
+   "members": [
+    "San"
+   ]
   },
   {
    "label": "2027 SEASON'S GREETINGS release",
