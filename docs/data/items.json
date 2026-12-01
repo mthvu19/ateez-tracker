@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-01T04:17:01Z",
+ "updated": "2026-12-01T04:41:09Z",
  "items": [
+  {
+   "id": "news:imgc대상향한질주위태로운코르티스세븐틴엑소에이티즈",
+   "source": "news",
+   "platform": "News",
+   "account": "iMBC 연예",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UcllydVE0czVkUzltbFo1ak96MnZnbzl5V0x0WEY0OTd2Q1EySUxSOFZxWTRKZjhzczJZaEtENEl5X0QtSkNicWtVUkk5MTlHako4NUlxQ3dUQWJuaGFVdg?oc=5",
+   "title": "'iMGC' 대상 향한 질주, 위태로운 코르티스·세븐틴·엑소·에이티즈",
+   "text": "'iMGC' 대상 향한 질주, 위태로운 코르티스·세븐틴·엑소·에이티즈 iMBC 연예",
+   "images": [],
+   "published": "2026-12-01T04:30:00Z",
+   "category": "press",
+   "members": [],
+   "events": [],
+   "title_en": "Cortis, SEVENTEEN, EXO, and ATEEZ Race for the Daesang at iMGC",
+   "summary_en": "iMBC reports on the competition for the grand prize at iMGC, where Cortis, SEVENTEEN, EXO, and ATEEZ are all in a tight race. The article describes the groups' positions as precarious.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-01T04:41:09Z",
+   "img_hash": [],
+   "topic": "t11a90ff927"
+  },
   {
    "id": "x:2127601761842257993",
    "source": "x",
@@ -158,6 +180,28 @@
     "c3e0f8fdbcbc9745"
    ],
    "topic": "t7d3fd1ffb6"
+  },
+  {
+   "id": "news:epgoldenhourpart6khátvọngkhôngngừngvươnlêncủaateez",
+   "source": "news",
+   "platform": "News",
+   "account": "thethaovanhoa.vn",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT1NqeVYyMXMzMnA4WEVUUnY2NmtPeHJtSEpIUTBSMklpd1RtV1EzS05SZVFTcVdNRHZ0U1VBc1Z6NXloUDZUS1d3aWJwR1dJWHBETEF2Y0xqdEt3WGJKTHpLT1Z0bHdTR2ZSMll4bXJmRXZLV201X0VSd19JYXR4LXNpRWtYd2NuQnEtdmR2UEo2aGdPcFlXaTA4dC1xT1RxbWRlQ2pUejl6Tm80?oc=5",
+   "title": "EP \"Golden Hour: Part.6\" - khát vọng không ngừng vươn lên của Ateez",
+   "text": "EP \"Golden Hour: Part.6\" - khát vọng không ngừng vươn lên của Ateez thethaovanhoa.vn",
+   "images": [],
+   "published": "2026-12-01T01:45:00Z",
+   "category": "release",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ's EP Golden Hour: Part.6 Highlights Their Relentless Drive",
+   "summary_en": "thethaovanhoa.vn looks at ATEEZ's EP Golden Hour: Part.6 and its theme of constantly striving upward. The article focuses on the album's ambition and message.",
+   "ai": "en",
+   "category_label": "Release",
+   "fetched": "2026-12-01T04:41:09Z",
+   "img_hash": [],
+   "topic": "t03788629a4"
   },
   {
    "id": "news:aen에이엔에이티즈여상리센느제나와특급챌린지mma2026비하인드",
