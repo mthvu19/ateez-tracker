@@ -1,6 +1,559 @@
 {
- "updated": "2026-12-01T02:17:01Z",
+ "updated": "2026-12-01T03:17:00Z",
  "items": [
+  {
+   "id": "x:2127601761842257993",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficialjp",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficialjp/status/2127601761842257993",
+   "title": "[📷] #아침앤 Behind Photo",
+   "text": "[📷] #아침앤 Behind Photo\n\n今日のお天気キャスターWOOYOUNG！🐈‍⬛\nATINYのみなさんいい一日をスタートしましたか？☀️\n\n#ATEEZ #에이티즈 #エイティーズ\n#WOOYOUNG #우영 https://twitter.com/ateezofficial/status/2127583651840033049",
+   "images": [],
+   "published": "2026-12-01T03:12:43Z",
+   "category": "sns",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "ATEEZ Japan shares behind photos from Wooyoung's weather caster stint",
+   "summary_en": "ATEEZ's Japan account posted behind-the-scenes photos from Wooyoung's day as a weather caster on JTBC's Morning&, thanking fans for starting their day with him.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-01T03:17:00Z",
+   "img_hash": [],
+   "topic": "t7d9f61a205"
+  },
+  {
+   "id": "x:2127598568135663975",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficialjp",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficialjp/status/2127598568135663975",
+   "title": "[📢] 2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN FC年間・月額会員先行＜2次＞受付のご案内",
+   "text": "[📢] 2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN FC年間・月額会員先行＜2次＞受付のご案内\n\n📍 会場 / 日程\n【国立代々木競技場第一体育館】2027年2月2日(火)・3日(水)\n【GLION ARENA KOBE】2027年2月13日(土)・14日(日)\n\n🎫【FC年間・月額会員先行＜2次＞抽選受付】\n📅 2026年12月4日(金)12:00 ~ 2026年12月13日(日)23:59\n\n🔗 https://t.co/ipDBqZKSDu\n\n#ATEEZ #에이티즈 #エイティーズ\n#Zero_To_All",
+   "images": [
+    "https://pbs.twimg.com/media/HYaxeuTasAA-SLM.jpg"
+   ],
+   "published": "2026-12-01T03:00:02Z",
+   "category": "tour",
+   "members": [],
+   "events": [
+    {
+     "label": "FC presale round 2 lottery application",
+     "start": "2026-12-04T03:00:00Z",
+     "end": "2026-12-13T14:59:00Z",
+     "has_time": true
+    },
+    {
+     "label": "ZERO TO ALL Japan show at Kokuritsu Yoyogi (Tokyo)",
+     "start": "2027-02-01T15:00:00Z",
+     "end": "2027-02-02T15:00:00Z",
+     "has_time": true
+    },
+    {
+     "label": "ZERO TO ALL Japan show at GLION ARENA KOBE",
+     "start": "2027-02-12T15:00:00Z",
+     "end": "2027-02-13T15:00:00Z",
+     "has_time": true
+    }
+   ],
+   "title_en": "FC presale round 2 lottery opens for ATEEZ 2027 Japan tour dates",
+   "summary_en": "The second-round FC annual and monthly member presale lottery for the 2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN runs from December 4 to December 13, 2026. Shows are at Kokuritsu Yoyogi Kyogijo Dai-Ichi Taiikukan on February 2 and 3, 2027, and GLION ARENA KOBE on February 13 and 14, 2027.",
+   "ai": "en",
+   "category_label": "Concert/Tour",
+   "fetched": "2026-12-01T03:17:00Z",
+   "img_hash": [
+    "14690a0f6abbb4cd"
+   ],
+   "topic": "t3245f76134"
+  },
+  {
+   "id": "x:2127587716522991658",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2127587716522991658",
+   "title": "GOLDEN HOUR : Part.6’ debuts at #1 on the Hanteo monthly album chart with 2,068,002 copies sold",
+   "text": "GOLDEN HOUR : Part.6’ debuts at #1 on the Hanteo monthly album chart with 2,068,002 copies sold \n\n@ATEEZofficial \n#ATEEZ #에이티즈 \n#GOLDENHOUR #GOLDENHOUR_Part6",
+   "images": [
+    "https://pbs.twimg.com/media/HYa1v4pWUAAMO7m.jpg"
+   ],
+   "published": "2026-12-01T02:16:54Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "GOLDEN HOUR : Part.6 debuts at No. 1 on Hanteo monthly album chart",
+   "summary_en": "GOLDEN HOUR : Part.6 debuted at No. 1 on the Hanteo monthly album chart with 2,068,002 copies sold.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-01T03:17:00Z",
+   "img_hash": [
+    "060d251573a79b7a"
+   ],
+   "topic": "tc00f99847e"
+  },
+  {
+   "id": "x:2127583651840033049",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficial",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficial/status/2127583651840033049",
+   "title": "[📷] #아침앤 Behind Photo",
+   "text": "[📷] #아침앤 Behind Photo\n\n오늘의 기상캐스터 우영!🐈‍⬛\n에이티니 다들 좋은 하루 시작했나요?☀️\n\n#ATEEZ #에이티즈\n#WOOYOUNG #우영",
+   "images": [
+    "https://pbs.twimg.com/media/HYayDObaoAAlCms.jpg",
+    "https://pbs.twimg.com/media/HYayDOXawAAgQoK.jpg"
+   ],
+   "published": "2026-12-01T02:00:45Z",
+   "category": "sns",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "ATEEZ Shares Wooyoung's Behind Photo From 'Achim&' Weather Segment",
+   "summary_en": "ATEEZ's official X account posted a behind-the-scenes photo of Wooyoung as today's weathercaster on 'Achim&'. He greeted fans, asking if the Ateez had started their day well.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-01T03:17:00Z",
+   "img_hash": [
+    "c1ecc8cc6879c0de",
+    "dc9c8e1f1bcbbe96"
+   ],
+   "topic": "t7d9f61a205"
+  },
+  {
+   "id": "x:2127583467739435024",
+   "source": "x",
+   "platform": "X",
+   "account": "@TOWER_Shibuya (repost by @ATEEZofficialjp)",
+   "tier": "official",
+   "url": "https://x.com/TOWER_Shibuya/status/2127583467739435024",
+   "title": "【#タワ渋kpop】",
+   "text": "【#タワ渋kpop】\n／\n📢ATEEZ「ATEEZ 2025 WORLD TOUR\n[IN YOUR FANTASY] IN JAPAN」発売記念！\nパネル展開催決定！\n＼\n\n🗓️2026年12月1日(火)～2026年12月7日(月)\n📍タワーレコード渋谷店5F\n\nご来店お待ちしております⭐️\n\n#ATEEZ\n#エイティーズ\n#In_Your_Fantasy",
+   "images": [
+    "https://pbs.twimg.com/media/HYXluTAbAAAsLIW.jpg"
+   ],
+   "published": "2026-12-01T02:00:01Z",
+   "category": "event",
+   "members": [],
+   "events": [
+    {
+     "label": "ATEEZ panel exhibition at Tower Records Shibuya",
+     "start": "2026-11-30T15:00:00Z",
+     "end": "2026-12-06T15:00:00Z",
+     "has_time": true
+    }
+   ],
+   "title_en": "Tower Records Shibuya hosts ATEEZ panel exhibition for In Your Fantasy Japan release",
+   "summary_en": "Tower Records Shibuya (5F) is holding an ATEEZ panel exhibition from December 1 to December 7, 2026, celebrating the release of the ATEEZ 2025 WORLD TOUR [IN YOUR FANTASY] IN JAPAN.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-01T03:17:00Z",
+   "img_hash": [
+    "c3e0f8fdbcbc9745"
+   ],
+   "topic": "t7d3fd1ffb6"
+  },
+  {
+   "id": "news:aen에이엔에이티즈여상리센느제나와특급챌린지mma2026비하인드",
+   "source": "news",
+   "platform": "News",
+   "account": "OSEN",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12aFozNE9LdDBkLU1UaUtUTWZ4V2lPVWYtTnhsOGhxZ2lmNjNZckM5Wnd5R0x4RjFweVR1NEQyYXo2cGxwQWFVSldGbVY2czhXbklNMw?oc=5",
+   "title": "AEN(에이엔), 에이티즈 여상→리센느 제나와 특급 챌린지…'MMA2026' 비하인드",
+   "text": "AEN(에이엔), 에이티즈 여상→리센느 제나와 특급 챌린지…'MMA2026' 비하인드 OSEN",
+   "images": [],
+   "published": "2026-12-01T01:03:00Z",
+   "category": "video",
+   "members": [
+    "Yeosang"
+   ],
+   "events": [],
+   "title_en": "AEN Behind-the-Scenes MMA 2026 Challenges With ATEEZ's Yeosang and RESCENE's Jena",
+   "summary_en": "OSEN reports that AEN released behind-the-scenes content from MMA 2026 featuring special challenges with Yeosang of ATEEZ and Jena of RESCENE. The clips highlight the fun between the artists during the show.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-01T03:17:00Z",
+   "img_hash": [],
+   "topic": "tf54c95ccd2"
+  },
+  {
+   "id": "x:2127560129965068508",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2127560129965068508",
+   "title": "'In Your Fantasy  has surpassed 80 million streams on Spotify.",
+   "text": "'In Your Fantasy  has surpassed 80 million streams on Spotify.\n\n#에이티즈 @ATEEZofficial #ATEEZ",
+   "images": [],
+   "published": "2026-12-01T00:27:17Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "In Your Fantasy passes 80 million streams on Spotify",
+   "summary_en": "ATEEZ's song In Your Fantasy has surpassed 80 million streams on Spotify.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-01T03:17:00Z",
+   "img_hash": [],
+   "topic": "t74f4fb44fc"
+  },
+  {
+   "id": "x:2127559509430403341",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2127559509430403341",
+   "title": "Can’t wait for them to find ‘Answer",
+   "text": "Can’t wait for them to find ‘Answer",
+   "images": [
+    "https://pbs.twimg.com/tweet_video_thumb/HYacGM3WwAATXEu.jpg"
+   ],
+   "published": "2026-12-01T00:24:49Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "Fans eagerly await 'Answer' chart news",
+   "summary_en": "The chart account posted a short, truncated teaser saying fans can't wait for ATEEZ to find 'Answer', so the full context is unclear.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-01T03:17:00Z",
+   "img_hash": [
+    "bb73f3d99cbc6460"
+   ],
+   "topic": "t32f81d0311"
+  },
+  {
+   "id": "x:2127557016868757530",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2127557016868757530",
+   "title": "BAD” has surpassed 28 Million streams on Melon.",
+   "text": "BAD” has surpassed 28 Million streams on Melon.\n \n*It also remains the most streamed song and the song with the highest number of unique listeners by a  4th gen boy group releases in 2026 \n\n#에이티즈 @ATEEZofficial #ATEEZ",
+   "images": [
+    "https://pbs.twimg.com/media/HYaZ1DoXQAAgpiF.jpg"
+   ],
+   "published": "2026-12-01T00:14:55Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "BAD passes 28 million streams on Melon",
+   "summary_en": "BAD has surpassed 28 million streams on Melon and remains the most streamed song, and the song with the most unique listeners, by a 4th gen boy group release in 2026.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-01T03:17:00Z",
+   "img_hash": [
+    "4370391d591d1ce9"
+   ],
+   "topic": "t8d0c58a401"
+  },
+  {
+   "id": "x:2127556527179661346",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2127556527179661346",
+   "title": "Still Here (Korean Ver.) recorded its biggest streaming day on Melon today since December 25, 2021, nearly 5 years ago",
+   "text": "Still Here (Korean Ver.) recorded its biggest streaming day on Melon today since December 25, 2021, nearly 5 years ago \n\n@ATEEZofficial \n#ATEEZ #에이티즈",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2125888669949247488/img/ACAA9GJHGwFlzVvo.jpg"
+   ],
+   "published": "2026-12-01T00:12:58Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "Still Here (Korean Ver.) has biggest Melon streaming day since 2021",
+   "summary_en": "Still Here (Korean Ver.) recorded its biggest streaming day on Melon since December 25, 2021, nearly five years ago.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-01T03:17:00Z",
+   "img_hash": [
+    "8c8e8cc444162707"
+   ],
+   "topic": "t42265a78b4"
+  },
+  {
+   "id": "x:2127555256099987602",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficial",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficial/status/2127555256099987602",
+   "title": "[🎬] [날씨] 에이티즈 우영 \"전국 곳곳 미세먼지 'Bad'…오후부터 공기질 회복\" / JTBC 아침&amp;",
+   "text": "[🎬] [날씨] 에이티즈 우영 \"전국 곳곳 미세먼지 'Bad'…오후부터 공기질 회복\" / JTBC 아침&amp;\n\nhttps://youtu.be/Jac5vN6mVRw?si=ccZ4FVn-iXDat2uW\n\n#ATEEZ #에이티즈 #WOOYOUNG #우영",
+   "images": [],
+   "published": "2026-12-01T00:07:55Z",
+   "category": "video",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Wooyoung appears in JTBC Morning& weather segment video",
+   "summary_en": "A JTBC Morning& clip features Wooyoung delivering the weather forecast, with a headline noting fine dust reaching 'Bad' nationwide before air quality recovers in the afternoon.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-01T03:17:00Z",
+   "img_hash": [],
+   "topic": "tb6aa1d8c68"
+  },
+  {
+   "id": "x:2127554119845990586",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2127554119845990586",
+   "title": "Drip” —  “09:00 KST",
+   "text": "Drip” —  “09:00 KST \n\n21. Bugs (+1) \n71. Genie (+37)\n82. Melon realtime (old chart) [+31]  \n85. Flo (+3) \n\n@ATEEZofficial",
+   "images": [],
+   "published": "2026-12-01T00:03:24Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "Drip climbs on Genie and Melon realtime charts",
+   "summary_en": "As of 09:00 KST, Drip ranked 21st on Bugs (up 1), 71st on Genie (up 37), 82nd on Melon realtime (up 31), and 85th on Flo (up 3).",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-01T03:17:00Z",
+   "img_hash": [],
+   "topic": "t9a221cf1ff"
+  },
+  {
+   "id": "x:2127550781314215974",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2127550781314215974",
+   "title": ".@ATEEZofficial' Most Popular Songs on Melon",
+   "text": ".@ATEEZofficial' Most Popular Songs on Melon \n\n9. Still Here (Korean Ver.) 🆕\n\n#ATEEZ #에이티즈",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2126488324621959168/img/9nHepnO6rJC01ZrX.jpg"
+   ],
+   "published": "2026-11-30T23:50:08Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "Still Here (Korean Ver.) debuts at No. 9 on Melon",
+   "summary_en": "Still Here (Korean Ver.) entered ATEEZ's most popular songs list on Melon at No. 9 as a new entry.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-01T03:17:00Z",
+   "img_hash": [
+    "6c6464cccccccccc"
+   ],
+   "topic": "t8404e5e9f2"
+  },
+  {
+   "id": "x:2127537695677362337",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2127537695677362337",
+   "title": "[🎬] WOOYOUNG on JTBC News 'Morning&amp;'",
+   "text": "[🎬] WOOYOUNG on JTBC News 'Morning&amp;' \n\nWOOYOUNG ON JTBC MORNING\n#WOOYOUNG #우영 #아침앤_우영\n#WOOYOUNGxJTBC\n@ATEEZofficial @JTBC_news",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2127537587116204033/img/bPMC6ORqBHzxd-EX.jpg"
+   ],
+   "published": "2026-11-30T22:58:09Z",
+   "category": "press",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "WOOYOUNG appears on JTBC News Morning& weather forecast",
+   "summary_en": "Wooyoung appeared on JTBC News' Morning& as a weather presenter, with the segment shared by fan accounts and tagged to ATEEZ and JTBC News.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-01T03:17:00Z",
+   "img_hash": [
+    "c3060606c6765e46"
+   ],
+   "topic": "tb6aa1d8c68"
+  },
+  {
+   "id": "x:2127523065190056052",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficial",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficial/status/2127523065190056052",
+   "title": "[📢] JTBC &lt;아침&amp;&gt;",
+   "text": "[📢] JTBC &lt;아침&amp;&gt;\n\n잠시 후, 오전 7시 30분 (KST),\n#아침앤 에 #우영 이 출연합니다!\n\n오늘 아침은 일일 기상캐스터로 변신한 우영과 함께🌤️\n에이티니의 하루를 맑음으로 채워줄 날씨 요정을 본방사수로 만나보세요\n\n#ATEEZ #에이티즈",
+   "images": [],
+   "published": "2026-11-30T22:00:00Z",
+   "category": "press",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Wooyoung guest-hosts JTBC Morning& as a one-day weather caster",
+   "summary_en": "Wooyoung appeared on JTBC's Morning& (#아침앤) as a one-day weather caster, broadcast at 7:30 AM KST on December 1.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-01T03:17:00Z",
+   "img_hash": [],
+   "topic": "tb6aa1d8c68"
+  },
+  {
+   "id": "x:2127495439209599185",
+   "source": "x",
+   "platform": "X",
+   "account": "@MarvelRivals (repost by @ATEEZofficial)",
+   "tier": "official",
+   "url": "https://x.com/MarvelRivals/status/2127495439209599185",
+   "title": "Can't wait for \"Doomsday\" by ATEEZ (Seonghwa, Yunho, Yeosang) dropping this Friday!🎶 https://twitter.com/hollywoodrecs/status/2127462760716…",
+   "text": "Can't wait for \"Doomsday\" by ATEEZ (Seonghwa, Yunho, Yeosang) dropping this Friday!🎶 https://twitter.com/hollywoodrecs/status/2127462760716128741",
+   "images": [],
+   "published": "2026-11-30T20:10:14Z",
+   "category": "release",
+   "members": [
+    "Seonghwa",
+    "Yunho",
+    "Yeosang"
+   ],
+   "events": [
+    {
+     "label": "Release of 'Doomsday' by Seonghwa, Yunho and Yeosang",
+     "start": "2026-12-03T15:00:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "Seonghwa, Yunho and Yeosang's 'Doomsday' Drops This Friday",
+   "summary_en": "A repost shared by ATEEZ's official account highlights the upcoming release of \"Doomsday\" by Seonghwa, Yunho, and Yeosang, set to drop this Friday. Fans are looking forward to the unit's new track.",
+   "ai": "en",
+   "category_label": "Release",
+   "fetched": "2026-12-01T03:17:00Z",
+   "img_hash": [],
+   "topic": "t1be670d67b"
+  },
+  {
+   "id": "x:2127443625395290184",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2127443625395290184",
+   "title": "Billboard’s 2026 Year-End TOP ALBUM SALES",
+   "text": "Billboard’s 2026 Year-End TOP ALBUM SALES\n\n12. GOLDEN HOUR : PART.5 \n16. Golden Hour : Part.4 \n\n@ATEEZofficial \n#ATEEZ #에이티즈",
+   "images": [],
+   "published": "2026-11-30T16:44:20Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "GOLDEN HOUR: PART.5 and Part.4 land on Billboard 2026 top album sales",
+   "summary_en": "Billboard's 2026 Year-End Top Album Sales chart places GOLDEN HOUR: PART.5 at No. 12 and Golden Hour: Part.4 at No. 16.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-01T03:17:00Z",
+   "img_hash": [],
+   "topic": "tf726d226d2"
+  },
+  {
+   "id": "x:2127441888630260111",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2127441888630260111",
+   "title": "Billboard’s 2026 Year-End WORLD ALBUMS",
+   "text": "Billboard’s 2026 Year-End WORLD ALBUMS\n\n4. GOLDEN HOUR : PART.5 \n8. Golden Hour : Part.4 \n\n@ATEEZofficial \n#ATEEZ #에이티즈",
+   "images": [],
+   "published": "2026-11-30T16:37:26Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "GOLDEN HOUR albums rank high on Billboard 2026 World Albums year-end",
+   "summary_en": "On Billboard's 2026 Year-End World Albums chart, GOLDEN HOUR: PART.5 ranks No. 4 and Golden Hour: Part.4 ranks No. 8.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-01T03:17:00Z",
+   "img_hash": [],
+   "topic": "ta1c5d704ec"
+  },
+  {
+   "id": "x:2127441479844930013",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2127441479844930013",
+   "title": "Billboard 🇺🇸 2026 YEAR-END CHARTS",
+   "text": "Billboard 🇺🇸 2026 YEAR-END CHARTS\nWorld Albums Artists\n\n3. @ATEEZofficial \n\n#ATEEZ #에이티즈",
+   "images": [],
+   "published": "2026-11-30T16:35:49Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ ranks No. 3 among World Albums Artists on Billboard 2026 year-end",
+   "summary_en": "ATEEZ placed third on Billboard's 2026 Year-End World Albums Artists chart.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-01T03:17:00Z",
+   "img_hash": [],
+   "topic": "tbaad4ad020"
+  },
+  {
+   "id": "x:2127440269452964096",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2127440269452964096",
+   "title": "Billboard’s 2026 Year-End Billboard 200 Albums",
+   "text": "Billboard’s 2026 Year-End Billboard 200 Albums \n\n196. GOLDEN HOUR : PART.5 (EP)\n\n@ATEEZofficial \n#ATEEZ #에이티즈",
+   "images": [],
+   "published": "2026-11-30T16:31:00Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "GOLDEN HOUR: PART.5 (EP) ranks No. 196 on Billboard 200 year-end",
+   "summary_en": "GOLDEN HOUR: PART.5 (EP) placed No. 196 on Billboard's 2026 Year-End Billboard 200 Albums chart.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-01T03:17:00Z",
+   "img_hash": [],
+   "topic": "t6fad8e2455"
+  },
+  {
+   "id": "x:2127418379979956621",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2127418379979956621",
+   "title": "3 years ago today, ATEEZ released ‘미친 폼 (Crazy Form)’ and their second full-length album ‘THE WORLD EP.FIN : WILL’",
+   "text": "3 years ago today, ATEEZ released ‘미친 폼 (Crazy Form)’ and their second full-length album ‘THE WORLD EP.FIN : WILL’ \n\n#ATEEZ #에이티즈 @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/GAPPDBjXgAACK7v.jpg"
+   ],
+   "published": "2026-11-30T15:04:01Z",
+   "category": "release",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ marks 3rd anniversary of Crazy Form and THE WORLD EP.FIN : WILL",
+   "summary_en": "Three years ago, ATEEZ released the single ‘미친 폼 (Crazy Form)’ along with their second full-length album THE WORLD EP.FIN : WILL, a milestone fans are celebrating on its anniversary.",
+   "ai": "en",
+   "category_label": "Release",
+   "fetched": "2026-12-01T03:17:00Z",
+   "img_hash": [
+    "030303030b0e0f0f"
+   ],
+   "topic": "t1326682022"
+  },
   {
    "id": "x:2127366836337709126",
    "source": "x",
