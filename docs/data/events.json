@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:17:00Z",
+ "updated": "2026-12-01T09:17:00Z",
  "events": [
   {
    "label": "ATEEZ 2027 SEASON'S GREETINGS pre-orders (UNIVERSAL MUSIC STORE)",
@@ -322,6 +322,17 @@
    "members": []
   },
   {
+   "label": "ATINY Membership presale, Berlin (Uber Arena)",
+   "start": "2026-12-08T09:00:00Z",
+   "end": "2026-12-11T08:59:00Z",
+   "has_time": true,
+   "item_id": "kq:6b0d3d708390fb64e9256325",
+   "title": "ATEEZ adds London and Berlin dates to 2027 Europe tour",
+   "url": "https://ateez.kqent.com/contents/6b0d3d708390fb64e9256325",
+   "category": "tour",
+   "members": []
+  },
+  {
    "label": "ATINY Membership presale",
    "start": "2026-12-08T09:00:00Z",
    "end": "2026-12-11T08:59:00Z",
@@ -329,6 +340,17 @@
    "item_id": "kq:6b08e2805b2e672eba82c76c",
    "title": "ATEEZ announce 2027 European tour ZERO TO ALL with ATINY presale details",
    "url": "https://ateez.kqent.com/contents/6b08e2805b2e672eba82c76c",
+   "category": "tour",
+   "members": []
+  },
+  {
+   "label": "ATINY Membership presale, London (The O2)",
+   "start": "2026-12-08T10:00:00Z",
+   "end": "2026-12-11T09:59:00Z",
+   "has_time": true,
+   "item_id": "kq:6b0d3d708390fb64e9256325",
+   "title": "ATEEZ adds London and Berlin dates to 2027 Europe tour",
+   "url": "https://ateez.kqent.com/contents/6b0d3d708390fb64e9256325",
    "category": "tour",
    "members": []
   },
@@ -355,6 +377,17 @@
    "members": []
   },
   {
+   "label": "General ticket sale, Berlin (Uber Arena)",
+   "start": "2026-12-11T09:00:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "kq:6b0d3d708390fb64e9256325",
+   "title": "ATEEZ adds London and Berlin dates to 2027 Europe tour",
+   "url": "https://ateez.kqent.com/contents/6b0d3d708390fb64e9256325",
+   "category": "tour",
+   "members": []
+  },
+  {
    "label": "General ticket sales open",
    "start": "2026-12-11T09:00:00Z",
    "end": null,
@@ -362,6 +395,17 @@
    "item_id": "kq:6b08e2805b2e672eba82c76c",
    "title": "ATEEZ announce 2027 European tour ZERO TO ALL with ATINY presale details",
    "url": "https://ateez.kqent.com/contents/6b08e2805b2e672eba82c76c",
+   "category": "tour",
+   "members": []
+  },
+  {
+   "label": "General ticket sale, London (The O2)",
+   "start": "2026-12-11T10:00:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "kq:6b0d3d708390fb64e9256325",
+   "title": "ATEEZ adds London and Berlin dates to 2027 Europe tour",
+   "url": "https://ateez.kqent.com/contents/6b0d3d708390fb64e9256325",
    "category": "tour",
    "members": []
   },
