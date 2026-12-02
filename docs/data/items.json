@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-02T02:17:13Z",
+ "updated": "2026-12-02T03:17:01Z",
  "items": [
+  {
+   "id": "news:taeyangshines20yearsonateezconquersbillboardsongminhominotoserveagainshiningno52",
+   "source": "news",
+   "platform": "News",
+   "account": "매일경제",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LdFhaN0x0UEVkOHVkR1Q1VG5GeVR0dnJ0MzhQMHFwR1FQNkxfUWdNU1ZZVVJsZUJzX25DaWwxOUFiOG8zWlRjRzgyUTQ3T2p6MlZ6Si1B?oc=5",
+   "title": "Taeyang Shines 20 Years On, ATEEZ Conquers Billboard, Song Min-ho (Mino) to Serve Again [SHINING No. 52]",
+   "text": "Taeyang Shines 20 Years On, ATEEZ Conquers Billboard, Song Min-ho (Mino) to Serve Again [SHINING No. 52] 매일경제",
+   "images": [],
+   "published": "2026-12-02T01:00:00Z",
+   "category": "press",
+   "members": [],
+   "events": [],
+   "title_en": "Taeyang Shines 20 Years On, ATEEZ Conquers Billboard, Mino to Serve Again",
+   "summary_en": "The SHINING No. 52 roundup covers Taeyang's 20th anniversary in music, ATEEZ's strong showing on Billboard, and Song Min-ho (Mino) returning to serve again.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-02T03:17:01Z",
+   "img_hash": [],
+   "topic": "t30e3c70ba0"
+  },
   {
    "id": "news:ateezsweephanteonovembermonthlychartsasgoldenhourpart6tops2million",
    "source": "news",
@@ -22,6 +44,28 @@
    "fetched": "2026-12-01T23:48:36Z",
    "img_hash": [],
    "topic": "t677dc65257"
+  },
+  {
+   "id": "news:에이티즈연말을휩쓸다",
+   "source": "news",
+   "platform": "News",
+   "account": "스포츠경향",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oaE0zUTBSNUdwRm9ieWRQN09fNExsOUNFcmJuRXhTRlBiY1lzSUdZM0pXZDkxRWhWZ1gwWEt5YU1iZXYtOUU2VFBQZ1ZxOTJtdnljX3ZRRW9oRkRRdVHSAWNBVV95cUxQbjZ1dTNMN0tLMkVrNkpKdmNuNlhKTnhDVzRpeUlLTzR1UFJDN3ZlWFltYmVUWlJrMWFmcVZIOVRtZzBhUVpxWlhiV0hWTmlZNEdESVlsbDJhNE1zM040S2FWR28?oc=5",
+   "title": "에이티즈, 연말을 휩쓸다",
+   "text": "에이티즈, 연말을 휩쓸다 스포츠경향",
+   "images": [],
+   "published": "2026-12-01T23:35:00Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ Sweeps the Year-End Season",
+   "summary_en": "ATEEZ has been dominating the year-end chart and award honors season, according to a Sports Kyunghyang report.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-02T03:17:01Z",
+   "img_hash": [],
+   "topic": "t5df258ccf8"
   },
   {
    "id": "news:officialateezranksno12onbillboard200alsosecuresspotonyearendcharts",
