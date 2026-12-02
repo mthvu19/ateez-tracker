@@ -22,15 +22,15 @@
   "ateez_charts": "1137652191886565376"
  },
  "x_since": {
-  "ATEEZofficial": "2127758002715599299",
-  "ATEEZofficialjp": "2127696710965281149",
+  "ATEEZofficial": "2127971069042856430",
+  "ATEEZofficialjp": "2127971248894579076",
   "ATEEZstaff": "2121650164746322402",
-  "ATEEZUD": "2127781357032296894",
-  "1024updates": "2127775063688544674",
+  "ATEEZUD": "2128083947582357662",
+  "1024updates": "2128033344248303803",
   "ateez_charts": "2127661034731118944",
   "kqent": "2125948576836755515"
  },
- "x_reads_total": 218,
+ "x_reads_total": 226,
  "dropped_ids": [
   "news:ateezscoresfourthno1onbillboard200withgoldenhourpart6",
   "news:ateezswooyoungturns27postsurpasses270000likes",
@@ -194,7 +194,14 @@
   "news:에이티즈우영일일기상캐스터변신전국미세먼지배드",
   "news:에이티즈한터차트11월월간차트2관왕등극",
   "news:에이티즈한터차트월간월드음반2관왕",
-  "news:이름값제대로한골든아워에이티즈빌보드연말결산싹쓸이"
+  "news:이름값제대로한골든아워에이티즈빌보드연말결산싹쓸이",
+  "news:20년째빛나는태양빌보드삼킨에이티즈다시복무하는송민호shining52호",
+  "news:ateezswooyoungmakessurpriseappearanceonjtbcnewsseoulfinedustlevelbad",
+  "news:에이티즈우영jtbc뉴스에깜짝등장서울미세먼지는bad",
+  "news:에이티즈우영일일기상캐스터변신미세먼지배드에안무까지",
+  "news:에이티즈한터차트11월월간차트2관왕월드음반차트모두1위",
+  "x:2127583467739435024",
+  "x:2127977799051100386"
  ],
  "x_repost_init": {
   "ATEEZofficial": true,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:17:01Z",
+ "updated": "2026-12-02T11:17:00Z",
  "events": [
   {
    "label": "ATEEZ 2027 SEASON'S GREETINGS pre-orders (UNIVERSAL MUSIC STORE)",
@@ -182,17 +182,6 @@
    "members": []
   },
   {
-   "label": "ATEEZ panel exhibition at Tower Records Shibuya",
-   "start": "2026-11-30T15:00:00Z",
-   "end": "2026-12-06T15:00:00Z",
-   "has_time": false,
-   "item_id": "x:2127583467739435024",
-   "title": "Tower Records Shibuya hosts ATEEZ panel exhibition for In Your Fantasy Japan release",
-   "url": "https://x.com/TOWER_Shibuya/status/2127583467739435024",
-   "category": "event",
-   "members": []
-  },
-  {
    "label": "Wooyoung appears as weathercaster on JTBC Morning&",
    "start": "2026-11-30T15:00:00Z",
    "end": null,
@@ -238,6 +227,28 @@
    "title": "2027 ATEEZ World Tour [ZERO TO ALL] in Incheon Ticket Schedule Announced",
    "url": "https://ateez.kqent.com/contents/6ae94a808d38027a8d6b8b65",
    "category": "tour",
+   "members": []
+  },
+  {
+   "label": "Fan sign event application deadline",
+   "start": "2026-12-01T15:00:00Z",
+   "end": null,
+   "has_time": false,
+   "item_id": "x:2127968501046390869",
+   "title": "GOLDEN HOUR: Part.6 fan sign event applications close today",
+   "url": "https://x.com/kpopstorecokr1/status/2127968501046390869",
+   "category": "event",
+   "members": []
+  },
+  {
+   "label": "DVD and Blu-ray release in Japan",
+   "start": "2026-12-01T15:00:00Z",
+   "end": null,
+   "has_time": false,
+   "item_id": "x:2127961245949321714",
+   "title": "2025 WORLD TOUR [IN YOUR FANTASY] IN JAPAN DVD and Blu-ray out today",
+   "url": "https://x.com/UM_STORE_JP/status/2127961245949321714",
+   "category": "release",
    "members": []
   },
   {
