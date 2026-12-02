@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-02T21:17:01Z",
+ "updated": "2026-12-02T21:30:03Z",
  "items": [
+  {
+   "id": "news:ateezranksno3andno7onbillboards2026yearendartistcharts",
+   "source": "news",
+   "platform": "News",
+   "account": "allkpop",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOV21LUGlreFpWb25DbVhRbmtQSk9oNGtER3VNQ1V1U1cxazNxVDlYUzVSSU16RWhlVW5SbVowR0hmR2RGQkhmTkhMQndFTHBYbHowVVF2eTdyY3hURHh5X3dOQVdDN0VYMTB6NGxxeXlCY3l2Y1lTRktiX0VfMkVISkZpcHpSS04wSkFXRmJpMFl0VXYtdVFrVjBjT3oxQnRwM2pNMTVGSW1URW8?oc=5",
+   "title": "ATEEZ ranks No. 3 and No. 7 on Billboard's 2026 year-end artist charts",
+   "text": "ATEEZ ranks No. 3 and No. 7 on Billboard's 2026 year-end artist charts allkpop",
+   "images": [],
+   "published": "2026-12-02T12:27:48Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ ranks No. 3 and No. 7 on Billboard's 2026 year-end artist charts",
+   "summary_en": "ATEEZ placed No. 3 and No. 7 on Billboard's 2026 year-end artist charts, two entries on the year-end rankings.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-02T21:30:03Z",
+   "img_hash": [],
+   "topic": "tf73b508448"
+  },
   {
    "id": "kq:6b0feab13adeb46b2c999e6d",
    "source": "kq",
@@ -65,6 +87,30 @@
     "73f5e6f233f3104e"
    ],
    "topic": "ta6cc51931e"
+  },
+  {
+   "id": "news:wooyoungcủaateezxuấthiệnbấtngờtrênjtbcnewsseoulcóbụimịnbad",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yeTRTLTFSN0pJYTVLNDI0T3AzczkzOEdKRHlrN19KS0RFVlpvTlEyM19SYUEwUTFfa0l6bGY3ck5GNXdBYTFabnNGS2wwOVNGbzViVlRHY2VRUmFsZFllcTh5UkROM3Y0RGNPTzdWOHAyTEJaNUhN?oc=5",
+   "title": "Woo Young của ATEEZ xuất hiện bất ngờ trên JTBC News..Seoul có bụi mịn 'BAD'",
+   "text": "Woo Young của ATEEZ xuất hiện bất ngờ trên JTBC News..Seoul có bụi mịn 'BAD' 스타뉴스",
+   "images": [],
+   "published": "2026-12-02T10:55:33Z",
+   "category": "press",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Wooyoung makes surprise JTBC News appearance, reporting 'BAD' air quality",
+   "summary_en": "Wooyoung unexpectedly appeared on JTBC News, where the fine dust in Seoul was reported as 'BAD'.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-02T21:30:03Z",
+   "img_hash": [],
+   "topic": "t57ab4a585a"
   },
   {
    "id": "x:2128070755640377550",
