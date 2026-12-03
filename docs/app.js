@@ -7,11 +7,11 @@
     release: { label: 'Release', fg: '#C3A6FF' },
     tour: { label: 'Concert/Tour', fg: '#FFB27A' },
     merch: { label: 'Album/Merch', fg: '#7FE0B0' },
-    charts: { label: 'Charts & Records', fg: '#D9BF85' },
+    charts: { label: 'Charts & Records', fg: '#E4F01C' },
     sns: { label: 'SNS', fg: '#FF9CCB' },
     video: { label: 'Video', fg: '#7FD8E8' },
     press: { label: 'Press', fg: '#C9CEE0' },
-    official: { label: 'Official Announcement', fg: '#F2DDAE' },
+    official: { label: 'Official Announcement', fg: '#F3FA8A' },
     event: { label: 'Events & Collabs', fg: '#FF9C9C' }
   };
   var CAT_ORDER = ['schedule', 'release', 'tour', 'event', 'merch', 'charts', 'sns', 'video', 'press', 'official'];
