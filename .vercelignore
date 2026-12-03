@@ -1,0 +1,7 @@
+# Vercel chi can trang tinh trong docs/. Bo code thu thap (Python) de Vercel khong nham la app Python.
+tracker/
+tests/
+tools/
+requirements.txt
+state.json
+config.json
