@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:17:01Z",
+ "updated": "2026-12-03T03:17:00Z",
  "events": [
   {
    "label": "ATEEZ 2027 SEASON'S GREETINGS pre-orders (UNIVERSAL MUSIC STORE)",
@@ -292,6 +292,17 @@
    "item_id": "x:2126134935568384229",
    "title": "ANITEEZ x TOWER RECORDS CAFE collab cafe and pop-up open in Ikebukuro and Osaka",
    "url": "https://x.com/TRC_osaka_SC/status/2126134935568384229",
+   "category": "event",
+   "members": []
+  },
+  {
+   "label": "Lucky Roto benefit exchange period",
+   "start": "2026-12-03T03:00:00Z",
+   "end": "2027-01-05T14:59:00Z",
+   "has_time": true,
+   "item_id": "x:2128323360304337202",
+   "title": "Details on the Golden Hour Part.6 Lucky Roto benefit exchange in Japan",
+   "url": "https://x.com/ATEEZofficialjp/status/2128323360304337202",
    "category": "event",
    "members": []
   },
