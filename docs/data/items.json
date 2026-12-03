@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-03T13:17:17Z",
+ "updated": "2026-12-03T14:17:00Z",
  "items": [
+  {
+   "id": "yt:m8JBjyk1K-U",
+   "source": "youtube",
+   "platform": "YouTube",
+   "account": "ATEEZ",
+   "tier": "official",
+   "url": "https://www.youtube.com/shorts/m8JBjyk1K-U",
+   "title": "오율 님과 해, 쩌는 짓 😎 #Shorts",
+   "text": "오율 님과 해, 쩌는 짓 😎\n\n#LNGSHOT \n#ATEEZ #에이티즈 \n#GOLDENHOUR_Part6 #Drip",
+   "images": [
+    "https://i2.ytimg.com/vi/m8JBjyk1K-U/hqdefault.jpg"
+   ],
+   "published": "2026-12-03T13:30:25Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ Shorts clip with 오율 tagged LNGSHOT and GOLDENHOUR_Part6",
+   "summary_en": "ATEEZ posted a YouTube Short titled \"오율 님과 해, 쩌는 짓 😎\" (roughly \"Cool stuff with 오율\"). The clip is tagged #LNGSHOT and #GOLDENHOUR_Part6 along with #Drip.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-03T14:17:00Z",
+   "topic": "t3efe6aabbb"
+  },
   {
    "id": "news:에이티즈홍중노담선언태어나담배피운적없어순풍선우용여",
    "source": "news",
