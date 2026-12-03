@@ -3,16 +3,16 @@
   'use strict';
 
   var CATS = {
-    schedule: { label: 'Schedule', bg: '#E6EDFF', fg: '#1F3FB0' },
-    release: { label: 'Release', bg: '#EDE7FF', fg: '#5A2DB8' },
-    tour: { label: 'Concert/Tour', bg: '#FFE9DA', fg: '#9A4310' },
-    merch: { label: 'Album/Merch', bg: '#E3F4EC', fg: '#1C6B47' },
-    charts: { label: 'Charts & Records', bg: '#FFF4CC', fg: '#7A5A00' },
-    sns: { label: 'SNS', bg: '#FCE7F3', fg: '#9D174D' },
-    video: { label: 'Video', bg: '#E2F3F7', fg: '#17606F' },
-    press: { label: 'Press', bg: '#EEF0F3', fg: '#3D4656' },
-    official: { label: 'Official Announcement', bg: '#ECECEC', fg: '#3D3F46' },
-    event: { label: 'Events & Collabs', bg: '#FDE2E2', fg: '#9B1C1C' }
+    schedule: { label: 'Schedule', fg: '#8FB4FF' },
+    release: { label: 'Release', fg: '#C3A6FF' },
+    tour: { label: 'Concert/Tour', fg: '#FFB27A' },
+    merch: { label: 'Album/Merch', fg: '#7FE0B0' },
+    charts: { label: 'Charts & Records', fg: '#D9BF85' },
+    sns: { label: 'SNS', fg: '#FF9CCB' },
+    video: { label: 'Video', fg: '#7FD8E8' },
+    press: { label: 'Press', fg: '#C9CEE0' },
+    official: { label: 'Official Announcement', fg: '#F2DDAE' },
+    event: { label: 'Events & Collabs', fg: '#FF9C9C' }
   };
   var CAT_ORDER = ['schedule', 'release', 'tour', 'event', 'merch', 'charts', 'sns', 'video', 'press', 'official'];
   var MEMBERS = ['Hongjoong', 'Seonghwa', 'Yunho', 'Yeosang', 'San', 'Mingi', 'Wooyoung', 'Jongho'];
@@ -104,7 +104,7 @@
   // ---------- pieces ----------
   function catChip(c) {
     var x = CATS[c] || CATS.official;
-    return '<span class="cat" style="background:' + x.bg + ';color:' + x.fg + '">' + esc(x.label) + '</span>';
+    return '<span class="cat" style="background:' + x.fg + '1F;color:' + x.fg + ';border:1px solid ' + x.fg + '55">' + esc(x.label) + '</span>';
   }
   var TIER_RANK = { official: 0, news: 1, fan: 2 };
   // gom tin cung chu de (topic) thanh mot "cau chuyen"; tin dai dien: nguon chinh thuc, roi tom tat dai nhat
@@ -197,7 +197,7 @@
   function highlight() {
     var list = highlightList().slice(0, 6);
     if (!list.length) return ''; // khong co moc gap -> an han, News len tren
-    var html = '<section class="sec strip" aria-labelledby="hlT"><div class="sec-head"><h2 id="hlT">Highlight</h2><span class="note">D-3 or sooner · <a href="#calendar">Calendar ›</a></span></div>';
+    var html = '<section class="sec strip" aria-labelledby="hlT"><div class="sec-head"><h2 id="hlT">Highlight</h2><span class="note"><i>d-3 or sooner</i> · <a href="#calendar">Calendar ›</a></span></div>';
     html += '<div class="hl-grid">' + list.map(function (e) {
       var d = deadlineOf(e), urgent = d - Date.now() < 2 * DAY;
       var startMs = t(e.start), endMs = t(e.end);
@@ -246,6 +246,38 @@
     var list = photoItems();
     if (!list.length) return '';
     return '<section class="sec strip" aria-labelledby="phT"><div class="sec-head"><h2 id="phT">Photos</h2><a href="#photos">See all ›</a></div>' + photoGrid(list.slice(0, n)) + '</section>';
+  }
+
+  // ---------- hero (Today) ----------
+  var STAR = '<svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1.2 3.6 1.2 3.6 4.4 1.6-1 3.6-1 3.6 2.8 4-3 2.3-3 2.3 0 4.4-3.8.4-3.8.4-2.8 4C13.2 14 13.2 14 12 17.6 10.8 14 10.8 14 7.6 16c1-3.6 1-3.6-2.8-4 3-2.1 3-2.1 0-4.4 3.8-.4 3.8-.4 2.8-4C10.8 5.6 10.8 5.6 12 2z" fill="currentColor"/></svg>';
+  var SPOTS = [[5, 6], [34, 12], [64, 5], [80, 30], [7, 46], [42, 43], [73, 58], [22, 66]];
+  function hero() {
+    var now = Date.now();
+    var rel = S.events.filter(function (e) {
+      return t(e.start) >= now - 6 * 3600e3 && (e.category === 'release' || /release/i.test(e.label));
+    }).sort(function (a, b) { return t(a.start) - t(b.start); })[0];
+    var next = '';
+    if (rel) {
+      var ms = t(rel.start);
+      next = '<div class="next"><span class="next-k">Next<br>Release</span>' + STAR +
+        '<span class="next-v"><b>' + esc(rel.label) + '</b><span>' + dday(ms) + ' · ' + dm(ms, KST) +
+        (rel.has_time === false ? '' : ' · ' + hm(ms, KST) + ' KST (' + hm(ms, VN) + ' VN)') + '</span></span>' +
+        '<a class="btn-o" href="' + esc(safeUrl(rel.url)) + '" target="_blank" rel="noopener">Details →</a></div>';
+    }
+    var counts = {};
+    stories(S.items.filter(function (it) { return now - t(it.published) < 3 * DAY; })).forEach(function (g) { counts[g.category] = (counts[g.category] || 0) + 1; });
+    var cats = CAT_ORDER.filter(function (c) { return counts[c]; }).slice(0, 8);
+    var folders = cats.map(function (c, i) {
+      var x = CATS[c];
+      return '<button type="button" class="folder" data-catgo="' + c + '" style="left:' + SPOTS[i][0] + '%;top:' + SPOTS[i][1] + '%">' +
+        '<svg width="62" height="50" viewBox="0 0 62 50" aria-hidden="true"><path d="M3 9a4 4 0 0 1 4-4h15l5 5h28a4 4 0 0 1 4 4v29a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z" fill="' + x.fg + '"/><path d="M3 17h56v26a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4z" fill="' + x.fg + '" style="filter:brightness(1.15)"/></svg>' +
+        '<span class="f-n">' + esc(x.label) + '</span><span class="f-c">' + counts[c] + ' new</span></button>';
+    }).join('');
+    return '<section class="hero" aria-label="ATEEZ Tracker"><div class="hero-l">' +
+      '<div class="kick"><span>OFFICIAL</span>' + STAR + '<span>SCHEDULE</span>' + STAR + '<span>PHOTOS</span></div>' +
+      '<h1><span class="h-a">ATEEZ</span><span class="h-b">tracker</span></h1>' +
+      '<p class="lede">Every ATEEZ update from KQ, X, YouTube and the press — sorted, summarized and in one place.</p>' + next + '</div>' +
+      '<div class="hero-r" role="group" aria-label="Last 3 days by category">' + (folders || '<span class="f-empty">No new updates in the last 3 days.</span>') + '</div></section>';
   }
 
   // ---------- aside ----------
@@ -355,6 +387,7 @@
     main.className = 'main' + (view === 'today' ? '' : ' wide');
     main.innerHTML = { today: viewToday, calendar: viewCalendar, news: viewNews, photos: viewPhotos, saved: viewSaved }[view]();
     renderAside(view);
+    document.getElementById('hero').innerHTML = view === 'today' ? hero() : '';
     var navHtml = function (short) {
       return VIEWS.map(function (v) {
         return '<a href="#' + v[0] + '"' + (v[0] === view ? ' aria-current="page"' : '') + '>' + icon(v[0], short ? 22 : 18) + v[1] + '</a>';
@@ -369,8 +402,9 @@
 
   // ---------- events ----------
   document.addEventListener('click', function (ev) {
-    var b = ev.target.closest('[data-cat],[data-member],[data-more],[data-save],[data-mon],[data-day]');
+    var b = ev.target.closest('[data-catgo],[data-cat],[data-member],[data-more],[data-save],[data-mon],[data-day]');
     if (!b) return;
+    if (b.dataset.catgo) { S.cat = b.dataset.catgo; S.limit = 40; if (currentView() === 'news') { render(); window.scrollTo(0, 0); } else location.hash = '#news'; return; }
     if (b.dataset.cat) { S.cat = b.dataset.cat; S.limit = 40; }
     else if (b.dataset.member) { S.member = S.member === b.dataset.member ? null : b.dataset.member; }
     else if (b.dataset.more) { S.limit += 40; }
