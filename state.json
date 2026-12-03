@@ -25,15 +25,15 @@
   "ateez_charts": "1137652191886565376"
  },
  "x_since": {
-  "ATEEZofficial": "2127971069042856430",
+  "ATEEZofficial": "2128093068838461914",
   "ATEEZofficialjp": "2127971248894579076",
   "ATEEZstaff": "2121650164746322402",
-  "ATEEZUD": "2128083947582357662",
-  "1024updates": "2128033344248303803",
-  "ateez_charts": "2127661034731118944",
+  "ATEEZUD": "2128292568006062374",
+  "1024updates": "2128286610819301424",
+  "ateez_charts": "2128166975688130673",
   "kqent": "2125948576836755515"
  },
- "x_reads_total": 226,
+ "x_reads_total": 238,
  "dropped_ids": [
   "news:ateezscoresfourthno1onbillboard200withgoldenhourpart6",
   "news:ateezswooyoungturns27postsurpasses270000likes",
@@ -207,7 +207,9 @@
   "x:2127977799051100386",
   "news:wooyoungdeliverstodaysforecastbad",
   "news:에이티즈의11월은뜨거웠다한터차트월간월드음반2관왕",
-  "news:에이티즈한터차트11월월간월드음반차트석권하며2관왕달성"
+  "news:에이티즈한터차트11월월간월드음반차트석권하며2관왕달성",
+  "x:2128083947582357662",
+  "x:2128110808576282883"
  ],
  "x_repost_init": {
   "ATEEZofficial": true,
