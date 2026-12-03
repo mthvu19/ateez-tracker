@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:17:00Z",
+ "updated": "2026-12-03T11:17:01Z",
  "events": [
   {
    "label": "ATEEZ 2027 SEASON'S GREETINGS pre-orders (UNIVERSAL MUSIC STORE)",
@@ -587,6 +587,32 @@
    "url": "https://x.com/ATEEZofficialjp/status/2127326775105790319",
    "category": "press",
    "members": []
+  },
+  {
+   "label": "ATEEZ 2027 World Tour ZERO TO ALL in Incheon",
+   "start": "2027-01-21T15:00:00Z",
+   "end": "2027-01-24T14:59:59Z",
+   "has_time": false,
+   "item_id": "x:2128399677293003221",
+   "title": "ATEEZ announces 2027 world tour 'ZERO TO ALL' Incheon dates with Jongho spotlight",
+   "url": "https://x.com/ATEEZofficial/status/2128399677293003221",
+   "category": "tour",
+   "members": [
+    "Jongho"
+   ]
+  },
+  {
+   "label": "ATEEZ World Tour [ZERO TO ALL] in Incheon",
+   "start": "2027-01-21T15:00:00Z",
+   "end": "2027-01-23T15:00:00Z",
+   "has_time": false,
+   "item_id": "x:2128399562364923936",
+   "title": "Wooyoung poster for 2027 ATEEZ World Tour [ZERO TO ALL] in Incheon",
+   "url": "https://x.com/ATEEZofficial/status/2128399562364923936",
+   "category": "tour",
+   "members": [
+    "Wooyoung"
+   ]
   },
   {
    "label": "2027 ZERO TO ALL in Incheon",
