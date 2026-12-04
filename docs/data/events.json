@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:17:00Z",
+ "updated": "2026-12-04T04:08:42Z",
  "events": [
   {
    "label": "ATEEZ 2027 SEASON'S GREETINGS pre-orders (UNIVERSAL MUSIC STORE)",
@@ -355,6 +355,17 @@
    "members": []
   },
   {
+   "label": "Music Plant application period for GOLDENHOUR Part 6 unit video call fansign",
+   "start": "2026-12-04T04:00:00Z",
+   "end": "2026-12-06T14:59:00Z",
+   "has_time": true,
+   "item_id": "x:2128700824394006774",
+   "title": "ATEEZ GOLDENHOUR Part 6 unit video call fansign via Music Plant, applications open Dec 4-6",
+   "url": "https://x.com/musicplant_kr/status/2128700824394006774",
+   "category": "event",
+   "members": []
+  },
+  {
    "label": "DOOMSDAY mass purchase",
    "start": "2026-12-04T13:00:00Z",
    "end": null,
@@ -578,6 +589,17 @@
    "members": [
     "San"
    ]
+  },
+  {
+   "label": "GOLDENHOUR Part 6 unit video call fansign (time TBA)",
+   "start": "2026-12-20T15:00:00Z",
+   "end": null,
+   "has_time": false,
+   "item_id": "x:2128700824394006774",
+   "title": "ATEEZ GOLDENHOUR Part 6 unit video call fansign via Music Plant, applications open Dec 4-6",
+   "url": "https://x.com/musicplant_kr/status/2128700824394006774",
+   "category": "event",
+   "members": []
   },
   {
    "label": "2027 SEASON'S GREETINGS release",
