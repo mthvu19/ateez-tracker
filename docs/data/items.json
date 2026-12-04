@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-04T07:17:00Z",
+ "updated": "2026-12-04T08:17:00Z",
  "items": [
+  {
+   "id": "yt:wgGHyZEDSPc",
+   "source": "youtube",
+   "platform": "YouTube",
+   "account": "ATEEZ",
+   "tier": "official",
+   "url": "https://www.youtube.com/shorts/wgGHyZEDSPc",
+   "title": "Yeah we go 🆙 w/ 한겸 님 #Shorts",
+   "text": "Yeah we go 🆙 w/ 한겸 님\n\n#OMEGA_X \n#ATEEZ #에이티즈 \n#GOLDENHOUR_Part6 #UP",
+   "images": [
+    "https://i4.ytimg.com/vi/wgGHyZEDSPc/hqdefault.jpg"
+   ],
+   "published": "2026-12-04T08:00:19Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ posts YouTube Short with OMEGA X's Hangyeom",
+   "summary_en": "ATEEZ uploaded a YouTube Short titled \"Yeah we go 🆙 w/ 한겸 님\" featuring Hangyeom of OMEGA X. The post is tagged #GOLDENHOUR_Part6 and #UP.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-04T08:17:00Z",
+   "topic": "t63dcdf7626"
+  },
   {
    "id": "x:2128700824394006774",
    "source": "x",
