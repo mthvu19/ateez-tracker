@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:02:23Z",
+ "updated": "2026-12-04T11:17:01Z",
  "events": [
   {
    "label": "ATEEZ 2027 SEASON'S GREETINGS pre-orders (UNIVERSAL MUSIC STORE)",
@@ -364,6 +364,19 @@
    "url": "https://x.com/musicplant_kr/status/2128700824394006774",
    "category": "event",
    "members": []
+  },
+  {
+   "label": "Lemino streaming of all 7 episodes begins",
+   "start": "2026-12-04T06:00:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2128731023517028725",
+   "title": "Yunho and HAYATO's Korean learning show streams on Lemino",
+   "url": "https://x.com/Lemino_official/status/2128731023517028725",
+   "category": "video",
+   "members": [
+    "Yunho"
+   ]
   },
   {
    "label": "DOOMSDAY mass purchase",
