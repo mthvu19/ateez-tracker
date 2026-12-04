@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-04T09:17:25Z",
+ "updated": "2026-12-04T10:17:01Z",
  "items": [
+  {
+   "id": "yt:Gs4ffdwf6pc",
+   "source": "youtube",
+   "platform": "YouTube",
+   "account": "ATEEZ",
+   "tier": "official",
+   "url": "https://www.youtube.com/watch?v=Gs4ffdwf6pc",
+   "title": "ATEEZ(에이티즈) log_logbook#242",
+   "text": "▶ ATEEZ Official Platform:\nhttp://ateez.kqent.com\n▶ ATEEZ Official X:\nhttps://twitter.com/ATEEZofficial\n▶ ATEEZ Official Instagram:\nhttps://instagram.com/ATEEZ_official_\n▶ ATEEZ Official TikTok:\nhttps://www.tiktok.com/@ateez_official_\n▶ ATEEZ Official Facebook:\nhttps://facebook.com/ATEEZofficial\n\n#ATEEZ #에이티즈 #ATEEZ_log",
+   "images": [
+    "https://i4.ytimg.com/vi/Gs4ffdwf6pc/hqdefault.jpg"
+   ],
+   "published": "2026-12-04T10:00:02Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ Posts New log_logbook Episode #242 on YouTube",
+   "summary_en": "ATEEZ has uploaded episode #242 of its log_logbook video series to YouTube. The description lists the group's official platform, X, Instagram, TikTok, and Facebook links.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-04T10:17:01Z",
+   "topic": "t62b7658173"
+  },
   {
    "id": "yt:wgGHyZEDSPc",
    "source": "youtube",
