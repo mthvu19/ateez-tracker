@@ -26,15 +26,15 @@
   "ateez_charts": "1137652191886565376"
  },
  "x_since": {
-  "ATEEZofficial": "2128422300915736799",
-  "ATEEZofficialjp": "2128431171185016848",
+  "ATEEZofficial": "2128504713318650012",
+  "ATEEZofficialjp": "2128685871306285385",
   "ATEEZstaff": "2121650164746322402",
-  "ATEEZUD": "2128358103393702047",
-  "1024updates": "2128400135310934133",
-  "ateez_charts": "2128336231906050097",
+  "ATEEZUD": "2128642277434413217",
+  "1024updates": "2128642254944563352",
+  "ateez_charts": "2128629339616887147",
   "kqent": "2125948576836755515"
  },
- "x_reads_total": 262,
+ "x_reads_total": 290,
  "dropped_ids": [
   "news:ateezscoresfourthno1onbillboard200withgoldenhourpart6",
   "news:ateezswooyoungturns27postsurpasses270000likes",
@@ -230,7 +230,18 @@
   "news:ateezwillalsobringtheirzerotoallworldtourtopolandandgermany",
   "news:hongjoongateezleaderdeclaresnosmokinglifestyle",
   "news:sunwooyongnyeogivesateezshongjoonglifeadviceneverdrinkorsmoke",
-  "news:sunwooyongyeabecomesateezhongjoongsgrandmotherfigureonshow"
+  "news:sunwooyongyeabecomesateezhongjoongsgrandmotherfigureonshow",
+  "news:ateezaretakingzerotoallacrosseuropeandpolandgermanyareonthetourmapaswell",
+  "news:ateezshongjoongsayshehasneversmokedinhislife",
+  "news:sunwooyongnyeoreadsateezleaderhongjoongsfacemarrylatelookathermother",
+  "news:sunwooyongyeoplayfullylecturesateezshongjoongashisgrandmother",
+  "news:선우용여에이티즈홍중에결혼조언장가늦게가라",
+  "news:선우용여홍중앞에서에이티즈가뭐니웃음",
+  "x:2128448710858477776",
+  "x:2128487528789643645",
+  "x:2128487542773461062",
+  "x:2128487861926379850",
+  "x:2128642070042816756"
  ],
  "x_repost_init": {
   "ATEEZofficial": true,

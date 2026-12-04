@@ -1,6 +1,279 @@
 {
- "updated": "2026-12-04T02:17:01Z",
+ "updated": "2026-12-04T03:17:00Z",
  "items": [
+  {
+   "id": "x:2128685871306285385",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficialjp",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficialjp/status/2128685871306285385",
+   "title": "[📢] 2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN FC年間・月額会員先行＜2次＞受付スタート！",
+   "text": "[📢] 2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN FC年間・月額会員先行＜2次＞受付スタート！\n\n🎫【FC年間・月額会員先行＜2次＞抽選受付】\n📅 2026年12月4日(金)12:00 ~ 2026年12月13日(日)23:59\n\n🔗 https://ateez-official.jp/contents/1131955\n\n#ATEEZ #에이티즈 #エイティーズ\n#Zero_To_All https://twitter.com/ATEEZofficialjp/status/2127598568135663975",
+   "images": [],
+   "published": "2026-12-04T03:00:35Z",
+   "category": "tour",
+   "members": [],
+   "events": [
+    {
+     "label": "FC annual/monthly member presale (2nd round) lottery",
+     "start": "2026-12-04T03:00:00Z",
+     "end": "2026-12-13T14:59:00Z",
+     "has_time": true
+    }
+   ],
+   "title_en": "2027 ZERO TO ALL Japan tour: FC member presale (2nd round) lottery opens",
+   "summary_en": "ATEEZ's official Japan fan club has opened the second-round lottery for the annual and monthly member presale for the 2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN. Applications run until December 13 at 23:59 JST.",
+   "ai": "en",
+   "category_label": "Concert/Tour",
+   "fetched": "2026-12-04T03:17:00Z",
+   "img_hash": [],
+   "topic": "t3245f76134"
+  },
+  {
+   "id": "x:2128642277434413217",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2128642277434413217",
+   "title": "[🎬] More of MINGI with FERRAGAMO 'The Joy Of Living' 2026 Holiday Campaign for Allure Korea",
+   "text": "[🎬] More of MINGI with FERRAGAMO 'The Joy Of Living' 2026 Holiday Campaign for Allure Korea\n.\n#ATEEZ #에이티즈 #MINGI @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2128642259986116608/img/k_nHQHuxu-Hk-hZr.jpg"
+   ],
+   "published": "2026-12-04T00:07:21Z",
+   "category": "event",
+   "members": [
+    "Mingi"
+   ],
+   "events": [],
+   "title_en": "Mingi stars in Ferragamo's 2026 Holiday campaign for Allure Korea",
+   "summary_en": "Allure Korea has released more behind-the-scenes content of MINGI in Ferragamo's 'The Joy Of Living' 2026 Holiday campaign.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-04T03:17:00Z",
+   "img_hash": [
+    "3030010cccecac86"
+   ],
+   "topic": "t2666012194"
+  },
+  {
+   "id": "x:2128642254944563352",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2128642254944563352",
+   "title": "https://www.instagram.com/reel/DggXShXMm0y/?evlk=MXdjemIzbnpwb3RiYg==",
+   "text": "https://www.instagram.com/reel/DggXShXMm0y/?evlk=MXdjemIzbnpwb3RiYg==",
+   "images": [],
+   "published": "2026-12-04T00:07:16Z",
+   "category": "sns",
+   "members": [],
+   "events": [],
+   "title_en": "Instagram reel shared with no further details",
+   "summary_en": "A fan account shared a link to an Instagram reel with no caption or description, so the member and content are unclear.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-04T03:17:00Z",
+   "img_hash": [],
+   "topic": "t3c8553a54f"
+  },
+  {
+   "id": "x:2128640454715707709",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2128640454715707709",
+   "title": "DOOMSDAY OUT NOW",
+   "text": "DOOMSDAY OUT NOW\n\nATEEZ X MARVEL RIVALS\n#ATEEZ_DOOMSDAY #ATEEZ\n#SEONGHWA #YUNHO #YEOSANG\n@ATEEZofficial @MarvelRivals\nhttps://open.spotify.com/track/6acrekYEzNAcMnf6zF42we",
+   "images": [],
+   "published": "2026-12-04T00:00:07Z",
+   "category": "release",
+   "members": [
+    "Seonghwa",
+    "Yunho",
+    "Yeosang"
+   ],
+   "events": [],
+   "title_en": "DOOMSDAY is out now with ATEEZ x Marvel Rivals collaboration",
+   "summary_en": "Seonghwa, Yunho and Yeosang are featured on the DOOMSDAY track from the ATEEZ x Marvel Rivals collaboration, now available on Spotify.",
+   "ai": "en",
+   "category_label": "Release",
+   "fetched": "2026-12-04T03:17:00Z",
+   "img_hash": [],
+   "topic": "t910f0988c4"
+  },
+  {
+   "id": "x:2128629339616887147",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2128629339616887147",
+   "title": "BAD on Spotify",
+   "text": "BAD on Spotify\n\n#13 South Korea (=)\n#22 Taiwan (=)\n#66 Singapore (+12)\n#138 Hong Kong (+13)\n#179 Malaysia (RE) \n#195 Japan (+1)\n\n@ATEEZofficial \n#에이티즈 #ATEEZ",
+   "images": [],
+   "published": "2026-12-03T23:15:57Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "BAD charts on Spotify across several countries",
+   "summary_en": "BAD ranks #13 in South Korea, #22 in Taiwan, #66 in Singapore (up 12), #138 in Hong Kong (up 13), #179 in Malaysia (re-entry) and #195 in Japan (up 1) on Spotify.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-04T03:17:00Z",
+   "img_hash": [],
+   "topic": "tc04490f54f"
+  },
+  {
+   "id": "x:2128626238961111385",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2128626238961111385",
+   "title": "https://open.spotify.com/track/6acrekYEzNAcMnf6zF42we?si=nOk2-4MJTBSZDeWl5iP0uQ&utm_source=copy-link",
+   "text": "https://open.spotify.com/track/6acrekYEzNAcMnf6zF42we?si=nOk2-4MJTBSZDeWl5iP0uQ&utm_source=copy-link",
+   "images": [],
+   "published": "2026-12-03T23:03:37Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ charts account shares a Spotify track link",
+   "summary_en": "The ATEEZ charts account posted a Spotify track link without any accompanying text, so the song is not identified. No dates are mentioned.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-04T03:17:00Z",
+   "img_hash": [],
+   "topic": "t8bcfb5673b"
+  },
+  {
+   "id": "news:ateezschoisanfromhissuittoalargedoganatmospherelikeascenefromamovie",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1OWVvcU1rZGZXWkpraTd4MW5KRGV5dURLdDNBN0VrTi11djdtR25xWTJlRTBPZFBHOXp3UUxJQ3cweEFza0JwNjBGU2R2STRqcV85N29BQVBEZmJWeV9TRG1jRTRZUTEwcjNpT05ER2Q0ci0tTEFJ?oc=5",
+   "title": "ATEEZ's Choi San, from his suit to a large dog… an atmosphere like a scene from a movie",
+   "text": "ATEEZ's Choi San, from his suit to a large dog… an atmosphere like a scene from a movie 스타뉴스",
+   "images": [],
+   "published": "2026-12-03T21:51:00Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San's suit look and big dog shoot has a cinematic feel",
+   "summary_en": "Choi San's photos, ranging from a suit look to posing with a large dog, have a cinematic atmosphere that fans are praising.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-04T03:17:00Z",
+   "img_hash": [],
+   "topic": "t7c85123fb2"
+  },
+  {
+   "id": "x:2128556826161750396",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2128556826161750396",
+   "title": "ATEEZ X MARVEL RIVALS",
+   "text": "ATEEZ X MARVEL RIVALS\n\n#ATEEZ_DOOMSDAY #ATEEZ\n#SEONGHWA #YUNHO #YEOSANG\n@ATEEZofficial @MarvelRivals",
+   "images": [],
+   "published": "2026-12-03T18:27:48Z",
+   "category": "charts",
+   "members": [
+    "Seonghwa",
+    "Yunho",
+    "Yeosang"
+   ],
+   "events": [],
+   "title_en": "ATEEZ teams up with Marvel Rivals for a special collaboration",
+   "summary_en": "Seonghwa, Yunho, and Yeosang are featured in an ATEEZ x MARVEL RIVALS collaboration, tied to the group's Doomsday track from MARVEL Rivals: Galactic Tunes Vol. 3. No dates are given in the post.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-04T03:17:00Z",
+   "img_hash": [],
+   "topic": "tc6a7a9ad9e"
+  },
+  {
+   "id": "x:2128554101055336914",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2128554101055336914",
+   "title": "ATEEZ’ is trending at #9 and Doomsday (From \"MARVEL Rivals: Galactic Tunes Vol. 3\") at #27 on Melon Realtime Search.",
+   "text": "ATEEZ’ is trending at #9 and Doomsday (From \"MARVEL Rivals: Galactic Tunes Vol. 3\") at #27 on Melon Realtime Search. \n\n@ATEEZofficial \n#에이티즈 #ATEEZ",
+   "images": [],
+   "published": "2026-12-03T18:16:58Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ trends at No. 9 on Melon real-time search",
+   "summary_en": "ATEEZ ranks No. 9 on Melon's real-time search, while Doomsday from MARVEL Rivals: Galactic Tunes Vol. 3 sits at No. 27.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-04T03:17:00Z",
+   "img_hash": [],
+   "topic": "te774b13d9a"
+  },
+  {
+   "id": "x:2128553310219084266",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2128553310219084266",
+   "title": ".@ATEEZofficial' Most Popular Songs on Melon",
+   "text": ".@ATEEZofficial' Most Popular Songs on Melon \n\n1. Drip (+1)!\n7. Still Here (Korean Ver.) [+2] \n10. Still Here 🆕\n\n#ATEEZ #에이티즈",
+   "images": [
+    "https://pbs.twimg.com/media/HYoj8_aXkAAAonA.jpg"
+   ],
+   "published": "2026-12-03T18:13:50Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "Drip reaches No. 1 on Melon as Still Here enters the top 10",
+   "summary_en": "Drip climbs to No. 1 on Melon's most popular songs chart. Still Here (Korean Ver.) rises two spots to No. 7, and Still Here debuts at No. 10.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-04T03:17:00Z",
+   "img_hash": [
+    "d8d8dbdcdcdcd9d8"
+   ],
+   "topic": "tcc5144285b"
+  },
+  {
+   "id": "x:2128530829131526283",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2128530829131526283",
+   "title": "@ATEEZofficial Youtube Music: https://music.youtube.com/watch?v=sBdTsbL7TFI&si=OSyWvnRLe4ZrxDGS&drli=1",
+   "text": "@ATEEZofficial Youtube Music: https://music.youtube.com/watch?v=sBdTsbL7TFI&si=OSyWvnRLe4ZrxDGS&drli=1\n\nATEEZ X MARVEL RIVALS\n#ATEEZ_DOOMSDAY #ATEEZ\n#SEONGHWA #YUNHO #YEOSANG\n@ATEEZofficial @MarvelRivals",
+   "images": [],
+   "published": "2026-12-03T16:44:30Z",
+   "category": "release",
+   "members": [
+    "Seonghwa",
+    "Yunho",
+    "Yeosang"
+   ],
+   "events": [],
+   "title_en": "ATEEZ x MARVEL Rivals collab song Doomsday now on YouTube Music",
+   "summary_en": "The ATEEZ x MARVEL Rivals collaboration track \"Doomsday\" is available on YouTube Music, featuring SEONGHWA, YUNHO, and YEOSANG.",
+   "ai": "en",
+   "category_label": "Release",
+   "fetched": "2026-12-04T03:17:00Z",
+   "img_hash": [],
+   "topic": "t910f0988c4"
+  },
   {
    "id": "news:ateezbasksinafullcirclemomentonstageinlalosangelestimesnewspaper",
    "source": "news",
@@ -22,6 +295,36 @@
    "fetched": "2026-12-03T21:32:24Z",
    "img_hash": [],
    "topic": "t969ae8f59a"
+  },
+  {
+   "id": "x:2128520757596860486",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2128520757596860486",
+   "title": "[🎶] Doomsday (From \"MARVEL Rivals: Galactic Tunes Vol. 3\") - ATEEZ (SEONGHWA, YUNHO, YEOSANG)",
+   "text": "[🎶] Doomsday (From \"MARVEL Rivals: Galactic Tunes Vol. 3\") - ATEEZ (SEONGHWA, YUNHO, YEOSANG)\n\nApple Music: https://t.co/eyHFLwyvCy\nSpotify: https://t.co/Cx5jYf2MBH\nShazam: https://t.co/mMFbp9SScG\nBugs: https://t.co/QyZFp1WN0X\nMelon: https://t.co/d3XsUP6jag\nFLO:  https://t.co/mg9EVBfI62\nGenie:  https://t.co/Gz3XNVkBug\nNaver Vibe: https://t.co/rfyClEBh3K\n\nATEEZ X MARVEL RIVALS\n#ATEEZ_DOOMSDAY #ATEEZ\n#SEONGHWA #YUNHO #YEOSANG\n@ATEEZofficial @MarvelRivals",
+   "images": [
+    "https://pbs.twimg.com/media/HYoGWKfbkAAGyrW.jpg"
+   ],
+   "published": "2026-12-03T16:04:29Z",
+   "category": "release",
+   "members": [
+    "Seonghwa",
+    "Yunho",
+    "Yeosang"
+   ],
+   "events": [],
+   "title_en": "Doomsday from MARVEL Rivals: Galactic Tunes Vol. 3 out on major streaming platforms",
+   "summary_en": "\"Doomsday\" by ATEEZ (SEONGHWA, YUNHO, YEOSANG) from MARVEL Rivals: Galactic Tunes Vol. 3 is now available on Apple Music, Spotify, Melon, FLO, Genie, Bugs, Naver Vibe, and Shazam.",
+   "ai": "en",
+   "category_label": "Release",
+   "fetched": "2026-12-04T03:17:00Z",
+   "img_hash": [
+    "4e5533339d0f8fcc"
+   ],
+   "topic": "t910f0988c4"
   },
   {
    "id": "news:goldenhourpart6ateezsempoweringdeclarationofidentityselfandsuccessepreview",
@@ -46,6 +349,122 @@
    "topic": "tc70b35b44c"
   },
   {
+   "id": "x:2128504530308329982",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficialjp",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficialjp/status/2128504530308329982",
+   "title": "[📷] ATEEZ JAPAN DEBUT 7TH ANNIVERSARY",
+   "text": "[📷] ATEEZ JAPAN DEBUT 7TH ANNIVERSARY\n\nATEEZ日本デビュー7周年おめでとうございます🎉\n\n#ATEEZ #에이티즈 #エイティーズ",
+   "images": [
+    "https://pbs.twimg.com/media/HYmflgIbgAA6c5t.jpg"
+   ],
+   "published": "2026-12-03T15:00:00Z",
+   "category": "official",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ celebrates the 7th anniversary of their Japan debut",
+   "summary_en": "The official ATEEZ Japan account reposted a message marking the 7th anniversary of the group's Japan debut.",
+   "ai": "en",
+   "category_label": "Official Announcement",
+   "fetched": "2026-12-04T03:17:00Z",
+   "img_hash": [
+    "d0d8c8e8ea6ac696"
+   ],
+   "topic": "t93b75725b9"
+  },
+  {
+   "id": "x:2128491447485943826",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2128491447485943826",
+   "title": "[📷]  261203 IG Story: SAN",
+   "text": "[📷]  261203 IG Story: SAN\n\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HYnrsILaEAAOIF9.jpg"
+   ],
+   "published": "2026-12-03T14:08:01Z",
+   "category": "sns",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San shares an Instagram Story on December 3",
+   "summary_en": "SAN posted an Instagram Story on December 3, 2026.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-04T03:17:00Z",
+   "img_hash": [
+    "1a8c4c478706e0e3"
+   ],
+   "topic": "tbdd1b61829"
+  },
+  {
+   "id": "x:2128491257030906297",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2128491257030906297",
+   "title": "[📷]  261203 IG: SAN",
+   "text": "[📷]  261203 IG: SAN\n\n\"복복복\"\n\nhttps://www.instagram.com/p/DgfRbKIIyv9/?avpt=MjVlYnl6eG00amUz\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HYnrdGvbQAAAIyq.jpg",
+    "https://pbs.twimg.com/media/HYnrd1JaQAAD4Sx.jpg",
+    "https://pbs.twimg.com/media/HYnreblawAA87dw.jpg",
+    "https://pbs.twimg.com/media/HYnrfFhbQAAykLU.jpg",
+    "https://pbs.twimg.com/media/HYnrfsXasAAm7AQ.jpg",
+    "https://pbs.twimg.com/media/HYnrgLwaUAAJgPj.jpg",
+    "https://pbs.twimg.com/media/HYnrgx8bIAAoaBv.jpg"
+   ],
+   "published": "2026-12-03T14:07:15Z",
+   "category": "sns",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San posts on Instagram with the caption \"복복복\"",
+   "summary_en": "SAN shared an Instagram post on December 3, 2026, captioned \"복복복\".",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-04T03:17:00Z",
+   "img_hash": [
+    "273cf7f79778f1a3",
+    "3436f7f31ff89127",
+    "8c69edc1e46ce9c9",
+    "18086b6d2d1c5898",
+    "8f673ef8c46078f4",
+    "4f4f4fb797d2c6c0",
+    "3e3f6f676d4c0c0e"
+   ],
+   "topic": "t5de5d42c0a"
+  },
+  {
+   "id": "x:2128484726449320112",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficial",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficial/status/2128484726449320112",
+   "title": "[🎬] 오율 님과 해, 쩌는 짓 😎",
+   "text": "[🎬] 오율 님과 해, 쩌는 짓 😎\n\n🔗 https://youtu.be/m8JBjyk1K-U\n🔗 https://vt.tiktok.com/ZSsb1bvhh/\n🔗 https://bit.ly/4jiiQBo \n\n#LNGSHOT @LNGSHOT4sho \n#ATEEZ #에이티즈\n#GOLDENHOUR_Part6 #Drip",
+   "images": [],
+   "published": "2026-12-03T13:41:18Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ and Ohyul share a playful video with LNGSHOT",
+   "summary_en": "ATEEZ's official account posted a video titled '오율 님과 해, 쩌는 짓' featuring Ohyul and tagged LNGSHOT, with links to GOLDENHOUR_Part6 and Drip.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-04T03:17:00Z",
+   "img_hash": [],
+   "topic": "t3efe6aabbb"
+  },
+  {
    "id": "news:ateezlightthewayincinemas2026",
    "source": "news",
    "platform": "News",
@@ -66,6 +485,34 @@
    "fetched": "2026-12-03T21:32:24Z",
    "img_hash": [],
    "topic": "t885e548591"
+  },
+  {
+   "id": "x:2128482388410032536",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2128482388410032536",
+   "title": "[🎬] 오율 님과 해, 쩌는 짓 😎",
+   "text": "[🎬] 오율 님과 해, 쩌는 짓 😎\n\n#ATEEZ #에이티즈 #HONGJOONG",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2128482355593850880/img/jO_DWSQIUTgOFScD.jpg"
+   ],
+   "published": "2026-12-03T13:32:01Z",
+   "category": "video",
+   "members": [
+    "Hongjoong"
+   ],
+   "events": [],
+   "title_en": "Hongjoong and Oyul up to some wild antics in new video",
+   "summary_en": "Hongjoong and Oyul show off some crazy stunts together in a new video.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-04T03:17:00Z",
+   "img_hash": [
+    "76742d0f0f070303"
+   ],
+   "topic": "t3efe6aabbb"
   },
   {
    "id": "yt:m8JBjyk1K-U",
@@ -89,6 +536,160 @@
    "category_label": "Video",
    "fetched": "2026-12-03T14:17:00Z",
    "topic": "t3efe6aabbb"
+  },
+  {
+   "id": "x:2128481886779449650",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficialjp",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficialjp/status/2128481886779449650",
+   "title": "[📢] このあと23:00〜放送のNHK Eテレ「ハングルッ!ナビ」にATEEZが出演します！",
+   "text": "[📢] このあと23:00〜放送のNHK Eテレ「ハングルッ!ナビ」にATEEZが出演します！\n\n今日の放送ではゲームコーナーも✨\nATINYのみなさん、お見逃しなく👀\n\n📺 NHK Eテレ「ハングルッ!ナビ」\n🔗 https://t.co/Urznildx9M \n \n※HONGJOONGは体調不良のためお休みです。\n\n#ATEEZ #에이티즈 #エイティーズ\n#ハングルッナビ",
+   "images": [],
+   "published": "2026-12-03T13:30:01Z",
+   "category": "press",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ appears on NHK E-TV's Hangul Navi, Hongjoong absent due to illness",
+   "summary_en": "ATEEZ appeared on NHK E-TV's Hangul Navi, which aired at 23:00 on December 3, with a game corner in the episode. HONGJOONG sat out the appearance due to poor health.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-04T03:17:00Z",
+   "img_hash": [],
+   "topic": "t143f4ab7f5"
+  },
+  {
+   "id": "x:2128467356863054055",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2128467356863054055",
+   "title": "[🎬] Radio Star Preview for next week episode, December 9 (10:30PM KST) | SAN Cut",
+   "text": "[🎬] Radio Star Preview for next week episode, December 9 (10:30PM KST) | SAN Cut\n.\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2128467276567547905/img/YxQLNLMq-_LjH2X-.jpg"
+   ],
+   "published": "2026-12-03T12:32:17Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [
+    {
+     "label": "Radio Star episode broadcast (SAN segment)",
+     "start": "2026-12-09T13:30:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "Preview of San's Radio Star segment for the December 9 episode",
+   "summary_en": "A preview clip of SAN's cut from the next Radio Star episode has been released. The episode airs at 10:30 PM KST on December 9.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-04T03:17:00Z",
+   "img_hash": [
+    "63634969a5e5a2e6"
+   ],
+   "topic": "t54202ab4a9"
+  },
+  {
+   "id": "x:2128466996434280872",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2128466996434280872",
+   "title": "day admin and night admin #SpotifyWrapped",
+   "text": "day admin and night admin #SpotifyWrapped",
+   "images": [
+    "https://pbs.twimg.com/media/HYnVc1cbQAAOpvS.jpg",
+    "https://pbs.twimg.com/media/HYnVc1aa0AAHei3.jpg"
+   ],
+   "published": "2026-12-03T12:30:51Z",
+   "category": "sns",
+   "members": [],
+   "events": [],
+   "title_en": "Day admin and night admin post for Spotify Wrapped",
+   "summary_en": "A post tagged #SpotifyWrapped jokes about being the day admin and night admin.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-04T03:17:00Z",
+   "img_hash": [
+    "2709094135777f3f",
+    "48dcdcf6f6f7eeec"
+   ],
+   "topic": "tf4e6c1733f"
+  },
+  {
+   "id": "x:2128462180475670871",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2128462180475670871",
+   "title": "[🎬] San will appear on MBC 'Radio Star' to be released next week Dec 9 (Wed) 10:30pm KST",
+   "text": "[🎬] San will appear on MBC 'Radio Star' to be released next week Dec 9 (Wed) 10:30pm KST\n\n#ATEEZ #에이티즈 #CHOISAN",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2128462148888338433/img/-wLKXL8bnZt-7ZIq.jpg"
+   ],
+   "published": "2026-12-03T12:11:43Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [
+    {
+     "label": "Radio Star broadcast with San",
+     "start": "2026-12-09T13:30:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "San to appear on MBC Radio Star next week",
+   "summary_en": "San will appear on MBC's Radio Star, airing Wednesday, December 9 at 10:30 PM KST.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-04T03:17:00Z",
+   "img_hash": [
+    "32702c2c2838606c"
+   ],
+   "topic": "t54202ab4a9"
+  },
+  {
+   "id": "x:2128453375024898315",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2128453375024898315",
+   "title": "[📷]  261203 IG Story: YEOSANG",
+   "text": "[📷]  261203 IG Story: YEOSANG\n\n#ATEEZ #에이티즈 #YEOSANG @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HYnJCopaIAAx7Va.jpg",
+    "https://pbs.twimg.com/media/HYnJDQ2bQAAJ8DN.jpg",
+    "https://pbs.twimg.com/media/HYnJDm2bwAApXxe.jpg",
+    "https://pbs.twimg.com/media/HYnJD_FaQAAhbUF.jpg"
+   ],
+   "published": "2026-12-03T11:36:44Z",
+   "category": "sns",
+   "members": [
+    "Yeosang"
+   ],
+   "events": [],
+   "title_en": "Yeosang shares an Instagram Story on December 3",
+   "summary_en": "YEOSANG posted an Instagram Story on December 3, 2026.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-04T03:17:00Z",
+   "img_hash": [
+    "5bf3a7061c90210f",
+    "808c231f1e0c0848",
+    "3678f1a1819b9b73",
+    "f9f0c696040928c1"
+   ],
+   "topic": "t9f60e7e721"
   },
   {
    "id": "news:에이티즈홍중노담선언태어나담배피운적없어순풍선우용여",
@@ -802,6 +1403,30 @@
     "1f1f67c6f6766767"
    ],
    "topic": "t11474f73c7"
+  },
+  {
+   "id": "news:photoateezmingiwearscutebreadshapedhat",
+   "source": "news",
+   "platform": "News",
+   "account": "Chosunbiz",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZFJ0ZnBLWWhuSVhlcmVhcWpodElkQlZoWmM0MWZseXVaLVh3MExJZVVjeUF0XzdNUWVHR3NraUxudDZfbHRscFBuSDNKa0tkbU9tMi11T21VNjJaQTJKTWFFR18tOVNBejE4T2dQa2xua0E2SG9LdjlNcHI1S0NtUm42SdIBlwFBVV95cUxQaUhDdjdqVW1aWG04QkxZR1hEX0JpM3NSRF9RTWhRdzBhXzdnVkRZUmJBeE05LUdCUC1YSThqTFdTZzlGajhpVEE0SzdBZGpvb0FraEpXRE5pWkM2d0t1TGhieHptcmxCRkZvdTBFQkNyNGkwbXZTb25xaGtQV204b3Q5UmYxODZsOU1DM0J6ZGp2bGgtTDIw?oc=5",
+   "title": "[Photo] ATEEZ Min-gi wears cute bread-shaped hat",
+   "text": "[Photo] ATEEZ Min-gi wears cute bread-shaped hat Chosunbiz",
+   "images": [],
+   "published": "2026-12-03T00:11:00Z",
+   "category": "press",
+   "members": [
+    "Mingi"
+   ],
+   "events": [],
+   "title_en": "Mingi shows off a cute bread-shaped hat in new photos",
+   "summary_en": "Photos of ATEEZ's Mingi wearing an adorable bread-shaped hat have been shared online.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-04T03:17:00Z",
+   "img_hash": [],
+   "topic": "tb373d34c27"
   },
   {
    "id": "news:photoateezssanshowsirresistiblecharm",

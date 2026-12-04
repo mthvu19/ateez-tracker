@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:17:01Z",
+ "updated": "2026-12-04T03:17:00Z",
  "events": [
   {
    "label": "ATEEZ 2027 SEASON'S GREETINGS pre-orders (UNIVERSAL MUSIC STORE)",
@@ -333,6 +333,17 @@
    ]
   },
   {
+   "label": "FC annual/monthly member presale (2nd round) lottery",
+   "start": "2026-12-04T03:00:00Z",
+   "end": "2026-12-13T14:59:00Z",
+   "has_time": true,
+   "item_id": "x:2128685871306285385",
+   "title": "2027 ZERO TO ALL Japan tour: FC member presale (2nd round) lottery opens",
+   "url": "https://x.com/ATEEZofficialjp/status/2128685871306285385",
+   "category": "tour",
+   "members": []
+  },
+  {
    "label": "FC presale round 2 lottery application",
    "start": "2026-12-04T03:00:00Z",
    "end": "2026-12-13T14:59:00Z",
@@ -473,6 +484,32 @@
    "url": "https://ateez.kqent.com/contents/6ae94a808d38027a8d6b8b65",
    "category": "tour",
    "members": []
+  },
+  {
+   "label": "Radio Star episode broadcast (SAN segment)",
+   "start": "2026-12-09T13:30:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2128467356863054055",
+   "title": "Preview of San's Radio Star segment for the December 9 episode",
+   "url": "https://x.com/ATEEZUD/status/2128467356863054055",
+   "category": "press",
+   "members": [
+    "San"
+   ]
+  },
+  {
+   "label": "Radio Star broadcast with San",
+   "start": "2026-12-09T13:30:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2128462180475670871",
+   "title": "San to appear on MBC Radio Star next week",
+   "url": "https://x.com/1024updates/status/2128462180475670871",
+   "category": "press",
+   "members": [
+    "San"
+   ]
   },
   {
    "label": "General ticket sale, Berlin (Uber Arena)",
