@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:41:53Z",
+ "updated": "2026-12-04T19:42:55Z",
  "items": [
   {
    "id": "x:2128886241261240366",
@@ -30,6 +30,28 @@
     "03871f4b4be3e2c0"
    ],
    "topic": "t15a4bfbcc4"
+  },
+  {
+   "id": "news:에이티즈제치고브랜드평판3달연속1위이선민금연후살오른반전근황나혼산",
+   "source": "news",
+   "platform": "News",
+   "account": "조선일보",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTTZXYnFzV1J4VmxuTE5aRzBKeE1QZTBYNU9Od0ZJVjFxQkt5ZGd1ZDZRbC12ZGFEdGVkbWY2WWo3NWNydERlTWlHU2RpbEQ4V1VHaDhFZHFCWnM5S1ZWdXBnODRYT3UzRmZYaVBkVWRVMnhVNllHdFlQRTB1UjJkZm91ZVdzbmZXNmc0d1daZw?oc=5",
+   "title": "'에이티즈' 제치고 브랜드 평판 3달 연속 1위…이선민, 금연 후 살 오른 '반전 근황' ('나혼산')",
+   "text": "'에이티즈' 제치고 브랜드 평판 3달 연속 1위…이선민, 금연 후 살 오른 '반전 근황' ('나혼산') 조선일보",
+   "images": [],
+   "published": "2026-12-04T14:46:00Z",
+   "category": "press",
+   "members": [],
+   "events": [],
+   "title_en": "Lee Seon-min tops brand reputation for 3rd straight month, ahead of ATEEZ",
+   "summary_en": "Lee Seon-min reportedly ranked first in brand reputation for three consecutive months, overtaking ATEEZ, as shown in a recent I Live Alone (Na Honja-san) segment.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-04T19:42:55Z",
+   "img_hash": [],
+   "topic": "t6794967c47"
   },
   {
    "id": "x:2128862427957887179",
@@ -277,6 +299,28 @@
    "fetched": "2026-12-04T11:17:01Z",
    "img_hash": [],
    "topic": "tde52a58cfe"
+  },
+  {
+   "id": "news:ateezrevealeightzerotoalltourpostersandaddtwoeuropeanshows",
+   "source": "news",
+   "platform": "News",
+   "account": "allkpop",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVnNsaUtjcGk3TDV0N2dZSnpwS2NjcWU2MTBCZ2U3Nm02SndNaVBrbWdibGMyLTB4R1I2cjhORGNGRlNnS3RzZVQ2azE3VUpZSXVkSzNDSzRhbUVpcmpFb08wWmpOREZZSGUxSXRUM1hUb09KbnBhMDNnd1dxWFN5MENHUmZVdkxrZHpuakY5OW1tVFpWeVBmUEh0cnQ1Z0lhcXpPQ29ORjlndk96a2pv?oc=5",
+   "title": "ATEEZ reveal eight ‘ZERO TO ALL’ tour posters and add two European shows",
+   "text": "ATEEZ reveal eight ‘ZERO TO ALL’ tour posters and add two European shows allkpop",
+   "images": [],
+   "published": "2026-12-04T11:01:18Z",
+   "category": "tour",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ reveal eight ZERO TO ALL tour posters and add two European shows",
+   "summary_en": "ATEEZ unveiled eight posters for their ZERO TO ALL tour and announced two additional shows in Europe. No dates were given in the report.",
+   "ai": "en",
+   "category_label": "Concert/Tour",
+   "fetched": "2026-12-04T19:42:55Z",
+   "img_hash": [],
+   "topic": "t60a5e83b42"
   },
   {
    "id": "yt:Gs4ffdwf6pc",
