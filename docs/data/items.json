@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-04T12:17:01Z",
+ "updated": "2026-12-04T13:17:00Z",
  "items": [
+  {
+   "id": "yt:7b9rt6A1o7w",
+   "source": "youtube",
+   "platform": "YouTube",
+   "account": "ATEEZ",
+   "tier": "official",
+   "url": "https://www.youtube.com/shorts/7b9rt6A1o7w",
+   "title": "Yeah we go 🆙 w/ 츄 님 #Shorts",
+   "text": "Yeah we go 🆙 w/ 츄 님\n\n#CHUU \n#ATEEZ #에이티즈 \n#GOLDENHOUR_Part6 #UP",
+   "images": [
+    "https://i4.ytimg.com/vi/7b9rt6A1o7w/hqdefault.jpg"
+   ],
+   "published": "2026-12-04T13:00:26Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ posts a YouTube Short with CHUU for \"UP\" (GOLDENHOUR Part 6)",
+   "summary_en": "ATEEZ shared a YouTube Short featuring CHUU, tagged with #GOLDENHOUR_Part6 and #UP. The post has no stated upcoming dates or events.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-04T13:17:00Z",
+   "topic": "t826b4ed0c5"
+  },
   {
    "id": "x:2128809934225822060",
    "source": "x",
