@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-05T11:48:16Z",
+ "updated": "2026-12-05T11:51:09Z",
  "items": [
+  {
+   "id": "news:에이티즈산최예나글로벌트렌드이끌었다핫트렌드영예aaa2026",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jRjdQclBqc1c4VjQteXVuNG1fWHl1MzAzZlJSNE1XYjRtRlJvamxiSFFXdHl5eGg0YjNaelJreTY2UWtrVXRSWWxweEpua2RDRTg5U2ZOUWZadVN3MzZic1hjek13b1FPWEM5emdZYnQ4RUk?oc=5",
+   "title": "에이티즈 산·최예나, 글로벌 트렌드 이끌었다..핫 트렌드 영예 [AAA 2026]",
+   "text": "에이티즈 산·최예나, 글로벌 트렌드 이끌었다..핫 트렌드 영예 [AAA 2026] 스타뉴스",
+   "images": [],
+   "published": "2026-12-05T11:37:00Z",
+   "category": "event",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San and Choi Yena lead global trends, win Hot Trend award at AAA 2026",
+   "summary_en": "San of ATEEZ and Choi Yena were recognized for leading global trends and received the Hot Trend award at AAA 2026. Star News reported on the honor.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-05T11:51:09Z",
+   "img_hash": [],
+   "topic": "tbbb5c1b344"
+  },
   {
    "id": "x:2129157778082312526",
    "source": "x",
@@ -28,6 +52,28 @@
     "c13e332371749c9b"
    ],
    "topic": "tdf77f04969"
+  },
+  {
+   "id": "news:aaa2026에이티즈이번엔가슴으로대만을일으켰다",
+   "source": "news",
+   "platform": "News",
+   "account": "MHN스포츠",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iUzc1WHpOWXBQcTdxU3FxQWJqVDdQclJ1ZnZ4YWE2N2NZTDR3djFxdXlibEpIMFRfOEdIakh0aXFqaEJlcExjek5rXzZtQzcyT0pwb1lwMlpvbkVrNWlIdFd0NA?oc=5",
+   "title": "‘AAA 2026’ 에이티즈, 이번엔 가슴으로 대만을 일으켰다",
+   "text": "‘AAA 2026’ 에이티즈, 이번엔 가슴으로 대만을 일으켰다 MHN스포츠",
+   "images": [],
+   "published": "2026-12-05T08:37:30Z",
+   "category": "event",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ stirs Taiwan with heartfelt performance at AAA 2026",
+   "summary_en": "ATEEZ made a strong impression in Taiwan at AAA 2026, with their performance stirring the audience. MHN Sports covered the show.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-05T11:51:09Z",
+   "img_hash": [],
+   "topic": "t3b85106ae1"
   },
   {
    "id": "news:ateezthecurrenttrendsettersattendaaa2026photo",
@@ -124,6 +170,28 @@
    "fetched": "2026-12-05T11:17:01Z",
    "img_hash": [],
    "topic": "ta34bbdddfb"
+  },
+  {
+   "id": "news:에이티즈트와이스만나행복가오슝글로벌팬심열기최고조aaa2026스타현장",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yZkRLaXdBNm9STmd0bzhKUnhaUTd5QVZhSlU2bURrdFpNYjg1UUphcEpmdFNlN0ZoRlQxR0lxSUw3X1Y5MUh3My0yOF9aRFN2b0diR3NuTmhpa1VMNE0zVEtaNi1kMkh3Q0d3U2VaSXp1VFk?oc=5",
+   "title": "\"에이티즈→트와이스 만나 행복\"..가오슝, 글로벌 팬심 열기 '최고조' [AAA 2026 스타현장]",
+   "text": "\"에이티즈→트와이스 만나 행복\"..가오슝, 글로벌 팬심 열기 '최고조' [AAA 2026 스타현장] 스타뉴스",
+   "images": [],
+   "published": "2026-12-05T06:21:06Z",
+   "category": "event",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ says they're happy to meet TWICE as fan fervor peaks in Kaohsiung at AAA 2026",
+   "summary_en": "At AAA 2026 in Kaohsiung, ATEEZ said they were happy to meet TWICE, and global fan enthusiasm at the venue reached a high point. The report comes from Star News.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-05T11:51:09Z",
+   "img_hash": [],
+   "topic": "tad6fbd631d"
   },
   {
    "id": "news:despitethehitsuccessofhissongsheconsistentlyvolunteersatachildcarecentertheprota",
