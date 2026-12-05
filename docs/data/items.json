@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:17:01Z",
+ "updated": "2026-12-05T02:25:40Z",
  "items": [
   {
    "id": "x:2128886241261240366",
@@ -2396,6 +2396,31 @@
    "fetched": "2026-12-03T03:17:38Z",
    "img_hash": [],
    "topic": "t2543d0789e"
+  },
+  {
+   "id": "news:사진에이티즈성화산aaa기대해주세요",
+   "source": "news",
+   "platform": "News",
+   "account": "Chosunbiz",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNzdmeXhnRTZxenVMRl9nNzFicFNpV3dqM29NTG1RTDNVblEtaHNNd0liVlFyNVE3NWI5U2paeGdicklDRFU2VV9WbDhvWDVZYlhOY2lyME1FV2QzZlAwSVRCdG5mZ016RXBOSVlHRVkwUHhNam12ZnlZVDdUcy0zTHZTZ3JZRE5HSWpGSkZwSDY0Z2lTeFJ1anQwY9IBrwFBVV95cUxQZzJpTExaVlJmdXJudkcyTVJFR2pIUlhWWnBKYmhkc2ktWVdETW5SamhxTjJITWFxNWh6MGlYalJOSTVOd2p0Q0trcnduMVJqbnYzdW80U0J5UF9VMnF1N1NQRjZiS2FZNm5hcUZ0YXBuY2NwczVfTVJIRFg2NTdSQnNJejhJTFlaNmk4SFFiTlJZaWJhWWhFcmdheU1CdkdDZkJrMWdfMjZ1UWx5VHBn?oc=5",
+   "title": "[사진]에이티즈 성화-산, AAA 기대해주세요",
+   "text": "[사진]에이티즈 성화-산, AAA 기대해주세요 Chosunbiz",
+   "images": [],
+   "published": "2026-12-03T00:06:00Z",
+   "category": "press",
+   "members": [
+    "Seonghwa",
+    "San"
+   ],
+   "events": [],
+   "title_en": "Seonghwa and San ask fans to look forward to their AAA performance",
+   "summary_en": "Seonghwa and San of ATEEZ shared a message asking fans to look forward to their upcoming AAA performance.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-05T02:25:40Z",
+   "img_hash": [],
+   "topic": "t548d983930"
   },
   {
    "id": "news:photoateezswooyounggivesachicwave",
