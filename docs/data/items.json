@@ -1,6 +1,82 @@
 {
- "updated": "2026-12-06T10:17:00Z",
+ "updated": "2026-12-06T11:17:00Z",
  "items": [
+  {
+   "id": "news:ateezsseonghwawhowonthelistenerschoiceawardshoutedouttoleaderhongjoongthankyoufo",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFTC01Y295RjcwNGs1RzdFdTctdTdOZ2wzRVRfMW44b3hyQVI0OFlVUW9EZVktdGtuMktnUHZuUWhfcjBYaU00ZEI5UHh3UzBoTTdDZnJpZDl5R2VNWFFNbHppX3IyV1BLUHF2RzNSc2VIX3o1WG1F?oc=5",
+   "title": "ATEEZ's Seonghwa, who won the Listeners' Choice Award, shouted out to leader Hongjoong: \"Thank you for writing my first solo song\" [AAA 2026]",
+   "text": "ATEEZ's Seonghwa, who won the Listeners' Choice Award, shouted out to leader Hongjoong: \"Thank you for writing my first solo song\" [AAA 2026] 스타뉴스",
+   "images": [],
+   "published": "2026-12-06T10:51:35Z",
+   "category": "press",
+   "members": [
+    "Seonghwa"
+   ],
+   "events": [],
+   "title_en": "Seonghwa thanks leader Hongjoong for writing his first solo song after AAA win",
+   "summary_en": "Seonghwa won the Listeners' Choice Award at AAA 2026 and thanked leader Hongjoong on stage for writing his first solo song.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-06T11:17:00Z",
+   "img_hash": [],
+   "topic": "t0204a1f28e"
+  },
+  {
+   "id": "x:2129489052835651659",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2129489052835651659",
+   "title": "[📷] 261206 IG Story: YUNHO",
+   "text": "[📷] 261206 IG Story: YUNHO\n.\n#ATEEZ #에이티즈 #YUNHO @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HY12_9fbEAAS0nz.jpg",
+    "https://pbs.twimg.com/media/HY13AVTbMAAKRJy.jpg"
+   ],
+   "published": "2026-12-06T08:12:08Z",
+   "category": "sns",
+   "members": [
+    "Yunho"
+   ],
+   "events": [],
+   "title_en": "Yunho posts Instagram story on December 6",
+   "summary_en": "Yunho shared an Instagram story dated December 6, 2026, tagging the official ATEEZ account.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-06T11:17:00Z",
+   "img_hash": [
+    "0a004940082b3b01",
+    "000940082f3b2300"
+   ],
+   "topic": "t6db10d2e75"
+  },
+  {
+   "id": "news:ateezaaa2026staytunedphotos",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9SQ0trSmE4RjhhdTZSYzRpbWpfX1Z6cWQyVEZFc01lU2p4YlFJQldvd21Da3FwbmRPa1ZoYWdSMElGX3BpQXhkMWxDZW12b1ZxdWFUb1M2c3dhLWVmczlyUlh6d3dIT2NZTXBKekVuZmdMam8yaWpnMQ?oc=5",
+   "title": "ATEEZ, \"AAA 2026, Stay Tuned\" [★PHOTOS]",
+   "text": "ATEEZ, \"AAA 2026, Stay Tuned\" [★PHOTOS] 스타뉴스",
+   "images": [],
+   "published": "2026-12-06T06:25:20Z",
+   "category": "press",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ's 'Stay Tuned' photos from AAA 2026",
+   "summary_en": "A photo gallery from ATEEZ's AAA 2026 'Stay Tuned' appearance has been published.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-06T11:17:00Z",
+   "img_hash": [],
+   "topic": "t18d933b506"
+  },
   {
    "id": "news:10만석매진디즈니생중계aaa2026첫날에이티즈라이즈대상역대급",
    "source": "news",
@@ -118,6 +194,28 @@
     "bcf263cb1f1c5879"
    ],
    "topic": "t3ab433e0b7"
+  },
+  {
+   "id": "news:ateezdontstop2022",
+   "source": "news",
+   "platform": "News",
+   "account": "IMDb",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KWnVtdFhEczYwVEJOZHFSM2sxWTdiNGl5MjdoTlZKUkYwdG5nSHBXODJOVkZOLUNaVGFYLW9mRU90LV83cXlBVVRGVXdLNDNUdjczMUR1cFVJLWtPZkp2T3VpajZBamZUcDlRQ2ZpUXY?oc=5",
+   "title": "Ateez: Don't Stop (2022)",
+   "text": "Ateez: Don't Stop (2022) IMDb",
+   "images": [],
+   "published": "2026-12-05T17:12:19Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "Ateez: Don't Stop (2022) listed on IMDb",
+   "summary_en": "IMDb has a listing for the 2022 title 'Ateez: Don't Stop'. The item includes no further details.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-06T11:17:00Z",
+   "img_hash": [],
+   "topic": "t128bab5fa8"
   },
   {
    "id": "news:ateezbatbatbatphoto",

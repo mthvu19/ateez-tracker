@@ -31,12 +31,12 @@
   "ATEEZofficial": "2129242432768557295",
   "ATEEZofficialjp": "2129372042420228288",
   "ATEEZstaff": "2121650164746322402",
-  "ATEEZUD": "2129268987074843100",
-  "1024updates": "2129157778082312526",
+  "ATEEZUD": "2129489052835651659",
+  "1024updates": "2129488095166996860",
   "ateez_charts": "2129346896682721393",
   "kqent": "2128838353684738063"
  },
- "x_reads_total": 363,
+ "x_reads_total": 365,
  "dropped_ids": [
   "news:ateezscoresfourthno1onbillboard200withgoldenhourpart6",
   "news:ateezswooyoungturns27postsurpasses270000likes",
@@ -298,7 +298,13 @@
   "news:쌍둥이보는듯허남준x에이티즈산북부대공양대산맥bad챌린지까지aaa2026",
   "news:에이티즈aaa올해의앨범대상영예벅찬소감조금씩성장한9년aaa2026",
   "news:에이티즈라이즈2년연속대상고윤정3관왕aaa2026빛낸들종합",
-  "news:에이티즈신나는aaa포토"
+  "news:에이티즈신나는aaa포토",
+  "news:ateezdukindukinphoto",
+  "news:ateezitzyriizekimseonhoandgoyounjungtakehomegrandprizesataaa2026",
+  "news:ateezsminkisharesjoyofwinningbestchoiceawardwithfansthankstoyouiwasabletoreceive",
+  "news:ateezsseonghwastrikesaposeataaaphoto",
+  "news:ateezsseonghwawinssoloawardataaaphoto",
+  "x:2129488095166996860"
  ],
  "x_repost_init": {
   "ATEEZofficial": true,
