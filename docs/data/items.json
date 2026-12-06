@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-06T20:17:01Z",
+ "updated": "2026-12-06T20:26:24Z",
  "items": [
+  {
+   "id": "news:ateezsseonghwadeliversfantasticperformancephoto",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9vT2FPa0FRZlpIU3dfTFJMMU1NSjR6eW83VFhzVTVfc1EwQkJtYU5yc0hqQ3d4LVJJVVlEblVxRlYwS2RnWDFFcjhibDZMemJ5ZU9RSE9NQ19IazdEUXVXRmtTbFFUSEFQLUpvSGF2eWFJU2NOaVgzcA?oc=5",
+   "title": "ATEEZ's Seonghwa Delivers 'Fantastic Performance' [★Photo]",
+   "text": "ATEEZ's Seonghwa Delivers 'Fantastic Performance' [★Photo] 스타뉴스",
+   "images": [],
+   "published": "2026-12-06T12:02:19Z",
+   "category": "press",
+   "members": [
+    "Seonghwa"
+   ],
+   "events": [],
+   "title_en": "Seonghwa delivers a 'fantastic performance' in Star News photo coverage",
+   "summary_en": "Star News published a photo feature showing Seonghwa delivering a \"fantastic performance\" on December 6, 2026.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-06T20:26:24Z",
+   "img_hash": [],
+   "topic": "t1d3c8f6c2a"
+  },
   {
    "id": "news:에이티즈성화seonghwaofateezskin무대영상aaa2026",
    "source": "news",
@@ -72,6 +96,28 @@
    "fetched": "2026-12-06T11:47:51Z",
    "img_hash": [],
    "topic": "t0ce7d9825a"
+  },
+  {
+   "id": "news:ateezbadjapanesevermusicvideo2026videos",
+   "source": "news",
+   "platform": "News",
+   "account": "IMDb",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WZ1dCVDdhOERjaWVFdGsyV29jMmZBMkY3UU9NS2FUOThKYXVnR3JSYVRaODJ4el82TWlxemlXdmdYQ29iRWt2czVhN1VtMzR2WFVKZkV3QUVtYTY5clpBVnBkOGo4bWdiQUpjUnBqZTAyWmFx?oc=5",
+   "title": "Ateez: Bad (Japanese Ver.) (Music Video 2026) - Videos",
+   "text": "Ateez: Bad (Japanese Ver.) (Music Video 2026) - Videos IMDb",
+   "images": [],
+   "published": "2026-12-06T09:16:29Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ's Japanese version of \"Bad\" music video listed on IMDb",
+   "summary_en": "IMDb has added a 2026 music video for the Japanese version of ATEEZ's \"Bad\". The listing was posted on December 6, 2026.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-06T20:26:24Z",
+   "img_hash": [],
+   "topic": "teba10109e5"
   },
   {
    "id": "x:2129489052835651659",
@@ -236,6 +282,28 @@
    "fetched": "2026-12-06T03:17:01Z",
    "img_hash": [],
    "topic": "t4f42873205"
+  },
+  {
+   "id": "news:ateezwonderland2019",
+   "source": "news",
+   "platform": "News",
+   "account": "IMDb",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeTgxVHpKZ2ZUcDFmRllGaHZGVG5YSmtZQ3Nma3FCTWtkNzNDSFpqclhsWnpYRkFNenFqSkNYcnJlQTVXY3EybHRrdXR6Mm91NF9wS2hGSWxSNWRBTk9vUW1JdUd5NGtvMjJJMnAtS1hzdjlTVmc2dFUteG8zdzRyX0JXLVNPQXhkaHc?oc=5",
+   "title": "Ateez: Wonderland (2019)",
+   "text": "Ateez: Wonderland (2019) IMDb",
+   "images": [],
+   "published": "2026-12-05T22:06:41Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ's Wonderland (2019) appears on IMDb",
+   "summary_en": "IMDb has an entry for ATEEZ's Wonderland, a 2019 title. The listing was noted on December 5, 2026.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-06T20:26:24Z",
+   "img_hash": [],
+   "topic": "tcfc868e220"
   },
   {
    "id": "x:2129268987074843100",
