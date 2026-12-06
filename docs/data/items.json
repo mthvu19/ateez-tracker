@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-06T11:45:08Z",
+ "updated": "2026-12-06T11:47:51Z",
  "items": [
+  {
+   "id": "news:에이티즈성화seonghwaofateezskin무대영상aaa2026",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxei10UGdiSkVNWUtxOTNTSTI5M1IzSmJ6Wkd0U04yVXowRzdORGxRdk41bXVGQjRDdFp3T25qQzFBaGs5YWdxZ0otVDNBRC1URGpLSTA0aU9VSTNrbUU0TjNmbkRjZUxPM3ZNdl82c1BNR20x?oc=5",
+   "title": "에이티즈 성화(SEONGHWA of ATEEZ), 'Skin' 무대 영상 [AAA2026]",
+   "text": "에이티즈 성화(SEONGHWA of ATEEZ), 'Skin' 무대 영상 [AAA2026] 스타뉴스",
+   "images": [],
+   "published": "2026-12-06T11:37:47Z",
+   "category": "video",
+   "members": [
+    "Seonghwa"
+   ],
+   "events": [],
+   "title_en": "Seonghwa Delivers a Stage Performance of 'Skin' at AAA 2026",
+   "summary_en": "A stage video shows Seonghwa performing 'Skin' at AAA 2026. The clip was shared by Starnews.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-06T11:47:51Z",
+   "img_hash": [],
+   "topic": "t924c32a440"
+  },
   {
    "id": "news:ateezsseonghwawhowonthelistenerschoiceawardshoutedouttoleaderhongjoongthankyoufo",
    "source": "news",
@@ -24,6 +48,30 @@
    "fetched": "2026-12-06T11:17:00Z",
    "img_hash": [],
    "topic": "t0204a1f28e"
+  },
+  {
+   "id": "news:에이티즈우영무대장인등극스테이지마스터수상끊임없이노력할것aaa2026",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKWHFtMDY0YVItZko3bmZNcDBfTUZ5Q1RWQk1TZlE1ZS0xcHdVc3FqZmlVZkF4UDhndWtNR3M0aVZBaEpjbXNpdERTVVFKOVQ3ZTRneEY5T0xLOVRCVTczc05fbHJyUWJEcEFzdGk0a2lWYjg?oc=5",
+   "title": "에이티즈 우영, '무대 장인' 등극..스테이지 마스터 수상 \"끊임없이 노력할 것\" [AAA 2026]",
+   "text": "에이티즈 우영, '무대 장인' 등극..스테이지 마스터 수상 \"끊임없이 노력할 것\" [AAA 2026] 스타뉴스",
+   "images": [],
+   "published": "2026-12-06T10:24:26Z",
+   "category": "press",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Wooyoung Earns Stage Master Award at AAA 2026, Vows to Keep Working Hard",
+   "summary_en": "Wooyoung was named a 'stage master' after winning the Stage Master award at AAA 2026. He said he will keep working hard.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-06T11:47:51Z",
+   "img_hash": [],
+   "topic": "t0ce7d9825a"
   },
   {
    "id": "x:2129489052835651659",
@@ -122,14 +170,14 @@
    "topic": "tb7313b132c"
   },
   {
-   "id": "news:thetoptrendsof2026collideheonamjunandateezssansharenortherndukebrotherlychemistr",
+   "id": "news:2026년최고대세와대세가만났다허남준에이티즈최산과북부대공형제케미aaa2026비하인드",
    "source": "news",
    "platform": "News",
    "account": "스타뉴스",
    "tier": "news",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82d29WZjlQc1lqNWpUcjcxSFNNVmowbEc1M2hIbXRtVzRpQjdGd0R2dzFoRExYeTBoQV9qT0VXYmFKamp5bjJMRzJPQjVmTno5T2Vvb1RVSjUtLVdPbmlsNUlsTnYxMUpWQlZDS3U2QnJMUU5pWTJv?oc=5",
-   "title": "The top \"trends\" of 2026 collide: Heo Nam-jun and ATEEZ's San share \"Northern Duke\" brotherly chemistry [AAA 2026 Behind the Scenes]",
-   "text": "The top \"trends\" of 2026 collide: Heo Nam-jun and ATEEZ's San share \"Northern Duke\" brotherly chemistry [AAA 2026 Behind the Scenes] 스타뉴스",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oUEs3anpXYXVtZ1RfTy1oT1F6RHJXV3ZuTm9KUGVMU1UxTkhjYi1US083ajZlYktfOHJCUDNOcFktTk8tMDBzYnpRcWdDTWE2Y05qSlRxRUpKMzhILXVDc3R4WlRpQTZlbUtLaUlsWm81S0U?oc=5",
+   "title": "2026년 최고 '대세와 대세'가 만났다..허남준, 에이티즈 최산과 '북부대공' 형제 케미 [AAA 2026 비하인드]",
+   "text": "2026년 최고 '대세와 대세'가 만났다..허남준, 에이티즈 최산과 '북부대공' 형제 케미 [AAA 2026 비하인드] 스타뉴스",
    "images": [],
    "published": "2026-12-06T01:47:58Z",
    "category": "press",
@@ -137,13 +185,13 @@
     "San"
    ],
    "events": [],
-   "title_en": "San and Heo Nam-jun share brotherly chemistry on the \"Northern Duke\" set at AAA 2026",
-   "summary_en": "Behind-the-scenes footage from AAA 2026 shows ATEEZ's San and actor Heo Nam-jun sharing a close, brotherly bond on the set of \"Northern Duke.\" The report is part of coverage of the year's biggest trends.",
+   "title_en": "Heo Nam-jun and ATEEZ's San Share Brotherly Chemistry Behind the Scenes at AAA 2026",
+   "summary_en": "Actor Heo Nam-jun and ATEEZ's San show off a brotherly bond as 'Northern Duke' siblings in a behind-the-scenes report from AAA 2026.",
    "ai": "en",
    "category_label": "Press",
-   "fetched": "2026-12-06T02:19:28Z",
+   "fetched": "2026-12-06T11:47:51Z",
    "img_hash": [],
-   "topic": "t4936811baa"
+   "topic": "tb7f422ccda"
   },
   {
    "id": "x:2129372042420228288",
