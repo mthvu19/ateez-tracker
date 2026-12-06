@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-06T02:17:01Z",
+ "updated": "2026-12-06T02:19:28Z",
  "items": [
+  {
+   "id": "news:thetoptrendsof2026collideheonamjunandateezssansharenortherndukebrotherlychemistr",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82d29WZjlQc1lqNWpUcjcxSFNNVmowbEc1M2hIbXRtVzRpQjdGd0R2dzFoRExYeTBoQV9qT0VXYmFKamp5bjJMRzJPQjVmTno5T2Vvb1RVSjUtLVdPbmlsNUlsTnYxMUpWQlZDS3U2QnJMUU5pWTJv?oc=5",
+   "title": "The top \"trends\" of 2026 collide: Heo Nam-jun and ATEEZ's San share \"Northern Duke\" brotherly chemistry [AAA 2026 Behind the Scenes]",
+   "text": "The top \"trends\" of 2026 collide: Heo Nam-jun and ATEEZ's San share \"Northern Duke\" brotherly chemistry [AAA 2026 Behind the Scenes] 스타뉴스",
+   "images": [],
+   "published": "2026-12-06T01:47:58Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San and Heo Nam-jun share brotherly chemistry on the \"Northern Duke\" set at AAA 2026",
+   "summary_en": "Behind-the-scenes footage from AAA 2026 shows ATEEZ's San and actor Heo Nam-jun sharing a close, brotherly bond on the set of \"Northern Duke.\" The report is part of coverage of the year's biggest trends.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-06T02:19:28Z",
+   "img_hash": [],
+   "topic": "t4936811baa"
+  },
   {
    "id": "news:ateezbatbatbatphoto",
    "source": "news",
@@ -44,6 +68,28 @@
    "fetched": "2026-12-05T20:24:48Z",
    "img_hash": [],
    "topic": "t9d04f21957"
+  },
+  {
+   "id": "news:riizeitzyateeztaketophonorskimseonhoandgoyounjungshareleadactoractressawardsaaa2",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iNHAwVXZzRFFBeUlZMV83a1N0WmNPaGV0TVY3LXJWRWlEZl9qS2N3Q29Jd0JhUjBJeVFLUFlpcC12bFVNVUlPTXlQMXB0M3BZeHZhY0FweUVHdFBMWDlGUVVKRUMxcldQb1ZzTmRmaXpldE9wbmdn?oc=5",
+   "title": "RIIZE, ITZY, ATEEZ Take Top Honors... Kim Seon-ho and Go Youn-jung Share Lead Actor/Actress Awards [AAA 2026] [Comprehensive Report]",
+   "text": "RIIZE, ITZY, ATEEZ Take Top Honors... Kim Seon-ho and Go Youn-jung Share Lead Actor/Actress Awards [AAA 2026] [Comprehensive Report] 스타뉴스",
+   "images": [],
+   "published": "2026-12-05T13:55:39Z",
+   "category": "press",
+   "members": [],
+   "events": [],
+   "title_en": "RIIZE, ITZY, and ATEEZ take top honors at AAA 2026",
+   "summary_en": "A comprehensive report on the first day of AAA 2026 says RIIZE, ITZY, and ATEEZ took the grand prizes. Kim Seon-ho and Go Youn-jung shared the lead actor and actress awards.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-06T02:19:28Z",
+   "img_hash": [],
+   "topic": "t2f85f62b9f"
   },
   {
    "id": "news:ateezwinsaaaalbumoftheyearawardoverwhelmingacceptancespeechnineyearsofgradualgro",
