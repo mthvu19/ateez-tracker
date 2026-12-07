@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:08:48Z",
+ "updated": "2026-12-07T13:12:32Z",
  "items": [
   {
    "id": "x:2129923807842578552",
@@ -199,6 +199,30 @@
    "topic": "t9cc85abdf5"
   },
   {
+   "id": "news:에이티즈우영대세윤경호에푹빠졌네내이름도아셔is하이컷",
+   "source": "news",
+   "platform": "News",
+   "account": "일간스포츠",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03N2pkZjZfZ2duNHhHbmEydEhhaEhsX2NnYkllLWtfQ3BfdTZRdEJPWXcxRldtNnI5WHUtZDVSdjdtV3R5Wi1YSnVCRTBXUFRZNFMySW9ETUpEdFU?oc=5",
+   "title": "에이티즈 우영, ‘대세’ 윤경호에 푹 빠졌네…“내 이름도 아셔♥” [IS하이컷]",
+   "text": "에이티즈 우영, ‘대세’ 윤경호에 푹 빠졌네…“내 이름도 아셔♥” [IS하이컷] 일간스포츠",
+   "images": [],
+   "published": "2026-12-07T08:39:00Z",
+   "category": "press",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Wooyoung Gushes Over Rising Star Yoon Kyung-ho: 'He Knows My Name Too'",
+   "summary_en": "ATEEZ's Wooyoung has shown his admiration for rising actor Yoon Kyung-ho, saying he is glad Yoon knows his name too. The report appears in IS Hicut.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-07T13:12:32Z",
+   "img_hash": [],
+   "topic": "t5d28c47766"
+  },
+  {
    "id": "x:2129853371553325568",
    "source": "x",
    "platform": "X",
@@ -290,6 +314,28 @@
    "topic": "te532a58f8c"
   },
   {
+   "id": "news:ateezworldtourthefellowshipmapthetreasureseoul2020",
+   "source": "news",
+   "platform": "News",
+   "account": "IMDb",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNnExcDFsOXRwd0M4dG1HdHQ4M3k2QzExdEItdnJ5VERpcTAycUQ1UWRUWFhrZG1SRmdsOGxrVTVoQkFBN0djdXJKcGJvdHNHVEF0Y2s4d1VheF9FYWNkN2oyT3pCal9oWUJVR0hweDVwQnRkTDNnUHc2Zk5IdFQzTU9sejRmQWQzN0E?oc=5",
+   "title": "Ateez World Tour The Fellowship: Map The Treasure Seoul (2020)",
+   "text": "Ateez World Tour The Fellowship: Map The Treasure Seoul (2020) IMDb",
+   "images": [],
+   "published": "2026-12-07T07:38:28Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "IMDb Lists ATEEZ's 2020 Seoul Concert Film The Fellowship",
+   "summary_en": "IMDb has an entry for ATEEZ World Tour The Fellowship: Map The Treasure Seoul, the group's 2020 concert film. The listing contains no new details.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-07T13:12:32Z",
+   "img_hash": [],
+   "topic": "t0412570c16"
+  },
+  {
    "id": "x:2129837096689102910",
    "source": "x",
    "platform": "X",
@@ -371,6 +417,28 @@
     "030f1f3333c9c080"
    ],
    "topic": "t8cd959f675"
+  },
+  {
+   "id": "news:마술계전설이은결이영애에이티즈와한솥밥할리우드식에이전시합류",
+   "source": "news",
+   "platform": "News",
+   "account": "스포츠서울",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nVzUySS04TFpvVkF3ZGNjcEROOWtIV2JYQ19vSzYwWHlrNmI4eFhXNlVXZXNleGQwd2RRQjJJcXpqOEFNRUlZNHB3X3MzSWxkVjVwVDNfR1c?oc=5",
+   "title": "‘마술계 전설’ 이은결, 이영애·에이티즈와 한솥밥…할리우드식 에이전시 합류",
+   "text": "‘마술계 전설’ 이은결, 이영애·에이티즈와 한솥밥…할리우드식 에이전시 합류 스포츠서울",
+   "images": [],
+   "published": "2026-12-07T06:55:55Z",
+   "category": "press",
+   "members": [],
+   "events": [],
+   "title_en": "Magician Lee Eun-gyeol Joins Hollywood-Style Agency Alongside Lee Young-ae and ATEEZ",
+   "summary_en": "Magician Lee Eun-gyeol has joined a Hollywood-style agency that also represents Lee Young-ae and ATEEZ. The report covers the agency move, not any ATEEZ activity.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-07T13:12:32Z",
+   "img_hash": [],
+   "topic": "t37251432fe"
   },
   {
    "id": "x:2129818189085237370",
