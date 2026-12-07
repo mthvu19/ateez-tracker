@@ -165,7 +165,10 @@ def search_events(es, http, state, log=print):
         u = users.get(t.get("author_id")) or {}
         if (u.get("username") or "").lower() in skip:
             continue
-        if es.get("verified_only", True) and not u.get("verified"):
+        allow = {a.lower() for a in es.get("allow_authors", [])}
+        if allow and (u.get("username") or "").lower() not in allow:
+            continue
+        if es.get("verified_only") and not u.get("verified"):
             continue
         keep.append(t)
     items = parse_timeline({"data": keep, "includes": js.get("includes")},

@@ -111,10 +111,10 @@
       }
     ],
     "event_search": {
-      "query": "(ATEEZ OR 에이티즈) (\"응모자 특전\" OR \"당첨자 특전\" OR 팬사인회 OR 영상통화 OR 비디오콜 OR \"MEET&CALL\" OR fansign OR \"video call\") -is:retweet -is:reply",
-      "max_results": 10,
+      "query": "(from:hellolivetv OR from:fansign_info OR from:Makestarcorp OR from:musicplant_kr OR from:nymusickr) (ATEEZ OR 에이티즈) -is:retweet -is:reply",
+      "max_results": 20,
       "first_run_max": 50,
-      "verified_only": true,
+      "verified_only": false,
       "exclude_authors": [
         "ATEEZofficial",
         "ATEEZofficialjp",
@@ -123,6 +123,13 @@
         "ATEEZUD",
         "1024updates",
         "ateez_charts"
+      ],
+      "allow_authors": [
+        "hellolivetv",
+        "fansign_info",
+        "Makestarcorp",
+        "musicplant_kr",
+        "nymusickr"
       ]
     }
   },
