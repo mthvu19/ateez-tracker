@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:17:01Z",
+ "updated": "2026-12-07T11:17:00Z",
  "events": [
   {
    "label": "ATEEZ 2027 SEASON'S GREETINGS pre-orders (UNIVERSAL MUSIC STORE)",
@@ -536,6 +536,63 @@
    ]
   },
   {
+   "label": "Proxy application deadline",
+   "start": "2026-12-09T14:00:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2129842669207912951",
+   "title": "Proxy service for ATEEZ GOLDEN HOUR: Part.6 HELLO LIVE meet & call fansign",
+   "url": "https://x.com/ZhenzhuGO/status/2129842669207912951",
+   "category": "event",
+   "members": []
+  },
+  {
+   "label": "Sale ends",
+   "start": "2026-12-09T14:59:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2129844090548183422",
+   "title": "Hellolive one-on-one video call event set for Dec 20",
+   "url": "https://x.com/fansign_info/status/2129844090548183422",
+   "category": "event",
+   "members": []
+  },
+  {
+   "label": "Result announcement",
+   "start": "2026-12-10T08:00:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2129844090548183422",
+   "title": "Hellolive one-on-one video call event set for Dec 20",
+   "url": "https://x.com/fansign_info/status/2129844090548183422",
+   "category": "event",
+   "members": []
+  },
+  {
+   "label": "GOLDEN HOUR: Part.6 HELLO LIVE meet & call fansign",
+   "start": "2026-12-10T08:00:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2129842669207912951",
+   "title": "Proxy service for ATEEZ GOLDEN HOUR: Part.6 HELLO LIVE meet & call fansign",
+   "url": "https://x.com/ZhenzhuGO/status/2129842669207912951",
+   "category": "event",
+   "members": []
+  },
+  {
+   "label": "QUAIMO 'WOO' single release",
+   "start": "2026-12-11T03:00:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2129835232111333709",
+   "title": "Mingi Features on QUAIMO's New Single 'WOO'",
+   "url": "https://x.com/ATEEZUD/status/2129835232111333709",
+   "category": "release",
+   "members": [
+    "Mingi"
+   ]
+  },
+  {
    "label": "General ticket sale, Berlin (Uber Arena)",
    "start": "2026-12-11T09:00:00Z",
    "end": null,
@@ -602,6 +659,28 @@
    "members": [
     "San"
    ]
+  },
+  {
+   "label": "One-on-one video call event",
+   "start": "2026-12-20T10:00:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2129844090548183422",
+   "title": "Hellolive one-on-one video call event set for Dec 20",
+   "url": "https://x.com/fansign_info/status/2129844090548183422",
+   "category": "event",
+   "members": []
+  },
+  {
+   "label": "GOLDEN HOUR : Part.6 Meet & Call event",
+   "start": "2026-12-20T10:00:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2129818189085237370",
+   "title": "ATEEZ Meet & Call Event Set for GOLDEN HOUR : Part.6 Release",
+   "url": "https://x.com/hellolivetv/status/2129818189085237370",
+   "category": "event",
+   "members": []
   },
   {
    "label": "GOLDENHOUR Part 6 unit video call fansign (time TBA)",

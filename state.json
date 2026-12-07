@@ -2,6 +2,7 @@
  "reminded": [
   "kq:6ae94a808d38027a8d6b8b65|Domestic Membership Presale Tickets|2026-12-03T14:59:00Z",
   "kq:6ae94a808d38027a8d6b8b65|Domestic Membership Presale Verification|2026-12-03T14:59:00Z",
+  "kq:6ae94a808d38027a8d6b8b65|General Ticket Sale|2026-12-08T11:00:00Z",
   "kq:6ae94a808d38027a8d6b8b65|Global Membership Presale Tickets|2026-12-07T14:59:00Z",
   "kq:6ae94a808d38027a8d6b8b65|Global Membership Presale Verification|2026-12-07T14:59:00Z",
   "kq:6ae94a808d38027a8d6b8b65|Wheelchair Seat Membership Presale|2026-12-08T08:59:00Z",
@@ -32,15 +33,15 @@
   "ateez_charts": "1137652191886565376"
  },
  "x_since": {
-  "ATEEZofficial": "2129591703673901220",
-  "ATEEZofficialjp": "2129592191865766374",
+  "ATEEZofficial": "2129863486310367328",
+  "ATEEZofficialjp": "2129863573740687539",
   "ATEEZstaff": "2121650164746322402",
-  "ATEEZUD": "2129737788270747865",
-  "1024updates": "2129728051344982158",
-  "ateez_charts": "2129767268682760524",
+  "ATEEZUD": "2129882811427602517",
+  "1024updates": "2129878848603144693",
+  "ateez_charts": "2129865996903018967",
   "kqent": "2128838353684738063"
  },
- "x_reads_total": 383,
+ "x_reads_total": 447,
  "dropped_ids": [
   "news:ateezscoresfourthno1onbillboard200withgoldenhourpart6",
   "news:ateezswooyoungturns27postsurpasses270000likes",
@@ -344,11 +345,31 @@
   "x:2129569471799099700",
   "x:2129708221753634937",
   "x:2129708237687771434",
-  "x:2129728002103943332"
+  "x:2129728002103943332",
+  "news:afterbigbangateezparksiwoowrapsfirstactorsoloexhibitatdududoseoul",
+  "news:ateezswooyoungshareswarmmomentwithactoryoonkyungho",
+  "news:ateezswooyoungshareswarmmomentwithactoryoonkyunghoataaa",
+  "news:youknewmynameateezswooyoungandyoonkyunghoshareanunexpectedphoto",
+  "news:내이름알고계셨다에이티즈우영윤경호뜻밖의투샷",
+  "news:에이티즈우영윤경호에감격내이름알고계셨다볼하트다정",
+  "x:2129283822860763279",
+  "x:2129516145166500160",
+  "x:2129560488455647235",
+  "x:2129722430126252443",
+  "x:2129819050897543407",
+  "x:2129823314885714391",
+  "x:2129829377286496264",
+  "x:2129835845662437828",
+  "x:2129844084122476917",
+  "x:2129844857225023992",
+  "x:2129872157991903417",
+  "x:2129878750615744989",
+  "x:2129887444241899564"
  ],
  "x_repost_init": {
   "ATEEZofficial": true,
   "ATEEZofficialjp": true,
   "kqent": true
- }
+ },
+ "x_event_since": "2129894021606908262"
 }
