@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-07T09:17:01Z",
+ "updated": "2026-12-07T10:17:01Z",
  "items": [
+  {
+   "id": "yt:4st1N_bQhMY",
+   "source": "youtube",
+   "platform": "YouTube",
+   "account": "ATEEZ",
+   "tier": "official",
+   "url": "https://www.youtube.com/watch?v=4st1N_bQhMY",
+   "title": "ATEEZ(에이티즈) 성화 - 'Skin' Dance Practice (AAA Ver.)",
+   "text": "▶ ATEEZ Official Platform:\nhttp://ateez.kqent.com\n▶ ATEEZ Official X:\nhttps://twitter.com/ATEEZofficial\n▶ ATEEZ Official Instagram:\nhttps://instagram.com/ATEEZ_official_\n▶ ATEEZ Official TikTok:\nhttps://www.tiktok.com/@ateez_official_\n▶ ATEEZ Official Facebook:\nhttps://facebook.com/ATEEZofficial\n\n#ATEEZ #에이티즈",
+   "images": [
+    "https://i1.ytimg.com/vi/4st1N_bQhMY/hqdefault.jpg"
+   ],
+   "published": "2026-12-07T09:00:40Z",
+   "category": "video",
+   "members": [
+    "Seonghwa"
+   ],
+   "events": [],
+   "title_en": "Seonghwa Shares 'Skin' Dance Practice (AAA Ver.) Video",
+   "summary_en": "ATEEZ's official YouTube channel posted a dance practice video of Seonghwa performing 'Skin' (AAA Ver.). The post links to the group's official platform, X, Instagram, TikTok, and Facebook accounts.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-07T10:17:01Z",
+   "topic": "t9cc85abdf5"
+  },
   {
    "id": "x:2129767268682760524",
    "source": "x",
