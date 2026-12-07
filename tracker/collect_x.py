@@ -36,6 +36,8 @@ def parse_timeline(js, acct):
     out = []
     for t in js.get("data", []) or []:
         author, reposted = acct["username"], False
+        if acct.get("search"):
+            author = users.get(t.get("author_id"), "i")
         rt = next((r for r in t.get("referenced_tweets") or [] if r.get("type") == "retweeted"), None)
         if rt:
             if not acct.get("include_reposts") or rt["id"] not in ref_tweets:
@@ -118,6 +120,55 @@ def collect(cfg, http, state, log=print, about_group=None):
             items = [i for i in items if about_group(i["text"])]
         log(f"[x] @{a['username']}: doc {len(js.get('data') or [])} bai, giu {len(items)}")
         out += items
+    es = xcfg.get("event_search")
+    if es:
+        got, n = search_events(es, http, state, log)
+        read += n
+        out += got
     log(f"[x] tong so bai doc (tinh phi): {read} ~ ${read * 0.005:.2f}")
     state["x_reads_total"] = state.get("x_reads_total", 0) + read
     return out
+
+
+def search_events(es, http, state, log=print):
+    """Tim bai su kien fan (fansign / video call / meet&call) do cac ben ban album dang
+    (hellolive, Makestar, Music Plant...), ke ca khi official khong repost.
+    Recent search chi tra ve bai khop query -> chi tinh phi bai lien quan."""
+    since = state.get("x_event_since")
+    params = {
+        "query": es["query"],
+        "max_results": es.get("max_results", 10) if since else es.get("first_run_max", 50),
+        "tweet.fields": "created_at,entities,attachments,note_tweet,author_id",
+        "expansions": "attachments.media_keys,author_id",
+        "user.fields": "username,verified,verified_type",
+        "media.fields": "url,preview_image_url,type",
+    }
+    if since:
+        params["since_id"] = since
+    try:
+        r = http.get(f"{API}/tweets/search/recent", headers=_auth(), params=params, timeout=30)
+        if r.status_code in (402, 429):
+            log(f"[x] event search: HTTP {r.status_code} -> bo qua")
+            return [], 0
+        r.raise_for_status()
+        js = r.json()
+    except Exception as e:  # noqa: BLE001
+        log(f"[x] event search loi: {e}")
+        return [], 0
+    n = len(js.get("data") or [])
+    if js.get("meta", {}).get("newest_id"):
+        state["x_event_since"] = js["meta"]["newest_id"]
+    users = {u["id"]: u for u in (js.get("includes") or {}).get("users", [])}
+    skip = {a.lower() for a in es.get("exclude_authors", [])}
+    keep = []
+    for t in js.get("data") or []:
+        u = users.get(t.get("author_id")) or {}
+        if (u.get("username") or "").lower() in skip:
+            continue
+        if es.get("verified_only", True) and not u.get("verified"):
+            continue
+        keep.append(t)
+    items = parse_timeline({"data": keep, "includes": js.get("includes")},
+                           {"username": "search", "search": True, "tier": "partner", "category": "event"})
+    log(f"[x] event search: doc {n} bai, giu {len(items)}")
+    return items, n

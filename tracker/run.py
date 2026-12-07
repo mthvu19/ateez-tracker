@@ -21,7 +21,7 @@ from .notify import build_lines, send
 def prepare(item, pats):
     item["category"] = classify(item)
     item["members"] = detect_members(f"{item['title']}\n{item['text']}", pats)
-    if item["tier"] == "official" and item["source"] in ("kq", "x"):
+    if item["tier"] in ("official", "partner") and item["source"] in ("kq", "x"):
         item["events"] = extract_events(item["text"], item["title"])
     else:
         item.setdefault("events", [])
@@ -206,7 +206,7 @@ def main():
 
     # tinh lai moc thoi gian cho tin cu (luat trich ngay co the da duoc cai tien)
     for it in items:
-        if not it.get("ai") and it.get("tier") == "official" and it.get("source") in ("kq", "x"):
+        if not it.get("ai") and it.get("tier") in ("official", "partner") and it.get("source") in ("kq", "x"):
             it["events"] = extract_events(it.get("text", ""), it.get("title", ""))
     before_ids = {i["id"] for i in new + items}
     items = new + items

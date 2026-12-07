@@ -109,7 +109,22 @@
         "tier": "fan",
         "category": "charts"
       }
-    ]
+    ],
+    "event_search": {
+      "query": "(ATEEZ OR 에이티즈) (\"응모자 특전\" OR \"당첨자 특전\" OR 팬사인회 OR 영상통화 OR 비디오콜 OR \"MEET&CALL\" OR fansign OR \"video call\") -is:retweet -is:reply",
+      "max_results": 10,
+      "first_run_max": 50,
+      "verified_only": true,
+      "exclude_authors": [
+        "ATEEZofficial",
+        "ATEEZofficialjp",
+        "kqent",
+        "ATEEZstaff",
+        "ATEEZUD",
+        "1024updates",
+        "ateez_charts"
+      ]
+    }
   },
   "keep_items": 2000,
   "highlight_days": 3,

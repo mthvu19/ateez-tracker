@@ -16,7 +16,7 @@
   };
   var CAT_ORDER = ['schedule', 'release', 'tour', 'event', 'merch', 'charts', 'sns', 'video', 'press', 'official'];
   var MEMBERS = ['Hongjoong', 'Seonghwa', 'Yunho', 'Yeosang', 'San', 'Mingi', 'Wooyoung', 'Jongho'];
-  var TIER = { official: 'Official', fan: 'Fan update', news: 'Press' };
+  var TIER = { official: 'Official', partner: 'Event partner', fan: 'Fan update', news: 'Press' };
   var WD = ['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'];
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   var DOW = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
@@ -106,7 +106,7 @@
     var x = CATS[c] || CATS.official;
     return '<span class="cat" style="background:' + x.fg + '1F;color:' + x.fg + ';border:1px solid ' + x.fg + '55">' + esc(x.label) + '</span>';
   }
-  var TIER_RANK = { official: 0, news: 1, fan: 2 };
+  var TIER_RANK = { official: 0, partner: 1, news: 2, fan: 3 };
   // gom tin cung chu de (topic) thanh mot "cau chuyen"; tin dai dien: nguon chinh thuc, roi tom tat dai nhat
   function stories(list) {
     var out = [], idx = {};

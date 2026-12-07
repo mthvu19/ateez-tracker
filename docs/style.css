@@ -236,3 +236,4 @@ h1,h2,h3{margin:0}
   .strip .hl{flex:0 0 78%;scroll-snap-align:start}
   .strip .ph{flex:0 0 40%;scroll-snap-align:start}
 }
+.tier.partner{border:1px solid var(--gold);color:var(--gold);padding:1px 7px}
