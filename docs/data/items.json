@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-08T13:17:22Z",
+ "updated": "2026-12-08T14:15:13Z",
  "items": [
+  {
+   "id": "x:2130299852315861310",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2130299852315861310",
+   "title": "[📷] SAN with Shim Jin-hwa",
+   "text": "[📷] SAN with Shim Jin-hwa\n\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HZBYagraAAAdUL7.jpg",
+    "https://pbs.twimg.com/media/HZBYbAZaoAEFLwl.jpg"
+   ],
+   "published": "2026-12-08T13:53:58Z",
+   "category": "sns",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San Poses with Shim Jin-hwa in New Photo",
+   "summary_en": "ATEEZUD shared a photo of San with Shim Jin-hwa on X, tagged with the group's official account.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-08T14:15:13Z",
+   "img_hash": [
+    "f070e6d4dac6a2b9",
+    "f0f2e6969aa76261"
+   ],
+   "topic": "t55f5c79c40"
+  },
+  {
+   "id": "x:2130287466750071053",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficial",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficial/status/2130287466750071053",
+   "title": "[🎬] 경민 님과 해, 쩌는 짓 😎",
+   "text": "[🎬] 경민 님과 해, 쩌는 짓 😎\n\n🔗 https://youtu.be/vhAmFY21g8w\n🔗 https://vt.tiktok.com/ZSsEtDX1E/\n🔗 https://bit.ly/4ljtt8D \n\n#TWS @TWS_PLEDIS \n#ATEEZ #에이티즈 \n#GOLDENHOUR_Part6 #Drip",
+   "images": [],
+   "published": "2026-12-08T13:04:45Z",
+   "category": "video",
+   "members": [
+    "Mingi"
+   ],
+   "events": [],
+   "title_en": "Mingi and Kyungmin (TWS) Get Up to Some Cool Stuff in New Video",
+   "summary_en": "Mingi appears in a new video with Kyungmin of TWS, titled \"Cool Stuff\" in the post. The video is linked on YouTube and TikTok as part of the GOLDEN HOUR Part 6 promotion.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-08T14:15:13Z",
+   "img_hash": [],
+   "topic": "t9954896a18"
+  },
+  {
+   "id": "x:2130286968366072126",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2130286968366072126",
+   "title": "[🎬] SEONGHWA with Kang Seokhwa 'BAD' Challenge",
+   "text": "[🎬] SEONGHWA with Kang Seokhwa 'BAD' Challenge\n.\n#ATEEZ #에이티즈 #SEONGHWA @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2130286947562299393/img/tgsTdBR2zAIZQkEL.jpg"
+   ],
+   "published": "2026-12-08T13:02:46Z",
+   "category": "video",
+   "members": [
+    "Seonghwa"
+   ],
+   "events": [],
+   "title_en": "Seonghwa Joins Kang Seokhwa for a BAD Challenge Video",
+   "summary_en": "ATEEZUD posted a video of Seonghwa taking part in a BAD challenge with Kang Seokhwa.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-08T14:15:13Z",
+   "img_hash": [
+    "89d8dc1cbdbcb4b6"
+   ],
+   "topic": "taebcafb564"
+  },
+  {
+   "id": "x:2130286751055041023",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2130286751055041023",
+   "title": "[🎬] 경민 님과 해, 쩌는 짓 😎",
+   "text": "[🎬] 경민 님과 해, 쩌는 짓 😎\n\n#ATEEZ #에이티즈 #MINGI",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2130286696566796288/img/PkSDpI8nHZZhoTHM.jpg"
+   ],
+   "published": "2026-12-08T13:01:54Z",
+   "category": "video",
+   "members": [
+    "Mingi"
+   ],
+   "events": [],
+   "title_en": "Mingi and Kyungmin (TWS) Get Up to Some Cool Stuff in New Video",
+   "summary_en": "1024updates shared Mingi's new video with Kyungmin of TWS, titled \"Cool Stuff\" in the post.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-08T14:15:13Z",
+   "img_hash": [
+    "399bd3b39d3014cc"
+   ],
+   "topic": "t9954896a18"
+  },
   {
    "id": "yt:vhAmFY21g8w",
    "source": "youtube",
@@ -25,6 +135,58 @@
    "topic": "t9954896a18"
   },
   {
+   "id": "x:2130272581882376328",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficial",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficial/status/2130272581882376328",
+   "title": "[🎬] Onishi Ryusei 님과 해, 쩌는 짓 😎",
+   "text": "[🎬] Onishi Ryusei 님과 해, 쩌는 짓 😎\n\n🔗 https://youtu.be/gyaBXMrawhY\n🔗 https://vt.tiktok.com/ZSsEXrBPU/\n🔗 https://bit.ly/4AxEOq6 \n\n#NaniwaDanshi @728_Storm\n#ATEEZ #에이티즈\n#GOLDENHOUR_Part6 #Drip",
+   "images": [],
+   "published": "2026-12-08T12:05:36Z",
+   "category": "video",
+   "members": [
+    "Hongjoong"
+   ],
+   "events": [],
+   "title_en": "Hongjoong and Onishi Ryusei Team Up for a Cool Stuff Video",
+   "summary_en": "Hongjoong appears in a new video with Onishi Ryusei of Naniwa Danshi, shared on YouTube and TikTok alongside the GOLDEN HOUR Part 6 tag.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-08T14:15:13Z",
+   "img_hash": [],
+   "topic": "t04efdd3d52"
+  },
+  {
+   "id": "x:2130271661396209841",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2130271661396209841",
+   "title": "[🎬] Onishi Ryusei 님과 해, 쩌는 짓 😎",
+   "text": "[🎬] Onishi Ryusei 님과 해, 쩌는 짓 😎\n\n#ATEEZ #에이티즈 #HONGJOONG",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2130271626008920064/img/uJ0ybZgOPQkn1-kj.jpg"
+   ],
+   "published": "2026-12-08T12:01:57Z",
+   "category": "video",
+   "members": [
+    "Hongjoong"
+   ],
+   "events": [],
+   "title_en": "Hongjoong and Onishi Ryusei Team Up for a Cool Stuff Video",
+   "summary_en": "1024updates shared Hongjoong's new video with Onishi Ryusei of Naniwa Danshi, titled \"Cool Stuff\" in the post.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-08T14:15:13Z",
+   "img_hash": [
+    "4e5cdbc361387b69"
+   ],
+   "topic": "t04efdd3d52"
+  },
+  {
    "id": "yt:gyaBXMrawhY",
    "source": "youtube",
    "platform": "YouTube",
@@ -46,6 +208,34 @@
    "category_label": "Video",
    "fetched": "2026-12-08T12:17:00Z",
    "topic": "t04efdd3d52"
+  },
+  {
+   "id": "x:2130264360505499735",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2130264360505499735",
+   "title": "[🎬] WOOYOUNG with Yujun (xikers) 'UP' Challenge behind the scenes",
+   "text": "[🎬] WOOYOUNG with Yujun (xikers) 'UP' Challenge behind the scenes\n.\n#ATEEZ #에이티즈 #WOOYOUNG @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2130264305656606720/img/aZniUNWpIFT3xE7A.jpg"
+   ],
+   "published": "2026-12-08T11:32:56Z",
+   "category": "video",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Behind the Scenes of Wooyoung and Yujun's UP Challenge",
+   "summary_en": "ATEEZUD shared behind-the-scenes footage of Wooyoung and Yujun of xikers filming the UP challenge.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-08T14:15:13Z",
+   "img_hash": [
+    "00008f3730700000"
+   ],
+   "topic": "t5a23cfdbf5"
   },
   {
    "id": "x:2130244084715704742",
