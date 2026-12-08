@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-08T11:17:01Z",
+ "updated": "2026-12-08T12:17:00Z",
  "items": [
+  {
+   "id": "yt:gyaBXMrawhY",
+   "source": "youtube",
+   "platform": "YouTube",
+   "account": "ATEEZ",
+   "tier": "official",
+   "url": "https://www.youtube.com/shorts/gyaBXMrawhY",
+   "title": "Onishi Ryusei 님과 해, 쩌는 짓 😎 #Shorts",
+   "text": "Onishi Ryusei 님과 해, 쩌는 짓 😎\n\n#NaniwaDanshi\n#ATEEZ #에이티즈 \n#GOLDENHOUR_Part6 #Drip",
+   "images": [
+    "https://i4.ytimg.com/vi/gyaBXMrawhY/hqdefault.jpg"
+   ],
+   "published": "2026-12-08T12:00:36Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ Shares a Playful Short with Actor Onishi Ryusei",
+   "summary_en": "ATEEZ posted a YouTube Short of themselves having fun with Japanese actor Onishi Ryusei. The post is tagged #NaniwaDanshi, #GOLDENHOUR_Part6, and #Drip.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-08T12:17:00Z",
+   "topic": "t04efdd3d52"
+  },
   {
    "id": "x:2130244084715704742",
    "source": "x",
