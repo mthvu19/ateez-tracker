@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-08T10:17:00Z",
+ "updated": "2026-12-08T11:17:01Z",
  "items": [
+  {
+   "id": "x:2130244084715704742",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2130244084715704742",
+   "title": "[🎬] 연준 님과 해, 쩌는 짓 😎",
+   "text": "[🎬] 연준 님과 해, 쩌는 짓 😎\n\n#ATEEZ #에이티즈 #WOOYOUNG",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2130244045851209728/img/0TxY0PFOUz3U7w4h.jpg"
+   ],
+   "published": "2026-12-08T10:12:22Z",
+   "category": "video",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Wooyoung goes viral with a playful clip alongside Yeonjun",
+   "summary_en": "A fan account shared a fun video clip featuring Wooyoung with Yeonjun and another person. The post is short and does not include further details.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-08T11:17:01Z",
+   "img_hash": [
+    "1c1dcbea6ac46c48"
+   ],
+   "topic": "t0649e0202b"
+  },
+  {
+   "id": "x:2130243895586132028",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficial",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficial/status/2130243895586132028",
+   "title": "[🎬] 연준 님과 해, 쩌는 짓 😎",
+   "text": "[🎬] 연준 님과 해, 쩌는 짓 😎\n\n🔗 https://youtu.be/6uDgwJ7AviY\n🔗 https://vt.tiktok.com/ZSsEkDAnH/\n🔗 https://bit.ly/499aR3H \n\n#TOMORROW_X_TOGETHER @TXT_bighit \n#ATEEZ #에이티즈 \n#GOLDENHOUR_Part6 #Drip",
+   "images": [],
+   "published": "2026-12-08T10:11:37Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ releases new video with TXT's Yeonjun, GOLDENHOUR Part 6",
+   "summary_en": "ATEEZ posted a new video in which the members do some wild things with TXT's Yeonjun. It is tagged as part of the GOLDENHOUR Part 6 series and promoted with the track Drip.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-08T11:17:01Z",
+   "img_hash": [],
+   "topic": "t0649e0202b"
+  },
   {
    "id": "yt:6uDgwJ7AviY",
    "source": "youtube",
@@ -23,6 +73,114 @@
    "category_label": "Video",
    "fetched": "2026-12-08T10:17:00Z",
    "topic": "t0649e0202b"
+  },
+  {
+   "id": "x:2130226475408453990",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2130226475408453990",
+   "title": "[📷] SAN at Urban Sophistication Seoul",
+   "text": "[📷] SAN at Urban Sophistication Seoul\n.\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HZAVqq_bYAAU9AM.jpg",
+    "https://pbs.twimg.com/media/HZAVrNBbAAAtbNe.jpg",
+    "https://pbs.twimg.com/media/HZAVr0FbcAAVug5.jpg"
+   ],
+   "published": "2026-12-08T09:02:24Z",
+   "category": "event",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "SAN spotted at Urban Sophistication Seoul",
+   "summary_en": "A fan account shared a photo of SAN at Urban Sophistication Seoul. The post does not give further details about the event.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-08T11:17:01Z",
+   "img_hash": [
+    "3e2e66643e5ed6d6",
+    "0811303870604098",
+    "f094c861f9b4f2f0"
+   ],
+   "topic": "tfd719fbad0"
+  },
+  {
+   "id": "x:2130225756450308483",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficial",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficial/status/2130225756450308483",
+   "title": "[🎬] MINGI of ATEEZ (에이티즈 민기) - ‘Dinero + ROAR’",
+   "text": "[🎬] MINGI of ATEEZ (에이티즈 민기) - ‘Dinero + ROAR’\n\n🔗 https://youtu.be/5Z_VRoiMcZg?si=j99GM9UFcUsSD3oz\n\nFull Stage Cam\n🔗 https://youtu.be/PYIEwOw-pG4?si=OkGDRT2hVEwJgva7\n\n#ATEEZ #에이티즈 #MINGI #민기\n#AAA2026",
+   "images": [],
+   "published": "2026-12-08T08:59:32Z",
+   "category": "video",
+   "members": [
+    "Mingi"
+   ],
+   "events": [],
+   "title_en": "Mingi performs Dinero and ROAR at AAA 2026, full stage cam released",
+   "summary_en": "ATEEZ shared a fancam of Mingi performing Dinero and ROAR at AAA 2026, along with a full stage cam of the performance.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-08T11:17:01Z",
+   "img_hash": [],
+   "topic": "t2a1f0d2c2a"
+  },
+  {
+   "id": "x:2130192094673404252",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2130192094673404252",
+   "title": "[📷] WOOYOUNG will be featured on W Korea Vol.13 (8 pages)",
+   "text": "[📷] WOOYOUNG will be featured on W Korea Vol.13 (8 pages) \n.\n#ATEEZ #에이티즈 #WOOYOUNG @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HY_2azYaIAAf_pl.jpg"
+   ],
+   "published": "2026-12-08T06:45:47Z",
+   "category": "press",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Wooyoung to get an 8-page spread in W Korea Vol.13",
+   "summary_en": "Wooyoung will be featured across eight pages in the upcoming Volume 13 issue of W Korea magazine, according to a fan account.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-08T11:17:01Z",
+   "img_hash": [
+    "1e1f0f1f16ce4d65"
+   ],
+   "topic": "tdd0e034bed"
+  },
+  {
+   "id": "news:ateezschoisanexplainsfashionshowoutfitamidracismcontroversy",
+   "source": "news",
+   "platform": "News",
+   "account": "Chosunbiz",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRkQxMVkxZlFNSG85UTRvNE41dHZ5Wko1bHhMZ2xZeWdySWZma0ZkWHl3elpSX0RrRmY2dEJITUx2anpJb3ZzZ2ZfVEpKZmpCQmNneldfbkNpQTl4T2UyZTlfX2ZRdWlBT01MdHBpOTZtWm00a0tXbUkxVmNUZHdNc2UyT3BnMVRK0gGcAUFVX3lxTE9lbnZiVVB5WkJSdC1XYnNMbnZVZmNzLUsxR0JtekJtWWJkclgtQ0F0WTc3Vjgxc3V1X19QazNQR2lkS1Q1M1A0Q1J0Wm1iVExza3JsbXVTWEtrb1FJT19nQUxfTGxWbzVfbGdPTGZETnBPQkNIOU1UWnMyMV80Q0tUUzBudUpwdi1JZUpTMnpQRHpnR2Q3Z2RHM3pMaw?oc=5",
+   "title": "ATEEZ’s Choi San explains fashion show outfit amid racism controversy",
+   "text": "ATEEZ’s Choi San explains fashion show outfit amid racism controversy Chosunbiz",
+   "images": [],
+   "published": "2026-12-08T05:20:00Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "Choi San explains fashion show outfit amid racism controversy",
+   "summary_en": "Choi San has addressed the criticism over the outfit he wore to a luxury fashion show, which drew racism accusations. Chosunbiz reported on his explanation.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-08T11:17:01Z",
+   "img_hash": [],
+   "topic": "tc211babc3b"
   },
   {
    "id": "news:에이티즈민기mingiofateezdineroroaraaa2026",
@@ -176,6 +334,30 @@
    "fetched": "2026-12-08T02:57:38Z",
    "img_hash": [],
    "topic": "t29ed03687f"
+  },
+  {
+   "id": "news:ateezsjonghodrawsattentionforseeminglyavoidingkimsoohyunataaaasnetizensbringuphi",
+   "source": "news",
+   "platform": "News",
+   "account": "allkpop",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZnFHbG0ySEdUVkhZMWhMWmVCalBrNzhDVzBUd3lqakY5bFE0U3VGWDExTDJPdklEajdlQkxtRGtrUWo5RmVELVpkS0VkU1BaMWxoaEkyVDFjcUNjRkJDNVpFM0cxdkZJX1Z4Rkh3RDhiNFBuRWx6N3BhVVA4LXJtdWNHbWVIb01KOVc2YmFnVXJSSXZ2MndhYVFfVUtUb3h3V3U4ak9PdmZZMGFaMTI5SUF4ZE8yN0I5TWtlcDk1OVFDQXZJdHg2VklUVlZuWDhaa21VbG05QkpDQTdESFpzSXlLdW93YXNKMnJyeU94UzVuSG00WEE3bg?oc=5",
+   "title": "ATEEZ's Jongho draws attention for seemingly avoiding Kim Soo Hyun at AAA as netizens bring up his friendship with Kim Sae Ron",
+   "text": "ATEEZ's Jongho draws attention for seemingly avoiding Kim Soo Hyun at AAA as netizens bring up his friendship with Kim Sae Ron allkpop",
+   "images": [],
+   "published": "2026-12-07T17:25:05Z",
+   "category": "press",
+   "members": [
+    "Jongho"
+   ],
+   "events": [],
+   "title_en": "Jongho draws attention for seemingly avoiding Kim Soo Hyun at AAA",
+   "summary_en": "Jongho caught attention at the AAA ceremony for seemingly avoiding Kim Soo Hyun. Netizens also brought up his friendship with Kim Sae Ron, according to allkpop.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-08T11:17:01Z",
+   "img_hash": [],
+   "topic": "t3e564b9a95"
   },
   {
    "id": "x:2129983177032605998",
@@ -931,6 +1113,28 @@
    "fetched": "2026-12-07T03:17:01Z",
    "img_hash": [],
    "topic": "tb78b340ae6"
+  },
+  {
+   "id": "news:txtateezstraykidsillitcortisenhypenp1harmonybtslngshotandnewjeanssweeptopspotson",
+   "source": "news",
+   "platform": "News",
+   "account": "Soompi",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOVDhWaktRT3VJNTNydjhZT2lJTnRwcl9Oal95WlJ4R0htVlhnT0dnbHlVVmdwOHBZcFROV1RncWpYWUxKNjltU0pwRk1xTmNmV3V5Z3hGNVJZNkxXYV9rUVpkQ3hkVmVrRW41emtFay1OdVhzdTRzVTVsM0I0WEJpUGVBTVNLeXVmYlB3VzVGOEpsa25aX1pjalBjcDFMeGtfa29yUmgwcU1XOXZJUlpsNElvdUMybWpJQzZ0bTZEczZfMGVJLXpVVmZ6ME5oZUxhZFlPejZMSXpET3FGeUdES3Zuem81cDRDUmtzT2RlZ3RVelZYM291QXln?oc=5",
+   "title": "TXT, ATEEZ, Stray Kids, ILLIT, CORTIS, ENHYPEN, P1Harmony, BTS, LNGSHOT, And NewJeans Sweep Top Spots On Billboard World Albums Chart",
+   "text": "TXT, ATEEZ, Stray Kids, ILLIT, CORTIS, ENHYPEN, P1Harmony, BTS, LNGSHOT, And NewJeans Sweep Top Spots On Billboard World Albums Chart Soompi",
+   "images": [],
+   "published": "2026-12-06T18:45:19Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ among acts claiming top spots on Billboard World Albums chart",
+   "summary_en": "TXT, ATEEZ, Stray Kids, ILLIT, CORTIS, ENHYPEN, P1Harmony, BTS, LNGSHOT, and NewJeans all placed high on the Billboard World Albums chart. The results were reported by Soompi.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-08T11:17:01Z",
+   "img_hash": [],
+   "topic": "t31fb537af4"
   },
   {
    "id": "news:ateezwooyoungđólàtôiảnh",
