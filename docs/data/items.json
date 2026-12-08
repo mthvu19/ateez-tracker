@@ -1,6 +1,47 @@
 {
- "updated": "2026-12-08T14:17:52Z",
+ "updated": "2026-12-08T15:17:01Z",
  "items": [
+  {
+   "id": "kq:6b17d4dbb7b2ed0fb77b8298",
+   "source": "kq",
+   "platform": "KQ Web",
+   "account": "ateez.kqent.com",
+   "tier": "official",
+   "url": "https://ateez.kqent.com/contents/6b17d4dbb7b2ed0fb77b8298",
+   "title": "2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN EUROPE - 추가 공연 오픈 안내 (Lyon)",
+   "text": "안녕하세요.\n\nKQ 엔터테인먼트입니다.\n\n“2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN EUROPE”의 Lyon 공연의 회차 추가 안내 드립니다. 여러분의 많은 관심과 성원에 힘입어 Lyon 공연의 회차가 추가되었습니다.\n\n추가 회차의 티켓 예매를 희망하시는 ATINY 분들께서는 하기 내용 참고하시어 예매 부탁드립니다.\n\n[추가 공연 정보]\n\n일자\n\n공연장\n\n도시/국가\n\n4.5 (월)\n\nLDLC Arena\n\nLyon, France\n\n[티켓 예매 일정]\n\n* 추가 공연 회차의 선예매는 기존 ‘2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN EUROPE ATINY Membership 선예매 신청’에 지정된 기간 내 서베이에 참여한 멤버십 회원에 한해 참여가 가능하니 티켓 예매에 참고 부탁드립니다.\n\n- ATINY Membership 선예매:\n\n2026. 12. 09(수) 10:00 AM ~ 2026. 12. 11(금) 9:59 AM (Local Time)\n\n- 일반 예매:\n\n2026. 12. 11(금) 10:00 AM (Local Time) ~\n\n☞ ATINY MEMBERSHIP 가입하기\n\n☞ 티켓 예매하기 / FAQ\n\n[유의사항]\n\n※ ATINY Membership 선예매는 ATINY Membership을 구매한 회원에 한해 예매가 가능합니다.\n\n※ ATINY Membership 선예매는 TOKTOQ ‘ATINY Membership 선예매 서베이’ 참여를 기간 내 완료한 회원에 한해 예매가 가능합니다.\n\n※ 국가 및 지역별 표준시에 따른 예매 일시를 유의하시기 바랍니다.\n\n“2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN EUROPE”에 ATINY 여러분들의 많은 관심 부탁드립니다.\n\n감사합니다.",
+   "images": [],
+   "published": "2026-12-08T15:00:00Z",
+   "category": "tour",
+   "members": [],
+   "events": [
+    {
+     "label": "ATINY Membership presale opens (survey participants only)",
+     "start": "2026-12-09T09:00:00Z",
+     "end": "2026-12-11T08:59:00Z",
+     "has_time": true
+    },
+    {
+     "label": "General ticket sales open for Lyon show",
+     "start": "2026-12-11T09:00:00Z",
+     "end": null,
+     "has_time": true
+    },
+    {
+     "label": "Lyon show at LDLC Arena",
+     "start": "2027-04-04T15:00:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "ATEEZ Adds Lyon Date to 2027 Europe Tour",
+   "summary_en": "KQ Entertainment has added an extra show in Lyon on April 5, 2027 at LDLC Arena for the 2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN EUROPE. ATINY Membership presale runs December 9 at 10:00 AM to December 11 at 9:59 AM Lyon time for members who completed the TOKTOQ presale survey, with general sales opening December 11 at 10:00 AM Lyon time.",
+   "ai": "en",
+   "category_label": "Concert/Tour",
+   "fetched": "2026-12-08T15:17:01Z",
+   "img_hash": [],
+   "topic": "tbe5823978d"
+  },
   {
    "id": "x:2130299852315861310",
    "source": "x",

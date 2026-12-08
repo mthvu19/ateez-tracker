@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:17:52Z",
+ "updated": "2026-12-08T15:17:01Z",
  "events": [
   {
    "label": "ATEEZ 2027 SEASON'S GREETINGS pre-orders (UNIVERSAL MUSIC STORE)",
@@ -521,6 +521,17 @@
    "members": []
   },
   {
+   "label": "ATINY Membership presale opens (survey participants only)",
+   "start": "2026-12-09T09:00:00Z",
+   "end": "2026-12-11T08:59:00Z",
+   "has_time": true,
+   "item_id": "kq:6b17d4dbb7b2ed0fb77b8298",
+   "title": "ATEEZ Adds Lyon Date to 2027 Europe Tour",
+   "url": "https://ateez.kqent.com/contents/6b17d4dbb7b2ed0fb77b8298",
+   "category": "tour",
+   "members": []
+  },
+  {
    "label": "Radio Star episode broadcast (SAN segment)",
    "start": "2026-12-09T13:30:00Z",
    "end": null,
@@ -580,6 +591,17 @@
    "members": [
     "Mingi"
    ]
+  },
+  {
+   "label": "General ticket sales open for Lyon show",
+   "start": "2026-12-11T09:00:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "kq:6b17d4dbb7b2ed0fb77b8298",
+   "title": "ATEEZ Adds Lyon Date to 2027 Europe Tour",
+   "url": "https://ateez.kqent.com/contents/6b17d4dbb7b2ed0fb77b8298",
+   "category": "tour",
+   "members": []
   },
   {
    "label": "General ticket sale, Berlin (Uber Arena)",
@@ -883,6 +905,17 @@
    "item_id": "kq:6ac915ceb899027df4664814",
    "title": "ATEEZ announces 2027 world tour ZERO TO ALL",
    "url": "https://ateez.kqent.com/contents/6ac915ceb899027df4664814",
+   "category": "tour",
+   "members": []
+  },
+  {
+   "label": "Lyon show at LDLC Arena",
+   "start": "2027-04-04T15:00:00Z",
+   "end": null,
+   "has_time": false,
+   "item_id": "kq:6b17d4dbb7b2ed0fb77b8298",
+   "title": "ATEEZ Adds Lyon Date to 2027 Europe Tour",
+   "url": "https://ateez.kqent.com/contents/6b17d4dbb7b2ed0fb77b8298",
    "category": "tour",
    "members": []
   },
