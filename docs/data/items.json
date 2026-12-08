@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:17:01Z",
+ "updated": "2026-12-08T03:17:40Z",
  "items": [
   {
    "id": "news:에이티즈민기mingiofateezdineroroaraaa2026",
@@ -862,6 +862,30 @@
    "topic": "tda6358410f"
   },
   {
+   "id": "news:ateezwooyoungtaychàolạnhlùngảnh",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KSnpab296Qk91eWNLbm54VEc2djdxYktiWWZ4SGktZVM3czkzc3N3aGNRQUpGcUFJWmZlUFpqbGgtT0JKamp5NXRIN2hDQkUyclJ2Z2dCZGFMWXYtVU5PUnEtVnF1QkN6dFdfUjdMQWkzaldBemduRA?oc=5",
+   "title": "ATEEZ Woo Young 'Tay chào lạnh lùng'[★ẢNH]",
+   "text": "ATEEZ Woo Young 'Tay chào lạnh lùng'[★ẢNH] 스타뉴스",
+   "images": [],
+   "published": "2026-12-06T19:20:35Z",
+   "category": "press",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Wooyoung's cool hand wave at AAA 2026 in photos",
+   "summary_en": "Star News published photos of Wooyoung giving a cool hand wave at AAA 2026.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-08T03:17:40Z",
+   "img_hash": [],
+   "topic": "tfe922a7551"
+  },
+  {
    "id": "news:에이티즈우영브이포토",
    "source": "news",
    "platform": "News",
@@ -884,6 +908,30 @@
    "fetched": "2026-12-07T03:17:01Z",
    "img_hash": [],
    "topic": "tb78b340ae6"
+  },
+  {
+   "id": "news:ateezwooyoungđólàtôiảnh",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yNXhPeGJOVm9QVkpkQkNMWElqRFNzeFF0dWRWWjJzZzk5bFV0ekt6OGtINzcwWkxQNGdULVR5TWVVZ2NTT0VMX0wyaWxSLUdodEtmOFprSHRCaG9EcGJzcFhzMmljNFFUTlY1ZWZISHBBTGN6UmUwSw?oc=5",
+   "title": "ATEEZ Woo Young 'Đó là tôi!'[★ẢNH]",
+   "text": "ATEEZ Woo Young 'Đó là tôi!'[★ẢNH] 스타뉴스",
+   "images": [],
+   "published": "2026-12-06T18:37:56Z",
+   "category": "press",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Wooyoung strikes 'That's me!' pose at AAA 2026 in photos",
+   "summary_en": "Star News shared a photo report of Wooyoung striking a 'That's me!' pose at AAA 2026.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-08T03:17:40Z",
+   "img_hash": [],
+   "topic": "tc5d576144b"
   },
   {
    "id": "x:2129606801293521146",
@@ -1432,6 +1480,28 @@
    "fetched": "2026-12-06T20:26:24Z",
    "img_hash": [],
    "topic": "tcfc868e220"
+  },
+  {
+   "id": "news:ateezgiành2giảiaaavuisướngvàphátcuồngảnh",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ldTBBM3ByV2VYb3o3SmlkcU1kWFdWOTFDM005SXh1SnV4WWUyelo0cURqVXhXSXhhYlNZR0Nzb0tlUThrMXRtSWg3bU9EX0prNXY2VUpIX2I3dGc0cVdPNDJ1a0FvZzI5U3hzZTQ0U3U3TndQSktXNQ?oc=5",
+   "title": "ATEEZ giành 2 giải AAA, vui sướng và phát cuồng[★ảnh]",
+   "text": "ATEEZ giành 2 giải AAA, vui sướng và phát cuồng[★ảnh] 스타뉴스",
+   "images": [],
+   "published": "2026-12-05T20:02:55Z",
+   "category": "press",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ wins 2 awards at AAA, overjoyed and ecstatic in photos",
+   "summary_en": "Star News reports that ATEEZ took home two awards at AAA 2026, with photos showing the group's joyful reactions.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-08T03:17:40Z",
+   "img_hash": [],
+   "topic": "tc112a4c09e"
   },
   {
    "id": "x:2129268987074843100",
