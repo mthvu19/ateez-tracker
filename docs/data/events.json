@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:57:38Z",
+ "updated": "2026-12-08T03:17:01Z",
  "events": [
   {
    "label": "ATEEZ 2027 SEASON'S GREETINGS pre-orders (UNIVERSAL MUSIC STORE)",
@@ -415,6 +415,17 @@
    "title": "2027 ATEEZ World Tour [ZERO TO ALL] in Incheon Ticket Schedule Announced",
    "url": "https://ateez.kqent.com/contents/6ae94a808d38027a8d6b8b65",
    "category": "tour",
+   "members": []
+  },
+  {
+   "label": "TIMEPIECE sale period (GOLDEN HOUR : Part.6)",
+   "start": "2026-12-07T15:00:00Z",
+   "end": "2026-12-20T15:00:00Z",
+   "has_time": false,
+   "item_id": "x:2130127727558529061",
+   "title": "HIGHER releases 'GOLDEN HOUR : Part.6' SBS Inkigayo selfie TIMEPIECE",
+   "url": "https://x.com/HIGHER_twt/status/2130127727558529061",
+   "category": "merch",
    "members": []
   },
   {

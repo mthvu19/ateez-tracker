@@ -1,29 +1,114 @@
 {
- "updated": "2026-12-08T02:57:38Z",
+ "updated": "2026-12-08T03:17:01Z",
  "items": [
   {
-   "id": "news:mingiofateezdineroroaraaa2026",
+   "id": "news:에이티즈민기mingiofateezdineroroaraaa2026",
    "source": "news",
    "platform": "News",
    "account": "스타뉴스",
    "tier": "news",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WMndXZHlHUzFHdEFmRWRzeEJYMkYtc25HZ2cyU1ZSazlmX2FHcXBlaXVCWkl5XzlzNlhxVkRXUmtJVnJRTDlvQjZ6bW9CMmp2Wjc3M09VMTEwUVVGWFRDMGVQRkZwdWVTNEVDVHF2VnMyVlpyRUVUcA?oc=5",
-   "title": "MINGI of ATEEZ - 'Dinero + ROAR'[AAA2026]",
-   "text": "MINGI of ATEEZ - 'Dinero + ROAR'[AAA2026] 스타뉴스",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yaXdnYWpPUFhUZUoyTGs5M0hBSVg5ZE83QUlHdklEajB4dWhXN2NvQ2xsWXhYUjJpU1A4RHJVN0N5MkRyX3B0QVctWXRIMUpDZWI1Vmlld2JpUVdXaEdKd0Ytb3pyTjhScG5WYzRpbzZfeGNr?oc=5",
+   "title": "에이티즈 민기(MINGI of ATEEZ) - 'Dinero + ROAR'[AAA2026]",
+   "text": "에이티즈 민기(MINGI of ATEEZ) - 'Dinero + ROAR'[AAA2026] 스타뉴스",
    "images": [],
    "published": "2026-12-08T02:34:28Z",
-   "category": "video",
+   "category": "press",
    "members": [
     "Mingi"
    ],
    "events": [],
-   "title_en": "MINGI performs 'Dinero' and 'ROAR' at AAA 2026",
-   "summary_en": "A stage clip shows ATEEZ's Mingi performing 'Dinero' and 'ROAR' at the AAA 2026 ceremony.",
+   "title_en": "MINGI of ATEEZ performs 'Dinero' and 'ROAR' at AAA 2026",
+   "summary_en": "Star News covered MINGI's stage at AAA 2026, where he performed 'Dinero' and 'ROAR'.",
    "ai": "en",
-   "category_label": "Video",
-   "fetched": "2026-12-08T02:57:38Z",
+   "category_label": "Press",
+   "fetched": "2026-12-08T03:17:01Z",
    "img_hash": [],
-   "topic": "te2e8f47aa5"
+   "topic": "t2a1f0d2c2a"
+  },
+  {
+   "id": "x:2130127727558529061",
+   "source": "x",
+   "platform": "X",
+   "account": "@HIGHER_twt (repost by @ATEEZofficial)",
+   "tier": "official",
+   "url": "https://x.com/HIGHER_twt/status/2130127727558529061",
+   "title": "🖤 ATEEZ 'GOLDEN HOUR : Part.6'",
+   "text": "🖤 ATEEZ 'GOLDEN HOUR : Part.6'\nSBS <인기가요> 1331회 미공개 셀피 TIMEPIECE OPEN! \n\n— 오직 HIGHER에서만 소장할 수 있는 TIMEPIECE\n\nATEEZ의 'UP' 활동을 특별하게 간직할 수 있는\nSBS <인기가요> 1331회 미공개 셀피 TIMEPIECE가 공개되었습니다! 📸\n\nATEEZ 'UP' 활동의 소중한 기록을\n나만의 TIMEPIECE로 간직해 보세요 💫\n\n실물 TIMEPIECE에 동봉된 디지털 코드로\n디지털 TIMEPIECE까지 함께 소장하고,\n원하는 순간은 실물 카드로도 간직해 보세요!\n\n📅 12.08 ~ 12.21 | 'GOLDEN HOUR : Part.6' SBS <인기가요> 1331회 미공개 셀피 TIMEPIECE\n📲 타임피스 → https://t.co/fpIWdOgAsO\n🛒 실물 타임피스 단독 판매 → https://t.co/SGzHv2fG6K \n\n#ATEEZ #에이티즈 #GOLDENHOUR #GOLDENHOUR_Part6 #UP\n#TIMEPIECE #타임피스 #HIGHER #하이어",
+   "images": [
+    "https://pbs.twimg.com/media/HY-qVMCagAAn9K9.jpg",
+    "https://pbs.twimg.com/media/HY-qWM7aIAAINlC.jpg"
+   ],
+   "published": "2026-12-08T02:30:00Z",
+   "category": "merch",
+   "members": [],
+   "events": [
+    {
+     "label": "TIMEPIECE sale period (GOLDEN HOUR : Part.6)",
+     "start": "2026-12-07T15:00:00Z",
+     "end": "2026-12-20T15:00:00Z",
+     "has_time": true
+    }
+   ],
+   "title_en": "HIGHER releases 'GOLDEN HOUR : Part.6' SBS Inkigayo selfie TIMEPIECE",
+   "summary_en": "HIGHER released a TIMEPIECE collectible of unreleased SBS Inkigayo (ep. 1331) selfies from the 'UP' promotions, sold as a physical set with a digital code and as a standalone physical item. Sales run from December 8 to December 21.",
+   "ai": "en",
+   "category_label": "Album/Merch",
+   "fetched": "2026-12-08T03:17:01Z",
+   "img_hash": [
+    "456107ce4d0d0f0d",
+    "4561233325131749"
+   ],
+   "topic": "t31810766c5"
+  },
+  {
+   "id": "x:2130121196889153918",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2130121196889153918",
+   "title": "[✉️] 261208 | WOOYOUNG",
+   "text": "[✉️] 261208 | WOOYOUNG",
+   "images": [
+    "https://pbs.twimg.com/media/HY-179kasAAqCy-.jpg"
+   ],
+   "published": "2026-12-08T02:04:03Z",
+   "category": "sns",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Wooyoung shares a new message dated December 8",
+   "summary_en": "Wooyoung posted a message marked 261208, which is December 8, 2026. The post text does not describe its contents further.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-08T03:17:01Z",
+   "img_hash": [
+    "1e8e9fefc2d17776"
+   ],
+   "topic": "tbd7897f4ea"
+  },
+  {
+   "id": "x:2130101211260973217",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2130101211260973217",
+   "title": "Drip” —  “09:00 KST",
+   "text": "Drip” —  “09:00 KST \n\n20. Bugs (+3) \n84. Flo (+4) \n91. Genie (+24)\n95. Melon realtime (old chart) [+14]  \n\n@ATEEZofficial",
+   "images": [],
+   "published": "2026-12-08T00:44:38Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "Drip climbs on several Korean music charts",
+   "summary_en": "As of 09:00 KST, Drip ranked 20th on Bugs (up 3), 84th on Flo (up 4), 91st on Genie (up 24), and 95th on the old Melon realtime chart (up 14).",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-08T03:17:01Z",
+   "img_hash": [],
+   "topic": "t0aa6270c1a"
   },
   {
    "id": "news:fromgrandprizetosoloawardsworldstarateezdemonstratesthepowerofaquintuplecrownata",
@@ -68,6 +153,60 @@
    "fetched": "2026-12-08T02:57:38Z",
    "img_hash": [],
    "topic": "t29ed03687f"
+  },
+  {
+   "id": "x:2129983177032605998",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2129983177032605998",
+   "title": ".@ATEEZofficial BAD has now re-entered the top 10 on Spotify Daily Top Songs Taiwan 🇹🇼",
+   "text": ".@ATEEZofficial BAD has now re-entered the top 10 on Spotify Daily Top Songs Taiwan 🇹🇼 \n\n #에이티즈 #ATEEZ",
+   "images": [
+    "https://pbs.twimg.com/media/HY84aRPW8AAdR_N.jpg"
+   ],
+   "published": "2026-12-07T16:55:37Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "BAD returns to the top 10 on Spotify's Taiwan daily chart",
+   "summary_en": "BAD has re-entered the top 10 of Spotify Daily Top Songs Taiwan, according to @ateez_charts.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-08T03:17:01Z",
+   "img_hash": [
+    "642424e8c0c04101"
+   ],
+   "topic": "t6e9f4e4d8f"
+  },
+  {
+   "id": "x:2129941345859141814",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2129941345859141814",
+   "title": "[🎬] Wooyoung 'Angel Bite' Challenge with TXT Yeonjun",
+   "text": "[🎬] Wooyoung 'Angel Bite' Challenge with TXT Yeonjun\n\n#ATEEZ #에이티즈 #WOOYOUNG",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2129941246185795584/img/3kmtbpZZwKve904J.jpg"
+   ],
+   "published": "2026-12-07T14:09:23Z",
+   "category": "video",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Wooyoung and TXT Yeonjun take on the 'Angel Bite' challenge",
+   "summary_en": "Wooyoung joined TXT's Yeonjun for a video challenge based on 'Angel Bite'. The post was shared on December 7, 2026.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-08T03:17:01Z",
+   "img_hash": [
+    "391a91c4e9e8ec72"
+   ],
+   "topic": "tc912ffd666"
   },
   {
    "id": "x:2129923807842578552",
