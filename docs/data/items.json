@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:17:01Z",
+ "updated": "2026-12-08T14:17:52Z",
  "items": [
   {
    "id": "x:2130299852315861310",
@@ -395,6 +395,30 @@
    "topic": "tdd0e034bed"
   },
   {
+   "id": "news:ateezsseonghwatomakeboldsolodebutataaa2026photo",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0ycmlaeXBJcDliQ1FMcFBNV3VqNTk4N3Fnbm5raUQ1TTBTWjJuU2ZxWUx6N1lGU2hJMFY0cWpwVWRYT0x2b2NUQXg4ZHB3NnlUZk9ROVFMZktselhUc1A5dXY2c0hFSnZhMElIVXRkckRCVGVnNGxjUg?oc=5",
+   "title": "ATEEZ's Seonghwa to Make Bold Solo Debut at ‘AAA 2026’ [★Photo]",
+   "text": "ATEEZ's Seonghwa to Make Bold Solo Debut at ‘AAA 2026’ [★Photo] 스타뉴스",
+   "images": [],
+   "published": "2026-12-08T06:09:19Z",
+   "category": "press",
+   "members": [
+    "Seonghwa"
+   ],
+   "events": [],
+   "title_en": "Seonghwa to Make Bold Solo Debut at AAA 2026",
+   "summary_en": "ATEEZ's Seonghwa is set to make a bold solo debut at the 2026 Asia Artist Awards (AAA), as shown in a Star News photo feature. Fans are looking forward to his stage.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-08T14:17:52Z",
+   "img_hash": [],
+   "topic": "t12f297138a"
+  },
+  {
    "id": "news:ateezschoisanexplainsfashionshowoutfitamidracismcontroversy",
    "source": "news",
    "platform": "News",
@@ -417,6 +441,28 @@
    "fetched": "2026-12-08T11:17:01Z",
    "img_hash": [],
    "topic": "tc211babc3b"
+  },
+  {
+   "id": "news:ateezthisistruecoolpopularityateezshinesataaaphotos",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ObGh6MnZ0RkU3eEx0UHQ2TTlQSWhHSk5NTFd4cjJ5c0FVZjlVbTltbGtiOXdqUlJxNi1sWnhybGNGd2pocnNmTjZXTnVVdFc0d3hEUldIVEg2am5Uek5tT0c1QjBKRGpCVnRvU0dCVXJOQU84RU5EdA?oc=5",
+   "title": "ATEEZ, \"This is True Cool Popularity\" — ATEEZ Shines at AAA [★PHOTOS]",
+   "text": "ATEEZ, \"This is True Cool Popularity\" — ATEEZ Shines at AAA [★PHOTOS] 스타뉴스",
+   "images": [],
+   "published": "2026-12-08T03:34:28Z",
+   "category": "press",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ Shines at AAA as \"This Is True Cool Popularity\"",
+   "summary_en": "ATEEZ stood out at the Asia Artist Awards, with Star News calling them \"This is True Cool Popularity\" in its photo coverage. The group's red carpet and stage looks drew strong attention.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-08T14:17:52Z",
+   "img_hash": [],
+   "topic": "td31741f2f1"
   },
   {
    "id": "news:에이티즈민기mingiofateezdineroroaraaa2026",
