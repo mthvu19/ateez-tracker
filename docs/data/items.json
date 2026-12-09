@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-09T14:17:14Z",
+ "updated": "2026-12-09T14:47:05Z",
  "items": [
+  {
+   "id": "news:에이티즈최산bad챌린지비하인드공개up퍼포먼스에감탄",
+   "source": "news",
+   "platform": "News",
+   "account": "싱글리스트",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TMVJwRTU0RGMxLUltaWNYZmVzZGl2T2Q2M0F2UXZhVnFVaFRmZTFjeV9EcnpSeTNWVUpDMmlpeGVvaUZZdjJ0SUdFRHhFZ1VsSnc4b043QUR1RDlhWk5yQ29TRGhldw?oc=5",
+   "title": "에이티즈 최산, 'BAD' 챌린지 비하인드 공개...'UP' 퍼포먼스에 감탄",
+   "text": "에이티즈 최산, 'BAD' 챌린지 비하인드 공개...'UP' 퍼포먼스에 감탄 싱글리스트",
+   "images": [],
+   "published": "2026-12-09T14:26:04Z",
+   "category": "video",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San Shares Behind-the-Scenes of His BAD Challenge and Wows With UP",
+   "summary_en": "San released behind-the-scenes footage of his BAD challenge, and fans were impressed by his UP performance.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-09T14:47:05Z",
+   "img_hash": [],
+   "topic": "t3d1ea5a873"
+  },
+  {
+   "id": "news:kimsohyunplaysagegaproleplaywithateezschoisanonradiostar",
+   "source": "news",
+   "platform": "News",
+   "account": "조선일보",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbWQ1MXo5LXE4YjRILUVLMnBZWEtDY0N6amhJNWxqNi1KTC1WMkFEdGZoc1hzVUdBOXczbnNFSlFDVUlaOUtmazZndWI5T2dDelBXb0d6U3VFZzk1cGFNazgxVWJ3ci1zUzZ4M1hhRGJZY3lEblhndk44VDEwZVBvR2JPTXNQYjZEcTZwTV9B?oc=5",
+   "title": "Kim So-hyun Plays Age-Gap Roleplay With ATEEZ's Choi San on Radio Star",
+   "text": "Kim So-hyun Plays Age-Gap Roleplay With ATEEZ's Choi San on Radio Star 조선일보",
+   "images": [],
+   "published": "2026-12-09T14:22:38Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "Kim So-hyun and San Play an Age-Gap Couple Roleplay on Radio Star",
+   "summary_en": "ATEEZ's San appeared on the variety show Radio Star with actress Kim So-hyun, and the two played an age-gap couple in a roleplay segment.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-09T14:47:05Z",
+   "img_hash": [],
+   "topic": "tcb077e35da"
+  },
   {
    "id": "x:2130612311308239165",
    "source": "x",
