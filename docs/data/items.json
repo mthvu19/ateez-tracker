@@ -1,6 +1,923 @@
 {
- "updated": "2026-12-09T10:17:00Z",
+ "updated": "2026-12-09T11:17:01Z",
  "items": [
+  {
+   "id": "x:2130612311308239165",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2130612311308239165",
+   "title": "[🎬] SAN with Lee Jongsuk and Yunah (ILLIT)",
+   "text": "[🎬] SAN with Lee Jongsuk and Yunah (ILLIT)\n.\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2130612293822271488/img/ZVfDtZAfAjw8uLy0.jpg"
+   ],
+   "published": "2026-12-09T10:35:34Z",
+   "category": "video",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San appears in a clip with Lee Jongsuk and Yunah of ILLIT",
+   "summary_en": "ATEEZUD posted a video clip featuring San alongside actor Lee Jongsuk and Yunah from ILLIT. No further details were given in the post.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [
+    "0013939f934f4c68"
+   ],
+   "topic": "t8012878d5b"
+  },
+  {
+   "id": "x:2130609934270374098",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2130609934270374098",
+   "title": "[🎬] SAN on Radio Star Preview airing tonight 10:30PM KST",
+   "text": "[🎬] SAN on Radio Star Preview airing tonight 10:30PM KST\n\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2130609876632223744/img/z3qHoB9t7hGgj54T.jpg"
+   ],
+   "published": "2026-12-09T10:26:07Z",
+   "category": "video",
+   "members": [
+    "San"
+   ],
+   "events": [
+    {
+     "label": "Radio Star broadcast featuring San",
+     "start": "2026-12-09T13:30:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "San's Radio Star preview is out, full episode airs tonight at 10:30 PM",
+   "summary_en": "A preview clip of San's appearance on Radio Star has been released. The full episode airs tonight at 10:30 PM KST.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [
+    "d85cccde77357776"
+   ],
+   "topic": "tbbeef46f7e"
+  },
+  {
+   "id": "x:2130606888811426159",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2130606888811426159",
+   "title": "[🎬] 9트쫑 | 말싸움 기세로 무조건 이기는 방법",
+   "text": "[🎬] 9트쫑 | 말싸움 기세로 무조건 이기는 방법\n\n▶️ https://youtube.com/shorts/5NrYpAcVEDM?si=Xj-ddK10xMcakP40\n.\n#ATEEZ #에이티즈 #CHOISAN #WOOYOUNG @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2130606855705767936/img/MRUMGjcAEP95TyiG.jpg"
+   ],
+   "published": "2026-12-09T10:14:01Z",
+   "category": "video",
+   "members": [
+    "San",
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "San and Wooyoung share tips on winning arguments in a 9트쫑 Shorts clip",
+   "summary_en": "ATEEZUD shared a YouTube Shorts video from the 9트쫑 series, titled '말싸움 기세로 무조건 이기는 방법', with San and Wooyoung. The clip is a playful take on how to win a verbal fight.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [
+    "1133337369696968"
+   ],
+   "topic": "t924d1760c7"
+  },
+  {
+   "id": "news:ateezschoesanturnsawaywhengirlgroupmembersstandup",
+   "source": "news",
+   "platform": "News",
+   "account": "조선일보",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa0ZxTUE0RVlDQ2l3Vi1wamh5bnM3dFNCR25WU0xIM05rUEJfVmdpbXM1Mk9RWjktaDJNaTNVYmtRWDVYOVZRNzdlMW5WNXU3cGsxNjhWRTgycDBmZXJiVzNSbnVFWUlXSmpwUmJJdlNJVEhTY0UyQ2FhcVdydFAzalBTWjFuNE9sYVhmeFJB?oc=5",
+   "title": "ATEEZ's Choe San Turns Away When Girl Group Members Stand Up",
+   "text": "ATEEZ's Choe San Turns Away When Girl Group Members Stand Up 조선일보",
+   "images": [],
+   "published": "2026-12-09T09:50:46Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "ATEEZ's San Turns Away When Girl Group Members Stand Up",
+   "summary_en": "Reports highlight San turning his gaze away when female idols stood up during an event. The moment has drawn attention online.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [],
+   "topic": "t3773d37b1c"
+  },
+  {
+   "id": "x:2130596820929966314",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficial",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficial/status/2130596820929966314",
+   "title": "[🎬] 말싸움 기세로 무조건 이기는 방법",
+   "text": "[🎬] 말싸움 기세로 무조건 이기는 방법\n\n🔗 https://youtu.be/5NrYpAcVEDM\n\n#ATEEZ #에이티즈 #9트쫑",
+   "images": [],
+   "published": "2026-12-09T09:34:01Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "New Video: How to Always Win an Argument With Sheer Momentum",
+   "summary_en": "ATEEZ's official account shared a new video titled 'How to Always Win an Argument With Sheer Momentum' on YouTube. The post is tagged #9트쫑.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [],
+   "topic": "t924d1760c7"
+  },
+  {
+   "id": "x:2130588283402957157",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficial",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficial/status/2130588283402957157",
+   "title": "[📢] ATEEZ(에이티즈) [GOLDEN HOUR : Part.6] ‘Drip’ SPECIAL EVENT 💝",
+   "text": "[📢] ATEEZ(에이티즈) [GOLDEN HOUR : Part.6] ‘Drip’ SPECIAL EVENT 💝\n\n𝓢𝓽𝓪𝓻𝓼 𝓲𝓷 𝓶𝔂 𝔀𝓱𝓲𝓹  해 쩌는 짓 🕶️\n\nATINY! 해, 쩌는 짓 🖤\nATINY만의 ‘쩌는 짓’을 보여주세요!\n\n자세한 내용은 첨부된 이미지를 통해 확인해 주세요!\n\n📅 2026. 12. 09 (수) ~ 2026. 12. 13 (일) 11:59PM (KST)\n\n#ATEEZ #에이티즈\n#GOLDENHOUR #GOLDENHOUR_Part6 #Drip\n#해_쩌는_짓",
+   "images": [
+    "https://pbs.twimg.com/media/HZEuQ1EaUAAWFUA.jpg"
+   ],
+   "published": "2026-12-09T09:00:05Z",
+   "category": "event",
+   "members": [],
+   "events": [
+    {
+     "label": "GOLDEN HOUR: Part.6 'Drip' special event submission period",
+     "start": "2026-12-08T15:00:00Z",
+     "end": "2026-12-13T14:59:00Z",
+     "has_time": true
+    }
+   ],
+   "title_en": "GOLDEN HOUR: Part.6 'Drip' Special Event Invites Fans to Show Their Cool Side",
+   "summary_en": "ATEEZ's official account launched a GOLDEN HOUR: Part.6 'Drip' special event asking ATINY to share their own 'cool moves.' Details are in the attached image, and entries run from December 9 to December 13, 2026 until 11:59 PM KST.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [
+    "9f1f716555353323"
+   ],
+   "topic": "t892f557bed"
+  },
+  {
+   "id": "news:에이티즈최산턱걸이리본풀기치명적고자극라스",
+   "source": "news",
+   "platform": "News",
+   "account": "스포츠동아",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsRnBfSmhXSDRnOW9NQkRJUlkyd1pET2s1M0FBdjVHR0FwWU9kZ3FGaUpEem04c0ZTR1M1a1Z0RTJ3QUNqemo2VU4zM21jckZxT0lhOXhvMUpOd2NHU2tuZ01XQkF4OG05MTJYeWpR?oc=5",
+   "title": "에이티즈 최산, ‘턱걸이 리본 풀기’ 치명적 고자극 (라스)",
+   "text": "에이티즈 최산, ‘턱걸이 리본 풀기’ 치명적 고자극 (라스) 스포츠동아\n\n입으로 꽉 묶인 매듭까지 풀더니…에이티즈 최산, ‘북부대공’ 파워 뒤 반전 뒷정리 매일경제\n\nBAD 눈빛 장착 최산, 리본·매듭 입으로 다 풀어헤친다 뉴시스",
+   "images": [],
+   "published": "2026-12-09T08:57:11Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San Unties a Pull-Up Ribbon with His Mouth on Radio Star",
+   "summary_en": "On Radio Star (라스), San untied a tightly knotted ribbon from a pull-up bar using only his mouth. The charismatic moment drew strong reactions.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [],
+   "topic": "tbf04c9fc82"
+  },
+  {
+   "id": "x:2130559426453209557",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2130559426453209557",
+   "title": "",
+   "text": "",
+   "images": [
+    "https://pbs.twimg.com/media/HZFEgN7bUAAEgWE.jpg",
+    "https://pbs.twimg.com/media/HZFEgN3bwAEB4Kg.jpg",
+    "https://pbs.twimg.com/media/HZFEgN3bwAAq6AY.jpg",
+    "https://pbs.twimg.com/media/HZFEgOEbEAIq21P.jpg"
+   ],
+   "published": "2026-12-09T07:05:25Z",
+   "category": "sns",
+   "members": [],
+   "events": [],
+   "title_en": "Post from 1024updates with no text or title content",
+   "summary_en": "This item from @1024updates has no title or text, so its content could not be determined. The category is a best guess.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [
+    "a192c2c69eba9ebe",
+    "70f2e5654e9e3662",
+    "6627070d4d8f5b5b",
+    "722327262478694a"
+   ],
+   "topic": "t0398ab63fb"
+  },
+  {
+   "id": "x:2130559414772146567",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2130559414772146567",
+   "title": "",
+   "text": "",
+   "images": [
+    "https://pbs.twimg.com/media/HZFEfi1bsAA_czE.jpg",
+    "https://pbs.twimg.com/media/HZFEfi5bwAA8_ww.jpg",
+    "https://pbs.twimg.com/media/HZFEfi7asAA9jRt.jpg",
+    "https://pbs.twimg.com/media/HZFEfitaEAAFNAk.jpg"
+   ],
+   "published": "2026-12-09T07:05:23Z",
+   "category": "official",
+   "members": [],
+   "events": [],
+   "title_en": "Post content unavailable",
+   "summary_en": "The source post had no title or text, so its details could not be retrieved.",
+   "ai": "en",
+   "category_label": "Official Announcement",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [
+    "700e26070b333198",
+    "500606260e170307",
+    "8d0727a098b89832",
+    "440727160c8c3c30"
+   ],
+   "topic": "t0398ab63fb"
+  },
+  {
+   "id": "x:2130559402570830047",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2130559402570830047",
+   "title": "",
+   "text": "",
+   "images": [
+    "https://pbs.twimg.com/media/HZFEexVaYAAmqcg.jpg",
+    "https://pbs.twimg.com/media/HZFEexDaYAAc3JN.jpg",
+    "https://pbs.twimg.com/media/HZFEexCbAAAhmwz.jpg",
+    "https://pbs.twimg.com/media/HZFEexTbcAAs0Nt.jpg"
+   ],
+   "published": "2026-12-09T07:05:20Z",
+   "category": "official",
+   "members": [],
+   "events": [],
+   "title_en": "Post content unavailable",
+   "summary_en": "The source post had no title or text, so its details could not be retrieved.",
+   "ai": "en",
+   "category_label": "Official Announcement",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [
+    "cacbc7cf97868c82",
+    "3331706839e3696c",
+    "ec1d182ce87b59cf",
+    "31601838343c6ada"
+   ],
+   "topic": "t0398ab63fb"
+  },
+  {
+   "id": "x:2130559389719462301",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2130559389719462301",
+   "title": "",
+   "text": "",
+   "images": [
+    "https://pbs.twimg.com/media/HZFEd9mbkAE8ZEB.jpg",
+    "https://pbs.twimg.com/media/HZFEd9abMAAsYTc.jpg",
+    "https://pbs.twimg.com/media/HZFEd9ea8AAkHAc.jpg",
+    "https://pbs.twimg.com/media/HZFEd9ja0AAkudu.jpg"
+   ],
+   "published": "2026-12-09T07:05:17Z",
+   "category": "official",
+   "members": [],
+   "events": [],
+   "title_en": "Post content unavailable",
+   "summary_en": "The source post had no title or text, so its details could not be retrieved.",
+   "ai": "en",
+   "category_label": "Official Announcement",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [
+    "b67a3878f6d4dcd9",
+    "99396d6cecc8e2a4",
+    "8e0f8f0e0e0f6c6f",
+    "272726353d3c3c1e"
+   ],
+   "topic": "t0398ab63fb"
+  },
+  {
+   "id": "x:2130559375739916418",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2130559375739916418",
+   "title": "",
+   "text": "",
+   "images": [
+    "https://pbs.twimg.com/media/HZFEdJKbIAAp5JE.jpg",
+    "https://pbs.twimg.com/media/HZFEdJMagAAFlC5.jpg",
+    "https://pbs.twimg.com/media/HZFEdJFboAAT49h.jpg",
+    "https://pbs.twimg.com/media/HZFEdJCbMAAu3yq.jpg"
+   ],
+   "published": "2026-12-09T07:05:13Z",
+   "category": "official",
+   "members": [],
+   "events": [],
+   "title_en": "Post content unavailable",
+   "summary_en": "The source post had no title or text, so its details could not be retrieved.",
+   "ai": "en",
+   "category_label": "Official Announcement",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [
+    "cd4dcaafc6dc6af8",
+    "25e3e278e1f9e978",
+    "0e0e0e0e2a262e4c",
+    "3373e3eccec6c4f4"
+   ],
+   "topic": "t0398ab63fb"
+  },
+  {
+   "id": "x:2130559361558987019",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2130559361558987019",
+   "title": "",
+   "text": "",
+   "images": [
+    "https://pbs.twimg.com/media/HZFEcVzbYAA6cQK.jpg",
+    "https://pbs.twimg.com/media/HZFEcVnaQAAkCxP.jpg",
+    "https://pbs.twimg.com/media/HZFEcV7b0AA9jbB.jpg",
+    "https://pbs.twimg.com/media/HZFEcVzbIAA5v8_.jpg"
+   ],
+   "published": "2026-12-09T07:05:10Z",
+   "category": "official",
+   "members": [],
+   "events": [],
+   "title_en": "Post content unavailable",
+   "summary_en": "The source post had no title or text, so its details could not be retrieved.",
+   "ai": "en",
+   "category_label": "Official Announcement",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [
+    "272b2b2d2d6c6464",
+    "b08fceeae969e169",
+    "2567f13c7c74f85c",
+    "31313331686ce4f0"
+   ],
+   "topic": "t0398ab63fb"
+  },
+  {
+   "id": "x:2130559348065866085",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2130559348065866085",
+   "title": "[📷] GOLDEN HOUR : Part.6 'Drip' MV Behind Photo",
+   "text": "[📷] GOLDEN HOUR : Part.6 'Drip' MV Behind Photo\n\n#ATEEZ #에이티즈 @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HZFEboaaMAAjOg1.jpg",
+    "https://pbs.twimg.com/media/HZFEbo-awAAwGc0.jpg"
+   ],
+   "published": "2026-12-09T07:05:07Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "Behind-the-scenes photo from the 'Drip' MV for GOLDEN HOUR : Part.6 released",
+   "summary_en": "ATEEZ shared a behind-the-scenes photo from the music video for 'Drip', the title track of GOLDEN HOUR : Part.6.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [
+    "de7935a545454d0d",
+    "d8476f6f27666c1e"
+   ],
+   "topic": "t477e2dc498"
+  },
+  {
+   "id": "x:2130558066496348590",
+   "source": "x",
+   "platform": "X",
+   "account": "@Makestarcorp (repost by @ATEEZofficial)",
+   "tier": "official",
+   "url": "https://x.com/Makestarcorp/status/2130558066496348590",
+   "title": "📢#ATEEZ #POCAALBUM FAVE SHOT EVENT D-7",
+   "text": "📢#ATEEZ #POCAALBUM FAVE SHOT EVENT D-7\n⠀\n🖤 #에이티즈 폴라로이드를 받을 수 있는 기회가 일주일 남았습니다!\n🩶 지금 바로 FAVE SHOT 찍고 자랑하자!!\n⠀\n*같이 사용된 스티커는 포카앨범 앱 내 상점에서 확인 가능합니다.\n*You can find the stickers used in this post within the store on the POCAALBUM app!\n⠀\n📅 ~26. 12. 16 23:59 (KST)\nFAVE SHOT EVENT🔗 https://t.co/sHrZfRnn4d\nBENEFIT EVENT 🔗 https://t.co/LuAqubrP9T\n⠀\n#POCAALBUM_FAVESHOT_with_ATEEZ #ATINY와_ATEEZ_함께_Go_UP_UP_UP",
+   "images": [
+    "https://pbs.twimg.com/media/HZFBv8qbUAAOGmz.jpg"
+   ],
+   "published": "2026-12-09T07:00:01Z",
+   "category": "event",
+   "members": [],
+   "events": [
+    {
+     "label": "POCAALBUM Fave Shot event deadline",
+     "start": "2026-12-16T14:59:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "POCAALBUM Fave Shot event with ATEEZ closes December 16",
+   "summary_en": "Fans can share a Fave Shot with ATEEZ on POCAALBUM for a chance to win ATEEZ polaroids, with a separate benefit event also running. The event closes December 16 at 23:59 KST, and the stickers used in the post are sold in the app's store.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [
+    "8f27352b1b5b37b7"
+   ],
+   "topic": "tb63f5add87"
+  },
+  {
+   "id": "x:2130558062029406574",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficial",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficial/status/2130558062029406574",
+   "title": "[📷] [GOLDEN HOUR : Part.6] ‘Drip’ MV BEHIND PHOTO 📸",
+   "text": "[📷] [GOLDEN HOUR : Part.6] ‘Drip’ MV BEHIND PHOTO 📸\n\nhttps://bit.ly/4tMBntl\n\n#ATEEZ #에이티즈 #ATINY_ZONE",
+   "images": [],
+   "published": "2026-12-09T07:00:00Z",
+   "category": "official",
+   "members": [],
+   "events": [],
+   "title_en": "Behind photos from the 'Drip' MV shoot for GOLDEN HOUR : Part.6 released",
+   "summary_en": "ATEEZ shared behind-the-scenes photos from the music video shoot for 'Drip', the title track from GOLDEN HOUR : Part.6. The photos are available through a link in the post.",
+   "ai": "en",
+   "category_label": "Official Announcement",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [],
+   "topic": "t477e2dc498"
+  },
+  {
+   "id": "x:2130550514807181791",
+   "source": "x",
+   "platform": "X",
+   "account": "@hellolivetv (repost by @ATEEZofficial)",
+   "tier": "official",
+   "url": "https://x.com/hellolivetv/status/2130550514807181791",
+   "title": "ATEEZ(에이티즈) 15TH MINI ALBUM [GOLDEN HOUR : Part.6]",
+   "text": "ATEEZ(에이티즈) 15TH MINI ALBUM [GOLDEN HOUR : Part.6] \n🖤MEET&CALL EVENT🖤\n\n👀포토카드 미리보기 공개❗️\n\n🚨구매 마감 D-DAY🚨\n오늘 👉23:59 KST👈에 마감됩니다‼\n\n🎁ATEEZ 포토카드 놓치지 마세요! \n\n🇰🇷https://t.co/EzY3a5xMMH\n🇯🇵https://t.co/yJkdN4pH3A\n🌐https://t.co/xZLID4kckp\n🇨🇳https://t.co/TeiLz9XvXn\n\n#ATEEZ #에이티즈\n#hellolive #헬로라이브",
+   "images": [
+    "https://pbs.twimg.com/media/HZE7HF9a4AA8lCA.jpg"
+   ],
+   "published": "2026-12-09T06:30:01Z",
+   "category": "event",
+   "members": [],
+   "events": [
+    {
+     "label": "GOLDEN HOUR : Part.6 Meet & Call purchase deadline",
+     "start": "2026-12-09T14:59:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "GOLDEN HOUR Part.6 Meet & Call purchase deadline is tonight",
+   "summary_en": "Hellolive has released a preview of the photocards for the GOLDEN HOUR : Part.6 Meet & Call event. Purchases close today at 23:59 KST, so fans should order before the deadline.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [
+    "7071f4e8c8c8e831"
+   ],
+   "topic": "te532a58f8c"
+  },
+  {
+   "id": "x:2130548942974697717",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2130548942974697717",
+   "title": "• good taste https://www.instagram.com/reel/DgtsbQeTPLS/?cnvx=MWxuaHpvOWVwb2libQ==",
+   "text": "• good taste https://www.instagram.com/reel/DgtsbQeTPLS/?cnvx=MWxuaHpvOWVwb2libQ==\n\n• mmm https://www.instagram.com/reel/DgtssKNy391/?cnvx=am1uZTF2eTJmYnpi\n\n• eyesmag https://www.instagram.com/reel/DgtsQDfCCCh/?gwpx=ejZpaXN4bDJmMzFn\n\n• koko mag https://www.instagram.com/reel/Dgt3CZcuWfK/?cnvx=MWhmbjV0bGZudnAyOA==\n\n• glowup https://www.instagram.com/p/DgtqSxiI4KZ/?img_index=2&knvt=MTY0a212NzlqYThrZg==\n\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [],
+   "published": "2026-12-09T06:23:46Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San features in multiple magazine pictorials",
+   "summary_en": "ATEEZUD shared links to pictorials featuring San from several magazines and fashion outlets, including good taste, mmm, eyesmag, koko mag, and glowup. The features were posted on Instagram.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [],
+   "topic": "t956aec8532"
+  },
+  {
+   "id": "x:2130545128959865127",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2130545128959865127",
+   "title": "• catchup https://www.instagram.com/reel/Dgts0izyor0/?fqnt=Y3g3NHA5M2g2Z2Zu",
+   "text": "• catchup https://www.instagram.com/reel/Dgts0izyor0/?fqnt=Y3g3NHA5M2g2Z2Zu\n\n• forward https://www.instagram.com/reel/Dgtr1UYB8Rf/?hvrq=bTRvZ2trODNlM3Zo\n\n• tripgoing https://www.instagram.com/reel/DgtxrQsSqb_/?fqnt=MXdnMHJncXhxMmlkeA==\n\n• pepperit https://www.instagram.com/reel/DgtsLY2TDms/?lqvp=MXd1bjQ3NnVqdjhpZg==\n\n• grofill https://www.instagram.com/reel/DgtvoiFzQBQ/?fqnt=bmc1eWRxcmg1aGN0\n\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [],
+   "published": "2026-12-09T06:08:37Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San appears in another round of fashion magazine features",
+   "summary_en": "ATEEZUD posted Instagram links to new fashion features starring San from outlets including catchup, forward, tripgoing, pepperit, and grofill.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [],
+   "topic": "t956aec8532"
+  },
+  {
+   "id": "x:2130544699668898090",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2130544699668898090",
+   "title": "• daily fashion https://www.instagram.com/reel/Dgtum8NTnuw/?fqnt=MW12aGVxdnQ3MDlqbw==",
+   "text": "• daily fashion https://www.instagram.com/reel/Dgtum8NTnuw/?fqnt=MW12aGVxdnQ3MDlqbw==\n\n• igotshe https://www.instagram.com/reel/DgtxD0VxO5s/?bqrl=bHY4cWVuZmp6cTAw\n\n• complex Korea https://www.instagram.com/reel/DgtyacfhEWl/?bqrl=NGNzZ2NrdnFxbzFs\n\n• mmm https://www.instagram.com/reel/DgttLv9yayX/?hvrq=bjVxNXV3cTZ2enc=\n\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [],
+   "published": "2026-12-09T06:06:54Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San is featured in fashion content from several outlets",
+   "summary_en": "ATEEZUD shared Instagram links to San's fashion content from daily fashion, igotshe, complex Korea, and mmm.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [],
+   "topic": "t956aec8532"
+  },
+  {
+   "id": "x:2130544366716665883",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2130544366716665883",
+   "title": "• celeb fashion https://www.instagram.com/reel/Dgt1eoJS4pq/?lqvp=ZnNmY25kYndjMHZt",
+   "text": "• celeb fashion https://www.instagram.com/reel/Dgt1eoJS4pq/?lqvp=ZnNmY25kYndjMHZt\n\n• ise https://www.instagram.com/reel/DgtuVLBKlq6/?avpt=MWtpOTd1ZThtYmlpNw== \n\n• cido https://www.instagram.com/reel/Dgt3hBBNd8y/?hvrq=czgwd3ZxaW0za2Mw\n\n• moredept https://www.instagram.com/reel/Dgtq54rzJzx/?gwpx=MWRyaWJyeXhnYmJzMA==\n\n• histofit https://www.instagram.com/reel/Dgtu2a8yXFN/?bqrl=MWtwZ3gzc3ZxbXl0Mg==\n\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [],
+   "published": "2026-12-09T06:05:35Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "SAN featured in a roundup of fashion reels and celeb style coverage",
+   "summary_en": "@ATEEZUD shared a list of Instagram reels and fashion media links tagged with CHOISAN, including celeb fashion, ise, cido, moredept, and histofit.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [],
+   "topic": "t956aec8532"
+  },
+  {
+   "id": "x:2130542971841912928",
+   "source": "x",
+   "platform": "X",
+   "account": "@Withmuu_twt (repost by @ATEEZofficial)",
+   "tier": "official",
+   "url": "https://x.com/Withmuu_twt/status/2130542971841912928",
+   "title": "[🎁] ATEEZ(에이티즈) 15TH MINI ALBUM [GOLDEN HOUR : Part.6] 럭키드로우 안내",
+   "text": "[🎁] ATEEZ(에이티즈) 15TH MINI ALBUM [GOLDEN HOUR : Part.6] 럭키드로우 안내\n\n[온라인]\n📅12/10(목) 11:00 ~ 12/13(일) 23:59\n🛻 12/29(화) 이후 순차 발송 \n📍 위드뮤 온라인 몰\n\n[오프라인]\n📅 12/10(목) ~ 12/13(일)\n🕝 월-일 11:00 ~ 22:00\n📍 위드뮤 명동점 (@Withmuu_MD)\n\n🎁 EVENT 🎁\n- LUCKY DRAW EVENT\n- SPECIAL GIFT\n\n자세한 사항은 공지 이미지를 통해 확인해 주세요! \n\n#ATEEZ #에이티즈\n#GOLDENHOUR #GOLDENHOUR_Part6",
+   "images": [
+    "https://pbs.twimg.com/media/HZE0Q4tbsAEcaaG.jpg",
+    "https://pbs.twimg.com/media/HZE0Q48bAAA4SUs.jpg",
+    "https://pbs.twimg.com/media/HZE0Q4rboAAAo_-.jpg"
+   ],
+   "published": "2026-12-09T06:00:02Z",
+   "category": "event",
+   "members": [],
+   "events": [
+    {
+     "label": "Withmuu online lucky draw",
+     "start": "2026-12-10T02:00:00Z",
+     "end": "2026-12-13T14:59:00Z",
+     "has_time": true
+    },
+    {
+     "label": "Withmuu Myeongdong store lucky draw (daily 11:00-22:00)",
+     "start": "2026-12-10T02:00:00Z",
+     "end": "2026-12-13T13:00:00Z",
+     "has_time": true
+    },
+    {
+     "label": "Online lucky draw prize shipping begins",
+     "start": "2026-12-28T15:00:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "Withmuu holds GOLDEN HOUR Part.6 lucky draw online and at Myeongdong",
+   "summary_en": "Withmuu is running a lucky draw and special gift event for GOLDEN HOUR : Part.6, both online and at its Myeongdong store, from December 10 to 13. Online winners will receive prizes in sequence starting after December 29.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [
+    "87ec6cecb8a08190",
+    "317169edf1706179",
+    "717170d8f0697030"
+   ],
+   "topic": "tc4bd61dcd0"
+  },
+  {
+   "id": "x:2130535203634569363",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2130535203634569363",
+   "title": "[🎬] Hongjoong 'Ubu Love' Challenge with Naniwa Danshi Onishi Ryusei",
+   "text": "[🎬] Hongjoong 'Ubu Love' Challenge with Naniwa Danshi Onishi Ryusei\n\n#ATEEZ #에이티즈 #HONGJOONG",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2130535079185403904/img/8XqMeogD0WsjbMLe.jpg"
+   ],
+   "published": "2026-12-09T05:29:10Z",
+   "category": "video",
+   "members": [
+    "Hongjoong"
+   ],
+   "events": [],
+   "title_en": "Hongjoong joins Naniwa Danshi's Onishi Ryusei for an 'Ubu Love' challenge",
+   "summary_en": "Hongjoong took part in an 'Ubu Love' challenge video with Naniwa Danshi member Onishi Ryusei.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [
+    "00c1a1292cb6f870"
+   ],
+   "topic": "tcf7d448f4c"
+  },
+  {
+   "id": "x:2130534924767948961",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2130534924767948961",
+   "title": "• newsource https://www.instagram.com/reel/Dgtnt7WzMUw/?knvt=Z2ZhN2thZHBubnNz",
+   "text": "• newsource https://www.instagram.com/reel/Dgtnt7WzMUw/?knvt=Z2ZhN2thZHBubnNz\n\n• wwd Korea https://www.instagram.com/reel/DgtxXgHShBI/?fqnt=MWcwamFudHIzNmUxMw==\n\n• Dazed Korea https://www.instagram.com/reel/DgttM11yFou/?avpt=dWkxNDY2MWprZGZr\n\n• Hypejack https://www.instagram.com/reel/DgtuHZnhdCb/?avpt=c295MHI0ZXg2bXRv\n\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [],
+   "published": "2026-12-09T05:28:04Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "SAN coverage roundup from WWD Korea, Dazed Korea, and Hypejack",
+   "summary_en": "@ATEEZUD compiled Instagram reel links from newsource, WWD Korea, Dazed Korea, and Hypejack featuring CHOISAN.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [],
+   "topic": "t956aec8532"
+  },
+  {
+   "id": "x:2130534190357914036",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2130534190357914036",
+   "title": "[🎬] Preview of San on MBC 'Radio Star' airing tonight Dec 9 (Wed) 10:30pm KST",
+   "text": "[🎬] Preview of San on MBC 'Radio Star' airing tonight Dec 9 (Wed) 10:30pm KST\n\n#ATEEZ #에이티즈 #CHOISAN",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2130533907011604480/img/gQyGG2pAwDZ4iyTb.jpg"
+   ],
+   "published": "2026-12-09T05:25:09Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [
+    {
+     "label": "MBC Radio Star broadcast featuring San",
+     "start": "2026-12-09T13:30:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "San to appear on MBC 'Radio Star' tonight",
+   "summary_en": "A preview has been released for San's appearance on MBC's Radio Star, which airs tonight, December 9, at 10:30 PM KST.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [
+    "f013ce4c94d1f131"
+   ],
+   "topic": "tbbeef46f7e"
+  },
+  {
+   "id": "x:2130517096966820096",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2130517096966820096",
+   "title": "•  Halcyon https://www.instagram.com/reel/DgtrpheyKMn/?avpt=a3ZxcGFqZGtzcjl6",
+   "text": "•  Halcyon https://www.instagram.com/reel/DgtrpheyKMn/?avpt=a3ZxcGFqZGtzcjl6\n\n• Hweek https://www.instagram.com/reel/Dgtr4MzzRiN/?jplx=NmNxOGppdWhhdDU1\n\n• Odoc https://www.instagram.com/reel/Dgtp3qAtDba/?knvt=MWl3d2lkeGs0M295bA==\n\n• catchup https://www.instagram.com/reel/DgtoBYSSbsz/?evlk=ZmpteGNnd3FueDFx\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [],
+   "published": "2026-12-09T04:17:13Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "Halcyon, Hweek, and other media reels feature SAN",
+   "summary_en": "@ATEEZUD posted a list of media Instagram reels tagged with CHOISAN, including Halcyon, Hweek, Odoc, and catchup.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [],
+   "topic": "t956aec8532"
+  },
+  {
+   "id": "x:2130514246551339452",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2130514246551339452",
+   "title": "• Dazed Korea https://www.instagram.com/reel/Dgtn0PmSJi_/?knvt=dXpzNW54Y3hjNTB2",
+   "text": "• Dazed Korea https://www.instagram.com/reel/Dgtn0PmSJi_/?knvt=dXpzNW54Y3hjNTB2\n\n• Hypejack https://www.instagram.com/reel/DgtqTlotWDS/?lqvp=MWgzd2UxamUxMHYyNA==\nhttps://www.instagram.com/reel/Dgto0MSSpUu/?cnvx=OGJlajQ2czhkdmIw \n\n• celeb fashion https://www.instagram.com/reel/Dgtp2nUJPFA/?bqrl=MWEzOW9odTRoMHByeg==\n\n• mmm https://www.instagram.com/reel/DgtpenOIEkq/?gwpx=NDlma25tem05amYw\n\n• hiphye https://www.instagram.com/reel/DgtrGwvxPJr/?gwpx=cWQ1YTgwZXI4Mjg3\n\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [],
+   "published": "2026-12-09T04:05:54Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "More SAN media coverage from Dazed Korea, Hypejack, and hiphye",
+   "summary_en": "@ATEEZUD shared another set of Instagram reel links featuring CHOISAN from Dazed Korea, Hypejack, celeb fashion, mmm, and hiphye.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [],
+   "topic": "t956aec8532"
+  },
+  {
+   "id": "x:2130511795005821194",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2130511795005821194",
+   "title": "@ATEEZofficial • hip Korea https://www.instagram.com/reel/DgtncnlyjSz/?cnvx=MWJyemRjNGNwZWI3Mg==",
+   "text": "@ATEEZofficial • hip Korea https://www.instagram.com/reel/DgtncnlyjSz/?cnvx=MWJyemRjNGNwZWI3Mg==\n\n• eyop Korea https://www.instagram.com/reel/DgtoQh-xgFN/?evlk=MTV4czkxbWI4ejdmYw==\nhttps://www.instagram.com/reel/DgtpBHVROv2/?avpt=M3A4a2hycGRiMjNz\n\n• pap https://www.instagram.com/reel/Dgtnq3CThMa/?lqvp=MWd6bnZzY29tc3pmMg==\n\n• pinpage https://www.instagram.com/reel/Dgtn01FzNUL/?fqnt=MWw1dWoyZnk4b2FtMw==\n\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [],
+   "published": "2026-12-09T03:56:09Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "SAN media features from hip Korea, eyop Korea, and pap",
+   "summary_en": "@ATEEZUD posted links to Instagram reels featuring CHOISAN from hip Korea, eyop Korea, pap, and pinpage.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [],
+   "topic": "t956aec8532"
+  },
+  {
+   "id": "x:2130511792610955597",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2130511792610955597",
+   "title": "@ATEEZofficial • hiphye https://www.instagram.com/reel/Dgtm_zJR_Bt/?lqvp=Z2puazRxb3k2MHdr",
+   "text": "@ATEEZofficial • hiphye https://www.instagram.com/reel/Dgtm_zJR_Bt/?lqvp=Z2puazRxb3k2MHdr\nhttps://www.instagram.com/reel/DgtnquQRpSe/?gwpx=bHludmFna2IzemVz\n\n• fastpaper https://www.instagram.com/reel/DgtpNjsp7Ks/?avpt=dnptYWxna3U1Mnlk\n\n• cosmopolitan Korea https://www.instagram.com/reel/DgtoIp_o_Hr/?gwpx=d213amhxOHh2ODJ5\n\n• Halcyon https://www.instagram.com/reel/DgtoQ4Uycei/?gwpx=MWs5Nm5rbmw2YW90dA==\nhttps://www.instagram.com/reel/DgtnZGTSr1b/?evlk=MWN2OGZvOWNuZnh4Mw==\n\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [],
+   "published": "2026-12-09T03:56:09Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "SAN appears in hiphye, fastpaper, and Cosmopolitan Korea coverage",
+   "summary_en": "@ATEEZUD shared media reel links featuring CHOISAN from hiphye, fastpaper, Cosmopolitan Korea, and Halcyon.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [],
+   "topic": "t956aec8532"
+  },
+  {
+   "id": "x:2130511790073430264",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2130511790073430264",
+   "title": "[THREAD] SAN at Urban Sophistication House of US Seoul Flagship Store for the Holiday Season",
+   "text": "[THREAD] SAN at Urban Sophistication House of US Seoul Flagship Store for the Holiday Season \n\n Media Related Updates Direct Links List\n\n• Interact to all the contents compiled in the list\n— LIKE / COMMENT / SHARE / SAVE\n\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HZEZKatbAAAN4um.jpg",
+    "https://pbs.twimg.com/media/HZEZKxHawAAALmY.jpg",
+    "https://pbs.twimg.com/media/HZEZLJ9akAAOjct.jpg",
+    "https://pbs.twimg.com/media/HZEZLjIaQAAwqkT.jpg"
+   ],
+   "published": "2026-12-09T03:56:08Z",
+   "category": "event",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "SAN visits Urban Sophistication House of US Seoul Flagship Store for holiday season",
+   "summary_en": "A fan thread highlights CHOISAN at the Urban Sophistication House of US Seoul Flagship Store for the holiday season, along with a compiled list of related media links.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [
+    "b2350cc6e8b60d0f",
+    "9c39397efeee7c79",
+    "d69e83c6c4830727",
+    "8e9e183c3a76b6da"
+   ],
+   "topic": "tfd719fbad0"
+  },
+  {
+   "id": "x:2130508581506281547",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2130508581506281547",
+   "title": "[🎬] SAN at Urban Sophistication House of US Seoul Flagship Store for the Holiday Season",
+   "text": "[🎬] SAN at Urban Sophistication House of US Seoul Flagship Store for the Holiday Season \n.\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2130508556969680896/img/3aOZVDzrpEyef6Ky.jpg"
+   ],
+   "published": "2026-12-09T03:43:23Z",
+   "category": "event",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "Video of SAN at Urban Sophistication House of US Seoul Flagship Store",
+   "summary_en": "A video clip shows CHOISAN at the Urban Sophistication House of US Seoul Flagship Store during the holiday season.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [
+    "1fa2a3bcc68e2ce1"
+   ],
+   "topic": "tfd719fbad0"
+  },
+  {
+   "id": "news:ateezschoisanturnsawayfromfemaleidolinshortskirt",
+   "source": "news",
+   "platform": "News",
+   "account": "스포츠조선",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQY2FyaU5sTWNwUDR0MlV5RG9QZUVVLWNIa0JnZ2ZicVFXZG11Nm45bHpZVExNbHltRTlQemI2Ui1OeU9RcU1iV015VzlWX0dIWDN4Q2tsOFJGd2FJLVA4TXF2cXhVRFJXLVVEWmZrMHBNMlREOURSM3ppVFczYUFVbldWOA?oc=5",
+   "title": "ATEEZ's Choi San Turns Away From Female Idol in Short Skirt",
+   "text": "ATEEZ's Choi San Turns Away From Female Idol in Short Skirt 스포츠조선",
+   "images": [],
+   "published": "2026-12-09T01:05:20Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "ATEEZ's San Turns Away From Female Idol in Short Skirt",
+   "summary_en": "San drew attention for turning away from a female idol wearing a short skirt. Sports Chosun reported on the moment.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-09T11:17:01Z",
+   "img_hash": [],
+   "topic": "tef2e3fa8d1"
+  },
   {
    "id": "x:2130448321273888891",
    "source": "x",
