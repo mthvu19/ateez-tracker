@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-09T02:17:00Z",
+ "updated": "2026-12-09T03:17:00Z",
  "items": [
+  {
+   "id": "x:2130448321273888891",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2130448321273888891",
+   "title": "[📷] 261209 IG Story: HONGJOONG",
+   "text": "[📷] 261209 IG Story: HONGJOONG\n\n\"GN😴\"\n.\n#ATEEZ #에이티즈 #HONGJOONG @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HZDfdK1bgAA4tvW.jpg"
+   ],
+   "published": "2026-12-08T23:43:56Z",
+   "category": "sns",
+   "members": [
+    "Hongjoong"
+   ],
+   "events": [],
+   "title_en": "Hongjoong Says Good Night in Instagram Story",
+   "summary_en": "Hongjoong shared a 'GN' message in an Instagram story dated December 9, 2026, posted via ATEEZ's fan account.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-09T03:17:00Z",
+   "img_hash": [
+    "71c9c979f098b166"
+   ],
+   "topic": "t19228bc128"
+  },
   {
    "id": "news:officialateezsdoublecelebrationworldtourincheonshowsellsoutallseats",
    "source": "news",
@@ -22,6 +50,80 @@
    "fetched": "2026-12-09T01:17:39Z",
    "img_hash": [],
    "topic": "t14a85f41ac"
+  },
+  {
+   "id": "x:2130329500105978004",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2130329500105978004",
+   "title": "[🎬] SEONGHWA with Minju (ILLIT) 'UP' and 'You're Under Arrest' Challenge Behind the scenes",
+   "text": "[🎬] SEONGHWA with Minju (ILLIT) 'UP' and 'You're Under Arrest' Challenge Behind the scenes\n.\n#ATEEZ #에이티즈 #SEONGHWA @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2130329421131448320/img/oya5IlAHpbC660gL.jpg"
+   ],
+   "published": "2026-12-08T15:51:47Z",
+   "category": "video",
+   "members": [
+    "Seonghwa"
+   ],
+   "events": [],
+   "title_en": "Seonghwa and Minju (ILLIT) share behind-the-scenes of 'UP' and 'You're Under Arrest' challenge",
+   "summary_en": "Seonghwa and Minju of ILLIT appear in a behind-the-scenes video from their 'UP' and 'You're Under Arrest' challenge. The post was shared by the ATEEZ official account.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-09T03:17:00Z",
+   "img_hash": [
+    "000003f6f3730000"
+   ],
+   "topic": "t1a134a6b0c"
+  },
+  {
+   "id": "news:ateezmingichiếmlĩnhaaavớisânkhấusolophoto",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xZTl0SXdia3pYbHVTWmotWHJGQ0xxdFdyN2hjYmRCQXpraEkxNW1ZY1FBTFp1U0xNY0QtbVpiTE1CVEJ2S3FfRjRsZzJ2WWhrbEFKblpVNWQtTWh6TllkdXhhZlczUjcxMnRtZUdHMzVXU00xQ3dBNw?oc=5",
+   "title": "ATEEZ Min-gi chiếm lĩnh 'AAA' với sân khấu solo [★PHOTO]",
+   "text": "ATEEZ Min-gi chiếm lĩnh 'AAA' với sân khấu solo [★PHOTO] 스타뉴스",
+   "images": [],
+   "published": "2026-12-08T15:33:46Z",
+   "category": "press",
+   "members": [
+    "Mingi"
+   ],
+   "events": [],
+   "title_en": "Mingi Takes Over AAA With a Solo Stage",
+   "summary_en": "ATEEZ's Mingi stole the spotlight at AAA with his solo performance, as shown in a photo report.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-09T03:17:00Z",
+   "img_hash": [],
+   "topic": "t8b4ebe7361"
+  },
+  {
+   "id": "x:2130317412495151594",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficial",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficial/status/2130317412495151594",
+   "title": "[📢] 2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN EUROPE - 추가 공연 오픈 안내 (Lyon)",
+   "text": "[📢] 2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN EUROPE - 추가 공연 오픈 안내 (Lyon)\n\nhttps://bit.ly/4k1SfYD\n\n#ATEEZ #에이티즈\n#Zero_To_All",
+   "images": [],
+   "published": "2026-12-08T15:03:45Z",
+   "category": "tour",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ 2027 Europe Tour Adds Extra Show in Lyon",
+   "summary_en": "ATEEZ announced an additional show for their 2027 World Tour [ZERO TO ALL] in Europe, with Lyon as the city. Ticket details are available through the linked page.",
+   "ai": "en",
+   "category_label": "Concert/Tour",
+   "fetched": "2026-12-09T03:17:00Z",
+   "img_hash": [],
+   "topic": "tbe5823978d"
   },
   {
    "id": "kq:6b17d4dbb7b2ed0fb77b8298",
@@ -273,34 +375,6 @@
    "topic": "t04efdd3d52"
   },
   {
-   "id": "x:2130264360505499735",
-   "source": "x",
-   "platform": "X",
-   "account": "@ATEEZUD",
-   "tier": "fan",
-   "url": "https://x.com/ATEEZUD/status/2130264360505499735",
-   "title": "[🎬] WOOYOUNG with Yujun (xikers) 'UP' Challenge behind the scenes",
-   "text": "[🎬] WOOYOUNG with Yujun (xikers) 'UP' Challenge behind the scenes\n.\n#ATEEZ #에이티즈 #WOOYOUNG @ATEEZofficial",
-   "images": [
-    "https://pbs.twimg.com/amplify_video_thumb/2130264305656606720/img/aZniUNWpIFT3xE7A.jpg"
-   ],
-   "published": "2026-12-08T11:32:56Z",
-   "category": "video",
-   "members": [
-    "Wooyoung"
-   ],
-   "events": [],
-   "title_en": "Behind the Scenes of Wooyoung and Yujun's UP Challenge",
-   "summary_en": "ATEEZUD shared behind-the-scenes footage of Wooyoung and Yujun of xikers filming the UP challenge.",
-   "ai": "en",
-   "category_label": "Video",
-   "fetched": "2026-12-08T14:15:13Z",
-   "img_hash": [
-    "00008f3730700000"
-   ],
-   "topic": "t5a23cfdbf5"
-  },
-  {
    "id": "x:2130244084715704742",
    "source": "x",
    "platform": "X",
@@ -458,6 +532,30 @@
    "topic": "tdd0e034bed"
   },
   {
+   "id": "news:ateezseonghwaaaa2026vớisolobấtngờảnh",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RWVcxd3RQNmdlLUZJTzdCaVFuVndmdHI3YTJtY1JpZkJ4T1RTaUF0YXdkcU40RGRBODNuV2FVQzE3WlBfN2pkYVpFWDVsYTA1SU5ENXAtZ0hnWV9TSF85QVkwcW92WGJVSVhXLUxBQV9lUzNjQmRwdQ?oc=5",
+   "title": "ATEEZ Seong-hwa, 'AAA 2026' với solo bất ngờ[★ảnh]",
+   "text": "ATEEZ Seong-hwa, 'AAA 2026' với solo bất ngờ[★ảnh] 스타뉴스",
+   "images": [],
+   "published": "2026-12-08T06:09:19Z",
+   "category": "press",
+   "members": [
+    "Seonghwa"
+   ],
+   "events": [],
+   "title_en": "Seonghwa Surprises at AAA 2026 With Unexpected Solo Stage",
+   "summary_en": "Seonghwa of ATEEZ delivered a surprise solo performance at AAA 2026, shown in a photo report.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-09T03:17:00Z",
+   "img_hash": [],
+   "topic": "t39a71785aa"
+  },
+  {
    "id": "news:ateezsseonghwatomakeboldsolodebutataaa2026photo",
    "source": "news",
    "platform": "News",
@@ -504,6 +602,28 @@
    "fetched": "2026-12-08T11:17:01Z",
    "img_hash": [],
    "topic": "tc211babc3b"
+  },
+  {
+   "id": "news:ateezđâychínhlàphongcáchlàmráchaaaảnh",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04NjFLeHJueDE4TjBhRGVCX2pzajlZbHl1LUNYenNKdjBCVm1jMmZiYklHVVZYNTVpVkZEM0swT3d0UFRZelN3QWdjdmJ1aTZ0LTRocGRHTDVCQ3hrX29ZaG00MjJLWXZYeFc2X2FoQUVMTERLekJlYw?oc=5",
+   "title": "ATEEZ, 'Đây chính là phong cách' làm rách AAA[★Ảnh]",
+   "text": "ATEEZ, 'Đây chính là phong cách' làm rách AAA[★Ảnh] 스타뉴스",
+   "images": [],
+   "published": "2026-12-08T03:34:28Z",
+   "category": "press",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ Brings 'This Is the Style' Energy to AAA Red Carpet",
+   "summary_en": "ATEEZ turned heads at AAA with their stage presence and style, as captured in a photo report.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-09T03:17:00Z",
+   "img_hash": [],
+   "topic": "t9c3e3f65af"
   },
   {
    "id": "news:ateezthisistruecoolpopularityateezshinesataaaphotos",
