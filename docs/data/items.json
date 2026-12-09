@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-09T01:17:00Z",
+ "updated": "2026-12-09T01:17:39Z",
  "items": [
+  {
+   "id": "news:officialateezsdoublecelebrationworldtourincheonshowsellsoutallseats",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5pNHBFNUhXejBEUDRVbzdBX2JpUU9ubmxpUHZPZTZPdy1VYlpTcDhWNmxUWnlkdVVjMzc0WEs0Q21femQyOFBQWGstMnRJbzJCN1BuX3pDeTR4VGctZ3kwZkt2TEo3M0ROOUJGczFpUVpvMjRpZHA5bw?oc=5",
+   "title": "[Official] ATEEZ's Double Celebration: World Tour Incheon Show Sells Out All Seats",
+   "text": "[Official] ATEEZ's Double Celebration: World Tour Incheon Show Sells Out All Seats 스타뉴스",
+   "images": [],
+   "published": "2026-12-08T22:20:07Z",
+   "category": "tour",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ's World Tour Incheon Show Sells Out All Seats",
+   "summary_en": "Official news confirms that ATEEZ's Incheon stop on their world tour, which is part of the group's double celebration, has sold out every seat.",
+   "ai": "en",
+   "category_label": "Concert/Tour",
+   "fetched": "2026-12-09T01:17:39Z",
+   "img_hash": [],
+   "topic": "t14a85f41ac"
+  },
   {
    "id": "kq:6b17d4dbb7b2ed0fb77b8298",
    "source": "kq",
@@ -1752,6 +1774,30 @@
    "fetched": "2026-12-06T11:47:51Z",
    "img_hash": [],
    "topic": "t924c32a440"
+  },
+  {
+   "id": "news:minkithankyouateezphoto",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01OURmaHptaXMxLUZIV0o0R28wMWNGVlVXZlgzczlQQVBOZTlwS1J4M3lXSW0weVEzUjZlMGFBeG5GTjNxVGJsQUVWSVo1QlFMS0tkNVJ4RjMzME1lVXBDeE9rdlJLTzZodU11dDFFRWp5ZEU0WmRheA?oc=5",
+   "title": "Min-ki, thank you, ATEEZ! [★Photo]",
+   "text": "Min-ki, thank you, ATEEZ! [★Photo] 스타뉴스",
+   "images": [],
+   "published": "2026-12-06T11:19:59Z",
+   "category": "press",
+   "members": [
+    "Mingi"
+   ],
+   "events": [],
+   "title_en": "Mingi says thank you to ATEEZ fans in event photos",
+   "summary_en": "A photo feature shows Mingi with a thank-you message for ATEEZ and their fans.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-09T01:17:39Z",
+   "img_hash": [],
+   "topic": "tbe2fe2dcc1"
   },
   {
    "id": "news:ateezsseonghwawhowonthelistenerschoiceawardshoutedouttoleaderhongjoongthankyoufo",
