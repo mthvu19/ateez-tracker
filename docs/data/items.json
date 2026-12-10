@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:17:01Z",
+ "updated": "2026-12-10T22:32:49Z",
  "items": [
   {
    "id": "x:2131024706132418718",
@@ -224,6 +224,54 @@
    "fetched": "2026-12-10T17:59:58Z",
    "img_hash": [],
    "topic": "tef69e6fdb1"
+  },
+  {
+   "id": "news:photoateezssangivesaromanticgreeting",
+   "source": "news",
+   "platform": "News",
+   "account": "Chosunbiz",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdVEydTBWeXFhVjY4SUdxRWFrU2l5c1loYU5vZndBOXJYUjlqR0NDaWVjSW41bUFZQndqNmJ5RHBtWl90Mkc2WHJ4ejNMNWRMWGE0Q1ZHdmdTVkhLc1pMX1FMSFpMNUNoM1Rqa0JVSk9IaEdEaHc4MFM0VzlTazhVRzdfc9IBlwFBVV95cUxOZXI2UnFlZVhwb1JwN2I0VXJGZkpqSTlSZUtqUUlnV0VMb1VNd0Zmc2dlRmhVVUI3OHhlb0g3U0hwMFNpdXYtbHhIUmJEOFRDSFlMeUlzNXg1SjdhektBR014UXRvb0ZqOHpCODFQYzA0V1g5bTFoZUUyTWJaQW9NbXhMX2d5VEFiM2FXQmhUVk1STWp6bHdB?oc=5",
+   "title": "[Photo] ATEEZ's San gives a romantic greeting",
+   "text": "[Photo] ATEEZ's San gives a romantic greeting Chosunbiz",
+   "images": [],
+   "published": "2026-12-10T12:22:00Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "[Photo] ATEEZ's San gives a romantic greeting",
+   "summary_en": "Chosunbiz shared a photo of San giving a romantic greeting. Fans are sharing the picture across social media.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-10T22:32:49Z",
+   "img_hash": [],
+   "topic": "t324d447e79"
+  },
+  {
+   "id": "news:photoateezssanflashesagentlemanlysmile",
+   "source": "news",
+   "platform": "News",
+   "account": "Chosunbiz",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc2E0bGswSWVRbHp0ZlNhUUhDQkNCSkhHYmY3cjdEUHRpWkVVaUVxTmpfT0sxZWlaNjRLenkyOFE3M1RWNDdaX2IzMm5tWGxEU0ZDV1JOaFFRY0tqOWtrNktLeHdwTjQtbTFrVEl1RTJoVjhzb0RhalVhWFJmX0oxdFVkWdIBlwFBVV95cUxNa1NoOGZ1RV80aHl4TjlSQmt6SUJhalRmVlpnVWVGOXlTYzVxUjFKVk1nQmhib3ZGVUFVS3V3a2NXeXhLTEFPeDZQZ3hKd21HN3AtTm0yeUxvV3VtR0NpNndVMUY2VEk0cjdQYXBBNHpQVXlCTi10VTFSdmQ1dUFJQnBfbFRKWGxYLUFMc2pNcEpOR3hkeXNv?oc=5",
+   "title": "[Photo] ATEEZ’s San flashes a gentlemanly smile",
+   "text": "[Photo] ATEEZ’s San flashes a gentlemanly smile Chosunbiz",
+   "images": [],
+   "published": "2026-12-10T12:21:00Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "[Photo] ATEEZ's San flashes a gentlemanly smile",
+   "summary_en": "Chosunbiz released a photo of San with a gentlemanly smile. The picture has drawn positive reactions from fans.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-10T22:32:49Z",
+   "img_hash": [],
+   "topic": "t49b90e4a3c"
   },
   {
    "id": "x:2130999569110753462",
@@ -576,6 +624,30 @@
     "33332c4f15a4c484"
    ],
    "topic": "tf5ae9d8c8a"
+  },
+  {
+   "id": "news:ateezssanmakesaheart",
+   "source": "news",
+   "platform": "News",
+   "account": "스포츠조선",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbndHelVubmhBcWo4cFRtUzFUelVjdFNxc1pCbUloUkVvaE4zaDVOYlV0cFF1ZmtGVnpEUE0yMFd5cTBFTGljT1laeGI4UWlwRlFWYXEtTFNJTl9nU2VDUlRnMHJ0UWU2V1dqUE0zOGJseEJ2TmYxakozUDRINVhRWkNqcw?oc=5",
+   "title": "ATEEZ’s San Makes a Heart",
+   "text": "ATEEZ’s San Makes a Heart 스포츠조선",
+   "images": [],
+   "published": "2026-12-10T11:13:54Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "ATEEZ's San makes a heart",
+   "summary_en": "Sports Chosun reported that San made a heart gesture, drawing attention from fans and media.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-10T22:32:49Z",
+   "img_hash": [],
+   "topic": "t24f89e46f8"
   },
   {
    "id": "x:2130981959639998810",
