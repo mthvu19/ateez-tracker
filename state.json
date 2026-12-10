@@ -27,6 +27,7 @@
   "x:2128462180475670871|Radio Star broadcast with San|2026-12-09T13:30:00Z",
   "x:2128467356863054055|Radio Star episode broadcast (SAN segment)|2026-12-09T13:30:00Z",
   "x:2128700824394006774|Music Plant application period for GOLDENHOUR Part 6 unit video call fansign|2026-12-06T14:59:00Z",
+  "x:2129835232111333709|QUAIMO 'WOO' single release|2026-12-11T03:00:00Z",
   "x:2129844090548183422|Result announcement|2026-12-10T08:00:00Z",
   "x:2129844090548183422|Sale ends|2026-12-09T14:59:00Z",
   "x:2130534190357914036|MBC Radio Star broadcast featuring San|2026-12-09T13:30:00Z",
@@ -44,15 +45,15 @@
   "ateez_charts": "1137652191886565376"
  },
  "x_since": {
-  "ATEEZofficial": "2130681542435598351",
-  "ATEEZofficialjp": "2130681882086154316",
+  "ATEEZofficial": "2130859007049073141",
+  "ATEEZofficialjp": "2130860068425900417",
   "ATEEZstaff": "2121650164746322402",
-  "ATEEZUD": "2130683233050513579",
-  "1024updates": "2130681478157643828",
-  "ateez_charts": "2130696186591842501",
+  "ATEEZUD": "2130836348861133001",
+  "1024updates": "2130835598919495828",
+  "ateez_charts": "2130811837717574080",
   "kqent": "2130681946284216376"
  },
- "x_reads_total": 527,
+ "x_reads_total": 566,
  "dropped_ids": [
   "news:10만석매진디즈니생중계aaa2026첫날에이티즈라이즈대상역대급",
   "news:11월정상은에이티즈한터차트월간월드음반2관왕",
@@ -452,7 +453,15 @@
   "news:에이티즈최산라스나와서작정했다턱걸이리본풀기챌린지까지",
   "news:에이티즈최산철봉매달려입으로빨간리본풀수있다고",
   "news:에이티즈최산철봉매달린채입으로리본풀어",
-  "news:입으로꽉묶인매듭까지풀더니에이티즈최산북부대공파워뒤반전뒷정리"
+  "news:입으로꽉묶인매듭까지풀더니에이티즈최산북부대공파워뒤반전뒷정리",
+  "news:ateezchoisanshowsoffphysicalstrengthonradiostar",
+  "news:ateezschoisandeniesracismclaimsovercontroversialoutfitsaysitwashischoice",
+  "news:ateezschoisanshareshowworkoutsandbadchallengeboostedhisfame",
+  "news:ateezssanstunswithjawdroppingpullupchallengeonradiostar",
+  "news:ateezsyeosanglooksstraightoutofacomicbook",
+  "x:2129818189085237370",
+  "x:2130822427198546174",
+  "x:2130835598919495828"
  ],
  "x_repost_init": {
   "ATEEZofficial": true,

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:17:00Z",
+ "updated": "2026-12-10T03:17:01Z",
  "events": [
   {
    "label": "ATEEZ 2027 SEASON'S GREETINGS pre-orders (UNIVERSAL MUSIC STORE)",
@@ -617,6 +617,28 @@
    "members": []
   },
   {
+   "label": "Video call signing sign-up period",
+   "start": "2026-12-10T02:00:00Z",
+   "end": "2026-12-13T15:59:00Z",
+   "has_time": true,
+   "item_id": "x:2130849614475706606",
+   "title": "ATEEZ Online Video Call Signing Sign-Up Runs Through December 13",
+   "url": "https://x.com/KMStation/status/2130849614475706606",
+   "category": "event",
+   "members": []
+  },
+  {
+   "label": "GOLDEN HOUR : Part.6 lucky draw (open now)",
+   "start": "2026-12-10T02:00:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2130844953710584262",
+   "title": "GOLDEN HOUR : Part.6 Lucky Draw Is Now Open on WithMuu",
+   "url": "https://x.com/Withmuu_twt/status/2130844953710584262",
+   "category": "event",
+   "members": []
+  },
+  {
    "label": "Withmuu online lucky draw",
    "start": "2026-12-10T02:00:00Z",
    "end": "2026-12-13T14:59:00Z",
@@ -729,6 +751,28 @@
    "members": []
   },
   {
+   "label": "Video call signing lucky draw results announced",
+   "start": "2026-12-14T15:00:00Z",
+   "end": null,
+   "has_time": false,
+   "item_id": "x:2130849614475706606",
+   "title": "ATEEZ Online Video Call Signing Sign-Up Runs Through December 13",
+   "url": "https://x.com/KMStation/status/2130849614475706606",
+   "category": "event",
+   "members": []
+  },
+  {
+   "label": "Upgrade ticket lottery application period",
+   "start": "2026-12-15T03:00:00Z",
+   "end": "2026-12-21T14:59:00Z",
+   "has_time": true,
+   "item_id": "x:2130860068425900417",
+   "title": "Upgrade ticket lottery open for 2027 ATEEZ WORLD TOUR [ZERO TO ALL] in Japan",
+   "url": "https://x.com/ATEEZofficialjp/status/2130860068425900417",
+   "category": "tour",
+   "members": []
+  },
+  {
    "label": "POCAALBUM Fave Shot event deadline",
    "start": "2026-12-16T14:59:00Z",
    "end": null,
@@ -775,17 +819,6 @@
    "members": []
   },
   {
-   "label": "GOLDEN HOUR : Part.6 Meet & Call event",
-   "start": "2026-12-20T10:00:00Z",
-   "end": null,
-   "has_time": true,
-   "item_id": "x:2129818189085237370",
-   "title": "ATEEZ Meet & Call Event Set for GOLDEN HOUR : Part.6 Release",
-   "url": "https://x.com/hellolivetv/status/2129818189085237370",
-   "category": "event",
-   "members": []
-  },
-  {
    "label": "GOLDENHOUR Part 6 unit video call fansign (time TBA)",
    "start": "2026-12-20T15:00:00Z",
    "end": null,
@@ -793,6 +826,17 @@
    "item_id": "x:2128700824394006774",
    "title": "ATEEZ GOLDENHOUR Part 6 unit video call fansign via Music Plant, applications open Dec 4-6",
    "url": "https://x.com/musicplant_kr/status/2128700824394006774",
+   "category": "event",
+   "members": []
+  },
+  {
+   "label": "ATEEZ video call signing event",
+   "start": "2026-12-22T15:00:00Z",
+   "end": null,
+   "has_time": false,
+   "item_id": "x:2130849614475706606",
+   "title": "ATEEZ Online Video Call Signing Sign-Up Runs Through December 13",
+   "url": "https://x.com/KMStation/status/2130849614475706606",
    "category": "event",
    "members": []
   },
