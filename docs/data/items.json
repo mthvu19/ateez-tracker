@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-10T05:17:14Z",
+ "updated": "2026-12-10T05:41:19Z",
  "items": [
+  {
+   "id": "news:sonjunhoseekschoisansnumberafterateezstarcharmskimsohyun",
+   "source": "news",
+   "platform": "News",
+   "account": "Chosunbiz",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdmIyMWRYcWJhT0xLSUQwWnAtTFFTdTFVelU0TTM2eG13UWlELUJxdk12cTNTSnNDcHFVWG1rejhNVEx3YTF5Mkk1OGxlM1pIZHdqWUdNU2NsaG1JV1JEdWtiQXUtQlY4eEpxTzh0eEt5ZjBfaTNWZ05zSzZZODhSSkdoQjlZdC1p0gGcAUFVX3lxTFBlNXhFaFY0M291UUQxN1JjcVBQS2d0X09ibHI2U2IySlV0ZHNJNEpLaE1JbW12NjlyVl9velNFU3dReElRS2JRTzRyRHNvclZkRGhpcWhWRFluREs0a3BpdWRlX0dsSDNOalItX2hvR3FaY2E1b3NweGdlcTIxdjlydUZNbWZRZldCT0V6a28yN2VFZTlINUJpcEVDOA?oc=5",
+   "title": "Son Junho seeks Choi San’s number after ATEEZ star charms Kim So Hyun",
+   "text": "Son Junho seeks Choi San’s number after ATEEZ star charms Kim So Hyun Chosunbiz",
+   "images": [],
+   "published": "2026-12-10T05:20:00Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "Son Jun-ho Asks for Choi San's Number After Charming Kim So-hyun",
+   "summary_en": "Son Jun-ho reportedly wants Choi San's phone number after the ATEEZ member charmed Kim So-hyun. The report was published by Chosunbiz.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-10T05:41:19Z",
+   "img_hash": [],
+   "topic": "t5eb3bbd9a5"
+  },
+  {
+   "id": "news:kpopsbiggestsurprisesof2026ateezakmuthemomentsnobodysawcoming",
+   "source": "news",
+   "platform": "News",
+   "account": "Dojeon Media",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUTdNcUsyblBiNlBMX3JKUzNjcW9ra0hOU1k3eC13ZnM4UjV5MnJZTTRtRFRfX25oTkx0WXFvYUpsMjdHeFAzT2ZNeVZ1OHloN0RScDNjZG92OURVMS0zdUw3aGhJdXdaNTJqVGs1Mk1XNUR6ZTBraDViZllYaFgyRTRjaTNzQVc3cWVnWlUxTHlnVlpZLUI3dS1nekdHUzdyUFNOYzlJRnVKQ0U?oc=5",
+   "title": "K-Pop’s Biggest Surprises of 2026: ATEEZ, AKMU & the Moments Nobody Saw Coming",
+   "text": "K-Pop’s Biggest Surprises of 2026: ATEEZ, AKMU & the Moments Nobody Saw Coming Dojeon Media",
+   "images": [],
+   "published": "2026-12-10T04:59:45Z",
+   "category": "press",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ and AKMU Named Among K-Pop's Biggest Surprises of 2026",
+   "summary_en": "A Dojeon Media feature looks back at the biggest surprises in K-pop this year, with ATEEZ and AKMU among the highlighted moments.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-10T05:41:19Z",
+   "img_hash": [],
+   "topic": "t408df46b85"
+  },
   {
    "id": "x:2130860068425900417",
    "source": "x",
@@ -463,6 +509,30 @@
    "fetched": "2026-12-10T03:17:01Z",
    "img_hash": [],
    "topic": "t66359844f9"
+  },
+  {
+   "id": "news:photoateezsyeosangstrikesastylishcheekheartpose",
+   "source": "news",
+   "platform": "News",
+   "account": "Chosunbiz",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYjBtdHN5R1JQSFlHcGlaYUtLdUZoTHZXNFMzUFFkLUVoakJ2R2xDYVRpWkVZZzFvRnJVSmRCZEZPVzZtbFNnbkdYTmktUkFKQ3pBZ203cUJfQUhLc0d1S2JYWFh2NlRVVDJOMktsM1Mzek4waE5kU3FHa3VGbjl4dzhKMNIBlwFBVV95cUxORjNPeHYyYUtMMlM4SFBIMTVpMWxTR2U5U1dYWGJhS3EzSVRmeFlyRTNGTmFzRjFzMUJJSFA4blF0QmRibDFoeE91R2VvOGZqSVNWUEU0eGlFUFc1NTNNdjQtZzJZNm9YRUlHR0lHeVJEbjhUVmVoclZBTUhiQ0kxY2tLWnFtdG9xWEE0Si1vWTllMXVROExZ?oc=5",
+   "title": "[Photo] ATEEZ’s Yeo-sang strikes a stylish cheek heart pose",
+   "text": "[Photo] ATEEZ’s Yeo-sang strikes a stylish cheek heart pose Chosunbiz",
+   "images": [],
+   "published": "2026-12-10T00:50:00Z",
+   "category": "press",
+   "members": [
+    "Yeosang"
+   ],
+   "events": [],
+   "title_en": "Yeosang Strikes a Stylish Cheek Heart Pose in New Photos",
+   "summary_en": "Chosunbiz shared photos of ATEEZ's Yeosang striking a stylish cheek heart pose.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-10T05:41:19Z",
+   "img_hash": [],
+   "topic": "tbfea137ca5"
   },
   {
    "id": "x:2130826159806124384",
