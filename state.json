@@ -53,15 +53,15 @@
   "ateez_charts": "1137652191886565376"
  },
  "x_since": {
-  "ATEEZofficial": "2130859007049073141",
-  "ATEEZofficialjp": "2130860068425900417",
-  "ATEEZstaff": "2121650164746322402",
-  "ATEEZUD": "2130836348861133001",
-  "1024updates": "2130835598919495828",
+  "ATEEZofficial": "2130965751091560790",
+  "ATEEZofficialjp": "2130981954078265521",
+  "ATEEZstaff": "2130938065174892602",
+  "ATEEZUD": "2130970270781648993",
+  "1024updates": "2130981959639998810",
   "ateez_charts": "2130811837717574080",
-  "kqent": "2130681946284216376"
+  "kqent": "2130954787445510306"
  },
- "x_reads_total": 566,
+ "x_reads_total": 596,
  "dropped_ids": [
   "news:10만석매진디즈니생중계aaa2026첫날에이티즈라이즈대상역대급",
   "news:11월정상은에이티즈한터차트월간월드음반2관왕",
@@ -474,12 +474,21 @@
   "news:ateezwinsaaa2026grandprizeforalbumoftheyearvideo",
   "news:photoateezsyeosanglooksdashingeveninthemorning",
   "news:photoateezsyeosangwithachicgaze",
-  "news:sonjunhoseeksateezchoisansphonenumberafterradiostarappearance"
+  "news:sonjunhoseeksateezchoisansphonenumberafterradiostarappearance",
+  "news:사진에이티즈여상볼하트멋지게",
+  "news:연예가현장포토사진에이티즈여상아침에도훈훈",
+  "news:영상에이티즈ateez여상만화를찢고나온꽃미남",
+  "news:영상에이티즈여상깊은눈빛으로완성한감각적인홀리데이",
+  "news:영상에이티즈여상여심잡는눈빛",
+  "x:2130950764839530578",
+  "x:2130952624644239828",
+  "x:2130957072359657483",
+  "x:2130964196389253301"
  ],
  "x_repost_init": {
   "ATEEZofficial": true,
   "ATEEZofficialjp": true,
   "kqent": true
  },
- "x_event_since": "2130558066496348590"
+ "x_event_since": "2130926321232494833"
 }

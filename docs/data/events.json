@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:17:16Z",
+ "updated": "2026-12-10T11:17:00Z",
  "events": [
   {
    "label": "ATEEZ 2027 SEASON'S GREETINGS pre-orders (UNIVERSAL MUSIC STORE)",
@@ -672,6 +672,28 @@
    "members": []
   },
   {
+   "label": "Seven-Net pre-orders for 'AIM FOR MORE'",
+   "start": "2026-12-10T09:00:03Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2130950661479006412",
+   "title": "Seven-Net opens pre-orders for ATEEZ's 'AIM FOR MORE' with marker charm bonus",
+   "url": "https://x.com/7_netshopping/status/2130950661479006412",
+   "category": "release",
+   "members": []
+  },
+  {
+   "label": "CDJapan pre-orders for 'AIM FOR MORE'",
+   "start": "2026-12-10T09:09:25Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2130953018082521559",
+   "title": "CDJapan opens pre-orders for ATEEZ's new Japanese single 'AIM FOR MORE'",
+   "url": "https://x.com/CDJapan/status/2130953018082521559",
+   "category": "release",
+   "members": []
+  },
+  {
    "label": "QUAIMO 'WOO' single release",
    "start": "2026-12-11T03:00:00Z",
    "end": null,
@@ -751,6 +773,39 @@
    "members": []
   },
   {
+   "label": "Fromm ONE ON ONE VIDEO CALL sale closes",
+   "start": "2026-12-12T14:59:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2130926321232494833",
+   "title": "Fromm opens sales for ATEEZ one-on-one video call fansign",
+   "url": "https://x.com/fansign_info/status/2130926321232494833",
+   "category": "event",
+   "members": []
+  },
+  {
+   "label": "Fromm Store fansign registration deadline",
+   "start": "2026-12-12T14:59:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2130905357861941251",
+   "title": "Fromm Store Opens 1:1 Video Call Fansign for GOLDEN HOUR: Part.6",
+   "url": "https://x.com/fromm_store/status/2130905357861941251",
+   "category": "event",
+   "members": []
+  },
+  {
+   "label": "Fromm ONE ON ONE VIDEO CALL result announcement",
+   "start": "2026-12-14T08:00:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2130926321232494833",
+   "title": "Fromm opens sales for ATEEZ one-on-one video call fansign",
+   "url": "https://x.com/fansign_info/status/2130926321232494833",
+   "category": "event",
+   "members": []
+  },
+  {
    "label": "Video call signing lucky draw results announced",
    "start": "2026-12-14T15:00:00Z",
    "end": null,
@@ -819,6 +874,17 @@
    "members": []
   },
   {
+   "label": "Fromm ONE ON ONE VIDEO CALL event date",
+   "start": "2026-12-20T15:00:00Z",
+   "end": null,
+   "has_time": false,
+   "item_id": "x:2130926321232494833",
+   "title": "Fromm opens sales for ATEEZ one-on-one video call fansign",
+   "url": "https://x.com/fansign_info/status/2130926321232494833",
+   "category": "event",
+   "members": []
+  },
+  {
    "label": "GOLDENHOUR Part 6 unit video call fansign (time TBA)",
    "start": "2026-12-20T15:00:00Z",
    "end": null,
@@ -838,6 +904,17 @@
    "title": "ATEEZ Online Video Call Signing Sign-Up Runs Through December 13",
    "url": "https://x.com/KMStation/status/2130849614475706606",
    "category": "event",
+   "members": []
+  },
+  {
+   "label": "2026 SBS Gayo Daejeon live broadcast",
+   "start": "2026-12-24T15:00:00Z",
+   "end": null,
+   "has_time": false,
+   "item_id": "x:2130938065174892602",
+   "title": "ATEEZ to appear on 2026 SBS Gayo Daejeon live broadcast",
+   "url": "https://x.com/ATEEZstaff/status/2130938065174892602",
+   "category": "schedule",
    "members": []
   },
   {
@@ -987,6 +1064,50 @@
    "title": "ATEEZ announces 2027 world tour ZERO TO ALL",
    "url": "https://ateez.kqent.com/contents/6ac915ceb899027df4664814",
    "category": "tour",
+   "members": []
+  },
+  {
+   "label": "JAPAN 6TH SINGLE AIM FOR MORE release",
+   "start": "2027-02-09T15:00:00Z",
+   "end": null,
+   "has_time": false,
+   "item_id": "x:2130965441644531741",
+   "title": "TSUTAYA Hirakata Yahoo! Store Offers B2 Poster Bonus for AIM FOR MORE",
+   "url": "https://x.com/TSUTAYA_Music/status/2130965441644531741",
+   "category": "event",
+   "members": []
+  },
+  {
+   "label": "'AIM FOR MORE' Japanese single release",
+   "start": "2027-02-09T15:00:00Z",
+   "end": null,
+   "has_time": false,
+   "item_id": "x:2130953164417556611",
+   "title": "Tower Records confirms February 10, 2027 release for ATEEZ's 'AIM FOR MORE'",
+   "url": "https://x.com/TOWER_KPop/status/2130953164417556611",
+   "category": "release",
+   "members": []
+  },
+  {
+   "label": "AIM FOR MORE Japan 6th single release",
+   "start": "2027-02-09T15:00:00Z",
+   "end": null,
+   "has_time": false,
+   "item_id": "x:2130951357201101285",
+   "title": "ATEEZ's 6th Japanese single 'AIM FOR MORE' set for February 10, 2027",
+   "url": "https://x.com/UM_STORE_JP/status/2130951357201101285",
+   "category": "release",
+   "members": []
+  },
+  {
+   "label": "AIM FOR MORE release showcase in Tokyo",
+   "start": "2027-02-09T15:00:00Z",
+   "end": null,
+   "has_time": false,
+   "item_id": "x:2130951024299172036",
+   "title": "ATEEZ Japan to hold showcase in Tokyo for 'AIM FOR MORE' release",
+   "url": "https://x.com/ATEEZofficialjp/status/2130951024299172036",
+   "category": "event",
    "members": []
   },
   {

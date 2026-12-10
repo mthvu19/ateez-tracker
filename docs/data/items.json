@@ -1,6 +1,733 @@
 {
- "updated": "2026-12-10T10:17:16Z",
+ "updated": "2026-12-10T11:17:00Z",
  "items": [
+  {
+   "id": "x:2130981959639998810",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2130981959639998810",
+   "title": "[🎬] 석화 님과 해, 쩌는 짓 😎",
+   "text": "[🎬] 석화 님과 해, 쩌는 짓 😎\n\n#ATEEZ #에이티즈 #SEONGHWA",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2130981927268343808/img/XfCGglZqoEOek6vt.jpg"
+   ],
+   "published": "2026-12-10T11:04:25Z",
+   "category": "video",
+   "members": [
+    "Seonghwa"
+   ],
+   "events": [],
+   "title_en": "New video clip shows Seonghwa doing cool stunts with 'Hae'",
+   "summary_en": "A new video clip posted by 1024updates features Seonghwa and a person referred to as 'Hae' doing something cool, according to the caption. The post includes no further details.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [
+    "2c01cc8aa3a36048"
+   ],
+   "topic": "tc3e82de80f"
+  },
+  {
+   "id": "yt:4lWVcHnUsiQ",
+   "source": "youtube",
+   "platform": "YouTube",
+   "account": "ATEEZ",
+   "tier": "official",
+   "url": "https://www.youtube.com/shorts/4lWVcHnUsiQ",
+   "title": "석화 님과 해, 쩌는 짓 😎 #Shorts",
+   "text": "석화 님과 해, 쩌는 짓 😎\n\n#WEi\n#ATEEZ #에이티즈 \n#GOLDENHOUR_Part6 #Drip",
+   "images": [
+    "https://i1.ytimg.com/vi/4lWVcHnUsiQ/hqdefault.jpg"
+   ],
+   "published": "2026-12-10T11:00:33Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "New Shorts clip of 석화 and 해 showing off their cool side",
+   "summary_en": "ATEEZ's YouTube channel posted a Shorts video of 석화 and 해 doing something impressively cool. The post is tagged with GOLDEN HOUR : Part.6 and Drip.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-10T11:17:00Z",
+   "topic": "tc3e82de80f"
+  },
+  {
+   "id": "x:2130970270781648993",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2130970270781648993",
+   "title": "[📷] 261210 IG Story: HONGJOONG",
+   "text": "[📷] 261210 IG Story: HONGJOONG\n.\n#ATEEZ #에이티즈 #HONGJOONG @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HZK6KdKakAAYAjI.jpg"
+   ],
+   "published": "2026-12-10T10:17:58Z",
+   "category": "sns",
+   "members": [
+    "Hongjoong"
+   ],
+   "events": [],
+   "title_en": "Hongjoong posts a new Instagram Story",
+   "summary_en": "Hongjoong shared an Instagram Story on December 10, 2026. The post had no caption beyond hashtags.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [
+    "c3e3e3323c79f63e"
+   ],
+   "topic": "tbb34f16a5a"
+  },
+  {
+   "id": "x:2130966495014666260",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2130966495014666260",
+   "title": "",
+   "text": "",
+   "images": [
+    "https://pbs.twimg.com/media/HZK2uzxaQAAdZoT.jpg",
+    "https://pbs.twimg.com/media/HZK2uzwacAAsLsg.jpg",
+    "https://pbs.twimg.com/media/HZK2uzxbUAA8uzI.jpg",
+    "https://pbs.twimg.com/media/HZK2uzwaIAAret-.jpg"
+   ],
+   "published": "2026-12-10T10:02:58Z",
+   "category": "sns",
+   "members": [],
+   "events": [],
+   "title_en": "Untitled post from 1024updates with no text",
+   "summary_en": "This post from 1024updates has no title or text, so its content could not be identified.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [
+    "c68c0f0307058d0e",
+    "c55d582c8f4f0f8e",
+    "7955737969713226",
+    "16703839391999b9"
+   ],
+   "topic": "tfed50bfa95"
+  },
+  {
+   "id": "x:2130966485170561459",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2130966485170561459",
+   "title": "",
+   "text": "",
+   "images": [
+    "https://pbs.twimg.com/media/HZK2uP1b0AAva0S.jpg",
+    "https://pbs.twimg.com/media/HZK2uPvaMAAazjW.jpg",
+    "https://pbs.twimg.com/media/HZK2uPxbEAAfn-u.jpg",
+    "https://pbs.twimg.com/media/HZK2uPxaMAAYmgV.jpg"
+   ],
+   "published": "2026-12-10T10:02:56Z",
+   "category": "sns",
+   "members": [],
+   "events": [],
+   "title_en": "Untitled post from 1024updates with no text",
+   "summary_en": "This post from 1024updates has no title or text, so its content could not be identified.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [
+    "38e36777b4703880",
+    "3331333777969eca",
+    "738d0e62e8b2b671",
+    "20f8c9c8d0d0b424"
+   ],
+   "topic": "tfed50bfa95"
+  },
+  {
+   "id": "x:2130966475519488297",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2130966475519488297",
+   "title": "",
+   "text": "",
+   "images": [
+    "https://pbs.twimg.com/media/HZK2tnYbQAAjK0K.jpg",
+    "https://pbs.twimg.com/media/HZK2tnTawAAlzYQ.jpg",
+    "https://pbs.twimg.com/media/HZK2tnXaUAADeiF.jpg",
+    "https://pbs.twimg.com/media/HZK2tnNaYAAhoEE.jpg"
+   ],
+   "published": "2026-12-10T10:02:53Z",
+   "category": "sns",
+   "members": [],
+   "events": [],
+   "title_en": "Untitled post from 1024updates with no text",
+   "summary_en": "This post from 1024updates has no title or text, so its content could not be identified.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [
+    "c34bcb89cdcccce4",
+    "73e58d1f3b6b4949",
+    "a0f9a8ece4e4c4d4",
+    "cceece0ad1e931b1"
+   ],
+   "topic": "tfed50bfa95"
+  },
+  {
+   "id": "x:2130966464664682957",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2130966464664682957",
+   "title": "",
+   "text": "",
+   "images": [
+    "https://pbs.twimg.com/media/HZK2tCBbgAEhTm1.jpg",
+    "https://pbs.twimg.com/media/HZK2tBxawAABnvQ.jpg",
+    "https://pbs.twimg.com/media/HZK2tB0bEAAV82q.jpg",
+    "https://pbs.twimg.com/media/HZK2tCwaEAAkocd.jpg"
+   ],
+   "published": "2026-12-10T10:02:51Z",
+   "category": "official",
+   "members": [],
+   "events": [],
+   "title_en": "Update from @1024updates with no text content",
+   "summary_en": "This post from @1024updates has no title or text, so its content could not be identified.",
+   "ai": "en",
+   "category_label": "Official Announcement",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [
+    "3f737bc99ca8d91a",
+    "f8700c6692393934",
+    "37b795e0f2727652",
+    "e5c3c3db99f95969"
+   ],
+   "topic": "tfed50bfa95"
+  },
+  {
+   "id": "x:2130966454669652208",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2130966454669652208",
+   "title": "",
+   "text": "",
+   "images": [
+    "https://pbs.twimg.com/media/HZK2sZRbcAAS9V1.jpg",
+    "https://pbs.twimg.com/media/HZK2sZObwAAAEB1.jpg",
+    "https://pbs.twimg.com/media/HZK2sZTaMAAXnyG.jpg",
+    "https://pbs.twimg.com/media/HZK2sZPaAAAcjZz.jpg"
+   ],
+   "published": "2026-12-10T10:02:48Z",
+   "category": "official",
+   "members": [],
+   "events": [],
+   "title_en": "Update from @1024updates with no text content",
+   "summary_en": "This post from @1024updates has no title or text, so its content could not be identified.",
+   "ai": "en",
+   "category_label": "Official Announcement",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [
+    "d79c9c8c8fcb4e5c",
+    "b9f0e4ecf81e9fc9",
+    "f388ccc8e0d8d0d0",
+    "d0181a0e0c080b66"
+   ],
+   "topic": "tfed50bfa95"
+  },
+  {
+   "id": "x:2130966443709853916",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2130966443709853916",
+   "title": "",
+   "text": "",
+   "images": [
+    "https://pbs.twimg.com/media/HZK2r2GboAAH7YM.jpg",
+    "https://pbs.twimg.com/media/HZK2r17aAAAnHLn.jpg",
+    "https://pbs.twimg.com/media/HZK2r2CbQAAtOsB.jpg",
+    "https://pbs.twimg.com/media/HZK2r2AbAAA324q.jpg"
+   ],
+   "published": "2026-12-10T10:02:46Z",
+   "category": "official",
+   "members": [],
+   "events": [],
+   "title_en": "Update from @1024updates with no text content",
+   "summary_en": "This post from @1024updates has no title or text, so its content could not be identified.",
+   "ai": "en",
+   "category_label": "Official Announcement",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [
+    "2d3d6562e8f8d0f0",
+    "d3898e88385231ef",
+    "480c4d0802020244",
+    "460ece1efc6c74e4"
+   ],
+   "topic": "tfed50bfa95"
+  },
+  {
+   "id": "x:2130966434432041372",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2130966434432041372",
+   "title": "[📷] GOLDEN HOUR : Part.6 'UP' MV Behind Photo",
+   "text": "[📷] GOLDEN HOUR : Part.6 'UP' MV Behind Photo\n\n#ATEEZ #에이티즈 @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HZK2rSMaMAAnOmn.jpg",
+    "https://pbs.twimg.com/media/HZK2rSMasAAY2I-.jpg"
+   ],
+   "published": "2026-12-10T10:02:44Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "Behind-the-scenes photo from the 'UP' MV for GOLDEN HOUR Part.6",
+   "summary_en": "ATEEZ shared a behind-the-scenes photo from the music video for 'UP', the title track of GOLDEN HOUR : Part.6.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [
+    "3272f0f0f8f0f4dc",
+    "0f8f2549c0c28694"
+   ],
+   "topic": "t898aeaa327"
+  },
+  {
+   "id": "x:2130965786202386729",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2130965786202386729",
+   "title": "San ranked #10 on Google Trends 2026 Year in Search 'K-pop Music and Artists' Category in South Korea",
+   "text": "San ranked #10 on Google Trends 2026 Year in Search 'K-pop Music and Artists' Category in South Korea\n\nHe is the only male K-pop idol on the Top 10 List\n\n#ATEEZ #에이티즈 #CHOISAN",
+   "images": [
+    "https://pbs.twimg.com/media/HZK2Fm0aIAE9vUj.jpg"
+   ],
+   "published": "2026-12-10T10:00:09Z",
+   "category": "charts",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San ranks #10 on Google Trends 2026 Year in Search K-pop chart in South Korea",
+   "summary_en": "San placed #10 in the K-pop Music and Artists category of Google Trends 2026 Year in Search in South Korea. He is the only male K-pop idol on the top 10 list.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [
+    "a8ccc0c8c0c0c0c8"
+   ],
+   "topic": "t105f428784"
+  },
+  {
+   "id": "x:2130965751091560790",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficial",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficial/status/2130965751091560790",
+   "title": "[📷] [GOLDEN HOUR : Part.6] ‘UP’ MV BEHIND PHOTO 📸",
+   "text": "[📷] [GOLDEN HOUR : Part.6] ‘UP’ MV BEHIND PHOTO 📸\n\nhttps://bit.ly/4jAQ7bj\n\n#ATEEZ #에이티즈 #ATINY_ZONE",
+   "images": [],
+   "published": "2026-12-10T10:00:01Z",
+   "category": "sns",
+   "members": [],
+   "events": [],
+   "title_en": "Behind-the-scenes photo from the UP MV for GOLDEN HOUR : Part.6",
+   "summary_en": "ATEEZ's official X account shared a behind-the-scenes photo from the music video shoot for UP, from GOLDEN HOUR : Part.6. The post links to more content.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [],
+   "topic": "t898aeaa327"
+  },
+  {
+   "id": "x:2130965441644531741",
+   "source": "x",
+   "platform": "X",
+   "account": "@TSUTAYA_Music (repost by @ATEEZofficialjp)",
+   "tier": "official",
+   "url": "https://x.com/TSUTAYA_Music/status/2130965441644531741",
+   "title": "【#ATEEZ】",
+   "text": "【#ATEEZ】\n\n2027年2月10日(水)発売\nJAPAN 6TH SINGLE「AIM FOR MORE」\n\n枚方 蔦屋書店Yahoo!店でご購入いただくと\n🎁B2サイズ告知ポスター（共通特典）\nをプレゼント！\n\n▼詳細はこちら\nhttps://store.shopping.yahoo.co.jp/hkt-tsutayabooks/ateez.html\n\n#에이티즈 #エイティーズ\n#AIM_FOR_MORE",
+   "images": [],
+   "published": "2026-12-10T09:58:47Z",
+   "category": "event",
+   "members": [],
+   "events": [
+    {
+     "label": "JAPAN 6TH SINGLE AIM FOR MORE release",
+     "start": "2027-02-09T15:00:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "TSUTAYA Hirakata Yahoo! Store Offers B2 Poster Bonus for AIM FOR MORE",
+   "summary_en": "Buyers of ATEEZ's JAPAN 6TH SINGLE AIM FOR MORE at TSUTAYA Hirakata Yahoo! Store will receive a B2 announcement poster as a shared bonus. The single releases February 10, 2027.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [],
+   "topic": "t439da66d5a"
+  },
+  {
+   "id": "x:2130954692398334096",
+   "source": "x",
+   "platform": "X",
+   "account": "@Neowing_info (repost by @ATEEZofficialjp)",
+   "tier": "official",
+   "url": "https://x.com/Neowing_info/status/2130954692398334096",
+   "title": "#ATEEZ",
+   "text": "#ATEEZ \n\nJAPAN 6TH SINGLE「AIM FOR MORE」予約開始！\n全4形態！発売は27年2月10日！\n\nNeowingのオリジナル特典は、メンバー別トレカ1枚（ネオウィング限定絵柄 / 全8種のうちランダム1枚）♪\n\nご予約はコチラ🔻\nhttps://www.neowing.co.jp/products?term.prodkey=UMCK-7344,UMCK-7343,UMCK-7342,UMCK-734,UMCK-5818\n\n#에이티즈 #エイティーズ\n#AIM_FOR_MORE\n#ネオウィング",
+   "images": [],
+   "published": "2026-12-10T09:16:04Z",
+   "category": "release",
+   "members": [],
+   "events": [
+    {
+     "label": "JAPAN 6TH SINGLE AIM FOR MORE release",
+     "start": "2027-02-09T15:00:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "AIM FOR MORE Pre-Orders Open in Japan with Four Versions and Neowing Bonus",
+   "summary_en": "Pre-orders for ATEEZ's JAPAN 6TH SINGLE AIM FOR MORE are now open in four versions. Neowing's exclusive bonus is one random member photocard out of eight designs, and the single releases February 10, 2027.",
+   "ai": "en",
+   "category_label": "Release",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [],
+   "topic": "t439da66d5a"
+  },
+  {
+   "id": "x:2130953164417556611",
+   "source": "x",
+   "platform": "X",
+   "account": "@TOWER_KPop (repost by @ATEEZofficialjp)",
+   "tier": "official",
+   "url": "https://x.com/TOWER_KPop/status/2130953164417556611",
+   "title": "#ATEEZ JAPAN 6TH SINGLE「AIM FOR MORE」",
+   "text": "#ATEEZ JAPAN 6TH SINGLE「AIM FOR MORE」\n2027年2月10日(水)発売決定🎉✨\n\n🎁タワレコ店舗特典🎁\nメンバー別トレカ（店舗限定絵柄/全8種のうちランダム1枚）\n※TOWER RECORDS ONLINEについては後日ご案内予定です。\n\n#ATINY のみなさまのご予約お待ちしております🙌❤️\n\n#エイティーズ\n#AIM_FOR_MORE",
+   "images": [
+    "https://pbs.twimg.com/media/HZJGYTSbEAAcTun.jpg"
+   ],
+   "published": "2026-12-10T09:10:00Z",
+   "category": "release",
+   "members": [],
+   "events": [
+    {
+     "label": "'AIM FOR MORE' Japanese single release",
+     "start": "2027-02-09T15:00:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "Tower Records confirms February 10, 2027 release for ATEEZ's 'AIM FOR MORE'",
+   "summary_en": "Tower Records has announced that ATEEZ's JAPAN 6TH SINGLE 'AIM FOR MORE' will release on Wednesday, February 10, 2027. Tower Records stores offer a random member trading card from eight store-exclusive designs, and Tower Records Online details will follow later.",
+   "ai": "en",
+   "category_label": "Release",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [
+    "a7c1899dc686e2e0"
+   ],
+   "topic": "t439da66d5a"
+  },
+  {
+   "id": "x:2130953018082521559",
+   "source": "x",
+   "platform": "X",
+   "account": "@CDJapan (repost by @ATEEZofficialjp)",
+   "tier": "official",
+   "url": "https://x.com/CDJapan/status/2130953018082521559",
+   "title": "Pre-orders are now open!",
+   "text": "Pre-orders are now open!\n\nATEEZ’s new Japanese single “AIM FOR MORE” arrives February 10, 2027!\n\nAvailable in 4 editions!\n\nCDJapan exclusive bonus: 1 member trading card (randomly selected from 8 exclusive designs, while supplies last).\n\nPre-order at CDJapan:\nhttps://t.co/i5oFSgkRbo\n\n#ATEEZ #에이티즈\n#AIM_FOR_MORE",
+   "images": [],
+   "published": "2026-12-10T09:09:25Z",
+   "category": "release",
+   "members": [],
+   "events": [
+    {
+     "label": "CDJapan pre-orders for 'AIM FOR MORE'",
+     "start": "2026-12-10T09:09:25Z",
+     "end": null,
+     "has_time": true
+    },
+    {
+     "label": "'AIM FOR MORE' Japanese single release",
+     "start": "2027-02-09T15:00:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "CDJapan opens pre-orders for ATEEZ's new Japanese single 'AIM FOR MORE'",
+   "summary_en": "CDJapan has opened pre-orders for ATEEZ's new Japanese single 'AIM FOR MORE', which arrives February 10, 2027 in four editions. CDJapan exclusive buyers receive a random member trading card from eight designs, while supplies last.",
+   "ai": "en",
+   "category_label": "Release",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [],
+   "topic": "t439da66d5a"
+  },
+  {
+   "id": "x:2130951485215433058",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficialjp",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficialjp/status/2130951485215433058",
+   "title": "[📢] ATEEZ JAPAN 6TH SINGLE「AIM FOR MORE」ご購入者対象",
+   "text": "[📢] ATEEZ JAPAN 6TH SINGLE「AIM FOR MORE」ご購入者対象\n2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN リハーサル観覧にご招待決定！\n\nhttps://ateez-official.jp/contents/1136322\n\n#ATEEZ #에이티즈 #エイティーズ\n#AIM_FOR_MORE",
+   "images": [],
+   "published": "2026-12-10T09:03:19Z",
+   "category": "event",
+   "members": [],
+   "events": [],
+   "title_en": "Buyers of 'AIM FOR MORE' can win invites to 2027 Japan tour rehearsal",
+   "summary_en": "ATEEZ Japan has announced that purchasers of the 6th single 'AIM FOR MORE' are invited to watch a rehearsal for the 2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN. Details are on the official site.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [],
+   "topic": "t5ceed08c2e"
+  },
+  {
+   "id": "x:2130951357201101285",
+   "source": "x",
+   "platform": "X",
+   "account": "@UM_STORE_JP (repost by @ATEEZofficialjp)",
+   "tier": "official",
+   "url": "https://x.com/UM_STORE_JP/status/2130951357201101285",
+   "title": "【#ATEEZ】",
+   "text": "【#ATEEZ】\nATEEZ JAPAN 6TH SINGLE\n「AIM FOR MORE」\n2027/2/10(水)リリース決定✨️\n\n限定特典付きで予約受付スタート📢\n\n🛒詳細＆ご予約\nhttps://t.co/8UB1wPqTOK\n※本商品は新サイトにてご予約を受け付けております。ご予約にあたっては新サイトでのアカウント有効化/新規会員登録が必要となります。\n\n🌍Click here to buy from outside of Japan\nhttps://t.co/4zrn6koMQC\n\n#에이티즈 #エイティーズ\n#AIM_FOR_MORE",
+   "images": [
+    "https://pbs.twimg.com/media/HZKo9gOaAAA4BKT.jpg"
+   ],
+   "published": "2026-12-10T09:02:49Z",
+   "category": "release",
+   "members": [],
+   "events": [
+    {
+     "label": "AIM FOR MORE Japan 6th single release",
+     "start": "2027-02-09T15:00:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "ATEEZ's 6th Japanese single 'AIM FOR MORE' set for February 10, 2027",
+   "summary_en": "ATEEZ's sixth Japanese single 'AIM FOR MORE' will be released on February 10, 2027, with pre-orders open for limited-benefit editions. Pre-orders are handled on the new official site and require account activation or sign-up, and fans outside Japan can buy through a separate link.",
+   "ai": "en",
+   "category_label": "Release",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [
+    "710f0f1f2b2bcaca"
+   ],
+   "topic": "t439da66d5a"
+  },
+  {
+   "id": "x:2130951024299172036",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficialjp",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficialjp/status/2130951024299172036",
+   "title": "[📢] ATEEZ JAPAN 6TH SINGLE「AIM FOR MORE」発売記念 ショーケース開催決定！",
+   "text": "[📢] ATEEZ JAPAN 6TH SINGLE「AIM FOR MORE」発売記念 ショーケース開催決定！\n\n📅 2027年2月10日 (水)\n📍 都内某所\n\nhttps://ateez-official.jp/contents/1135853\n\n#ATEEZ #에이티즈 #エイティーズ\n#AIM_FOR_MORE",
+   "images": [],
+   "published": "2026-12-10T09:01:30Z",
+   "category": "event",
+   "members": [],
+   "events": [
+    {
+     "label": "AIM FOR MORE release showcase in Tokyo",
+     "start": "2027-02-09T15:00:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "ATEEZ Japan to hold showcase in Tokyo for 'AIM FOR MORE' release",
+   "summary_en": "A release showcase for ATEEZ's Japanese 6th single 'AIM FOR MORE' will be held on February 10, 2027, at a location in Tokyo that has not been revealed. Details are on the official site.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [],
+   "topic": "tbac8d915bf"
+  },
+  {
+   "id": "x:2130950661479006412",
+   "source": "x",
+   "platform": "X",
+   "account": "@7_netshopping (repost by @ATEEZofficialjp)",
+   "tier": "official",
+   "url": "https://x.com/7_netshopping/status/2130950661479006412",
+   "title": "／",
+   "text": "／\n#ATEEZ\nJAPAN 6TH SINGLE「AIM FOR MORE」\n予約受付開始🎉\n＼\n\n【セブンネット限定特典】\n🎁マーカーチャーム（全8種のうちランダム1個）\n\n💿詳しくはこちら💿\nhttps://7net.omni7.jp/search?q=ateezaimformore&utm_source=twitter&utm_content=twitter&utm_medium=social&utm_campaign=tw261210_1\n\n#エイティーズ\n#AIM_FOR_MORE",
+   "images": [
+    "https://pbs.twimg.com/media/HZDmPpNbcAAE7a5.jpg"
+   ],
+   "published": "2026-12-10T09:00:03Z",
+   "category": "release",
+   "members": [],
+   "events": [
+    {
+     "label": "Seven-Net pre-orders for 'AIM FOR MORE'",
+     "start": "2026-12-10T09:00:03Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "Seven-Net opens pre-orders for ATEEZ's 'AIM FOR MORE' with marker charm bonus",
+   "summary_en": "Pre-orders for ATEEZ's Japanese 6th single 'AIM FOR MORE' are now open at Seven-Net. Seven-Net exclusive buyers get a random marker charm from a set of eight.",
+   "ai": "en",
+   "category_label": "Release",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [
+    "71f0dcdcf8c4c420"
+   ],
+   "topic": "t439da66d5a"
+  },
+  {
+   "id": "x:2130938065174892602",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZstaff",
+   "tier": "official",
+   "url": "https://x.com/ATEEZstaff/status/2130938065174892602",
+   "title": "[🔔] 261225 (금) ‘2026 SBS 가요대전’ 생방송 참여 안내",
+   "text": "[🔔] 261225 (금) ‘2026 SBS 가요대전’ 생방송 참여 안내\n\nhttps://bit.ly/4BjNy35\n\n#ATEEZ #에이티즈",
+   "images": [],
+   "published": "2026-12-10T08:10:00Z",
+   "category": "schedule",
+   "members": [],
+   "events": [
+    {
+     "label": "2026 SBS Gayo Daejeon live broadcast",
+     "start": "2026-12-24T15:00:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "ATEEZ to appear on 2026 SBS Gayo Daejeon live broadcast",
+   "summary_en": "ATEEZ will take part in the live broadcast of the 2026 SBS Gayo Daejeon on Friday, December 25. Participation details are available through the linked announcement.",
+   "ai": "en",
+   "category_label": "Schedule",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [],
+   "topic": "t4a578f9aaa"
+  },
+  {
+   "id": "x:2130926321232494833",
+   "source": "x",
+   "platform": "X",
+   "account": "@fansign_info",
+   "tier": "partner",
+   "url": "https://x.com/fansign_info/status/2130926321232494833",
+   "title": "#Ateez #에이티즈",
+   "text": "#Ateez #에이티즈\nhttps://buff.ly/5YCdNRP\n\n🛍️Store: Fromm\n😎Event: ONE ON ONE VIDEO CALL\n🕑Date: Dec 21 00:00 KST\n🌟Sale Ends: Dec 12 23:59 KST\n🥳Result: Dec 14 17:00 KST\nhttps://bit.ly/xfansigninfo\n\n#kpop #fansign #videocall",
+   "images": [
+    "https://pbs.twimg.com/media/HZKSMoDWsAA8_X0.jpg"
+   ],
+   "published": "2026-12-10T07:23:20Z",
+   "category": "event",
+   "members": [],
+   "events": [
+    {
+     "label": "Fromm ONE ON ONE VIDEO CALL sale closes",
+     "start": "2026-12-12T14:59:00Z",
+     "end": null,
+     "has_time": true
+    },
+    {
+     "label": "Fromm ONE ON ONE VIDEO CALL result announcement",
+     "start": "2026-12-14T08:00:00Z",
+     "end": null,
+     "has_time": true
+    },
+    {
+     "label": "Fromm ONE ON ONE VIDEO CALL event date",
+     "start": "2026-12-20T15:00:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "Fromm opens sales for ATEEZ one-on-one video call fansign",
+   "summary_en": "Fromm is selling a ONE ON ONE VIDEO CALL fansign event for ATEEZ. Sales close Dec 12 at 23:59 KST, winners are announced Dec 14 at 17:00 KST, and the video calls take place from Dec 21 at 00:00 KST.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [
+    "27270d0557b71713"
+   ],
+   "topic": "tcd57603c36"
+  },
+  {
+   "id": "news:에이티즈최산김소현손준호경계대상됐다번호아시는분공개수배",
+   "source": "news",
+   "platform": "News",
+   "account": "스포츠경향",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjMU9FUlRySkhYWEVtQzd1cGl3LVJiT2dhc3BEZkdyMW1FRmZGZVBDWjdqZnQxb3VKakZUSVJ2c0RGbWVkbExjSmZ6dWEtWm9RNjF2TVJfakJlUmdINUHSAWNBVV95cUxPRVVNWG1NbTJTdnF6bm96MjAxQ2FOaG5CcXF5dDV2Y0lyZlYyOE9TSU1ROHV1dWdFSDQ0MTBvQnBiN3JNdGZGZGh0eEFoOENvbXBUT2t4V2dvczRwNzlXdHRVYWs?oc=5",
+   "title": "에이티즈 최산, ‘김소현♥’손준호 경계 대상 됐다…“번호 아시는 분?” 공개수배",
+   "text": "에이티즈 최산, ‘김소현♥’손준호 경계 대상 됐다…“번호 아시는 분?” 공개수배 스포츠경향\n\n에이티즈 최산, 얼굴 2배 매너 자세 ‘훈훈’…비주얼에 센스까지 동아일보\n\n\"가슴 운동 3년\" 에이티즈 최산, BAD 챌린지→턱걸이 리본 풀기까지 \"남팬 인정 신기해\"('라스') Chosunbiz",
+   "images": [],
+   "published": "2026-12-10T07:13:00Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "ATEEZ's San shares his three-year chest workout on Radio Star",
+   "summary_en": "Several outlets covered San's appearance on the variety show Radio Star, where he talked about three years of chest training and showed off a BAD challenge and pull-up moves. The original headline also mentions unrelated celebrities, which is not part of San's news.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [],
+   "topic": "t6a88f3502d"
+  },
+  {
+   "id": "x:2130905357861941251",
+   "source": "x",
+   "platform": "X",
+   "account": "@fromm_store (repost by @ATEEZofficial)",
+   "tier": "official",
+   "url": "https://x.com/fromm_store/status/2130905357861941251",
+   "title": "#에이티즈 #ATEEZ 15TH MINI ALBUM [GOLDEN HOUR : Part.6] 1:1 VIDEO CALL FANSIGN EVENT OPEN🎉",
+   "text": "#에이티즈 #ATEEZ 15TH MINI ALBUM [GOLDEN HOUR : Part.6] 1:1 VIDEO CALL FANSIGN EVENT OPEN🎉\n\n🔗https://t.co/2Z9sbFh893\n\n🍿프롬스토어 단독 포토카드 8종 중 1종 증정 (팝콘 ver.)\n\n🖤당첨자 추첨, 요청 포즈 사인 폴라로이드 증정\n\n📆 ~ 12.12 23:59 (KST)",
+   "images": [
+    "https://pbs.twimg.com/media/HZFl6qJawAEnlhe.jpg",
+    "https://pbs.twimg.com/media/HZFl6qIagAATb1h.jpg",
+    "https://pbs.twimg.com/media/HZFl6qGbQAAUriG.jpg"
+   ],
+   "published": "2026-12-10T06:00:02Z",
+   "category": "event",
+   "members": [],
+   "events": [
+    {
+     "label": "Fromm Store fansign registration deadline",
+     "start": "2026-12-12T14:59:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "Fromm Store Opens 1:1 Video Call Fansign for GOLDEN HOUR: Part.6",
+   "summary_en": "Fromm Store is holding a 1:1 video call fansign event for the 15th mini album GOLDEN HOUR: Part.6. Buyers get one of 8 photocards (popcorn ver.), and winners receive a polaroid signed in a requested pose. Registration closes December 12 at 23:59 KST.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [
+    "6f6d25d7471b1b4c",
+    "9191989181858181",
+    "3169e9ece47171b0"
+   ],
+   "topic": "tcd57603c36"
+  },
   {
    "id": "news:sonjunhoseekschoisansnumberafterateezstarcharmskimsohyun",
    "source": "news",
@@ -46,6 +773,56 @@
    "fetched": "2026-12-10T05:41:19Z",
    "img_hash": [],
    "topic": "t408df46b85"
+  },
+  {
+   "id": "x:2130877673954214181",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2130877673954214181",
+   "title": "• mmm https://www.instagram.com/reel/DgwF9UnSY0j/?dmpr=d3ZmNGxxYzZpaTl5",
+   "text": "• mmm https://www.instagram.com/reel/DgwF9UnSY0j/?dmpr=d3ZmNGxxYzZpaTl5\n\n• Men Noblesse https://www.instagram.com/reel/Dgv-NCOzezZ/?jplx=MWJ0ZGFncXNkZmltaA==\n\n• tripgoing https://www.instagram.com/reel/DgwBXaFTdFR/?dmpr=djE3NXhyMHRkYzhx\n\n• cosmopolitan Korea https://www.instagram.com/reel/Dgv63Eno0TB/?knvt=N3c0dTV3cXM2cHd0\n\n#ATEEZ #에이티즈 #YEOSANG @ATEEZofficial",
+   "images": [],
+   "published": "2026-12-10T04:10:01Z",
+   "category": "sns",
+   "members": [
+    "Yeosang"
+   ],
+   "events": [],
+   "title_en": "Yeosang tagged in post linking to four Instagram reels",
+   "summary_en": "A post from the ATEEZ fan account ATEEZUD tags Yeosang and links to four Instagram reels from mmm, Men Noblesse, tripgoing and Cosmopolitan Korea.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [],
+   "topic": "tb63c304cc1"
+  },
+  {
+   "id": "x:2130860640025899084",
+   "source": "x",
+   "platform": "X",
+   "account": "@melon (repost by @ATEEZofficial)",
+   "tier": "official",
+   "url": "https://x.com/melon/status/2130860640025899084",
+   "title": "📢멜론 2026 연말결산 스케줄러 공개",
+   "text": "📢멜론 2026 연말결산 스케줄러 공개\n\n2026년을 대표하는 아티스트, ATEEZ(에이티즈) 🎉\n\n2026년의 마지막 페이지, 멜론으로 완성✨\n지금 스케줄 확인하고 100만원 받아가세요!\n🍈 https://kko.to/Melon2026\n\n#멜론 #Melon\n#멜론2026연말결산 #멜론연말결산 #연말결산\n#ATEEZ #에이티즈 @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HZJWbReagAE1ubZ.jpg"
+   ],
+   "published": "2026-12-10T03:02:20Z",
+   "category": "event",
+   "members": [],
+   "events": [],
+   "title_en": "Melon Unveils 2026 Year-End Scheduler Campaign Featuring ATEEZ",
+   "summary_en": "Melon named ATEEZ as a representative artist of 2026 in its year-end campaign. Fans can check the scheduler through the link for a chance to win 1 million won.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [
+    "81bbccca04544d0f"
+   ],
+   "topic": "t4db7e5e54b"
   },
   {
    "id": "x:2130860068425900417",
@@ -617,6 +1394,30 @@
    "topic": "t7e5a72c6f2"
   },
   {
+   "id": "news:에이티즈여상독보적인비주얼",
+   "source": "news",
+   "platform": "News",
+   "account": "뉴스1",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9vSktObHEtb3dMSzZiemxZcHU1eTBPWUhndEtvcmxrdGtNdVI0TXdENlc1QnFmcEhzS3d4T0psaFFpM1ZDa3Z6MkdQMA?oc=5",
+   "title": "에이티즈 여상, 독보적인 비주얼",
+   "text": "에이티즈 여상, 독보적인 비주얼 뉴스1\n\n[사진]에이티즈 여상, '날카로운 턱선' Chosunbiz\n\n[포토]여상, 시그니처 에이티즈 매일경제",
+   "images": [],
+   "published": "2026-12-10T00:33:55Z",
+   "category": "press",
+   "members": [
+    "Yeosang"
+   ],
+   "events": [],
+   "title_en": "ATEEZ's Yeosang stands out with his unmatched visuals",
+   "summary_en": "Multiple Korean outlets published photos of Yeosang, highlighting his sharp jawline and signature style.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [],
+   "topic": "tff5bef2de0"
+  },
+  {
    "id": "x:2130823234681745810",
    "source": "x",
    "platform": "X",
@@ -851,6 +1652,28 @@
     "d1d999ece0e4e3d2"
    ],
    "topic": "t7e5a72c6f2"
+  },
+  {
+   "id": "news:에이티즈리센느투바투베이비몬스터디어워즈20276개부문결선투표시작",
+   "source": "news",
+   "platform": "News",
+   "account": "싱글리스트",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SRGF6OU1IVU00S0YtOHlrSTEwajN5Z1pvZnF6TnVzSnRYLUZxVkZlcjh2ck5aQVdpQnNXOF82ZHhOWGotRlYtWEpRbUw0Q21WQ0s5cXV2MkVIVkVva2pjdTFHR3hyQQ?oc=5",
+   "title": "에이티즈·리센느·투바투·베이비몬스터, '디 어워즈 2027' 6개 부문 결선 투표 시작",
+   "text": "에이티즈·리센느·투바투·베이비몬스터, '디 어워즈 2027' 6개 부문 결선 투표 시작 싱글리스트",
+   "images": [],
+   "published": "2026-12-10T00:06:54Z",
+   "category": "press",
+   "members": [],
+   "events": [],
+   "title_en": "Final round voting opens for six categories at The Awards 2027",
+   "summary_en": "Voting for the final round of six categories at The Awards 2027 has started, with ATEEZ, RIIZE, TOMORROW X TOGETHER, and BABYMONSTER among the nominees.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-10T11:17:00Z",
+   "img_hash": [],
+   "topic": "t4dfe4e151d"
   },
   {
    "id": "x:2130811837717574080",
