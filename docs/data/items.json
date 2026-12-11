@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-11T12:00:34Z",
+ "updated": "2026-12-11T12:17:00Z",
  "items": [
+  {
+   "id": "yt:HiZmzn1mtL0",
+   "source": "youtube",
+   "platform": "YouTube",
+   "account": "ATEEZ",
+   "tier": "official",
+   "url": "https://www.youtube.com/shorts/HiZmzn1mtL0",
+   "title": "Yeah we go 🆙 w/ 김주형 님 #Shorts",
+   "text": "Yeah we go 🆙 w/ 김주형 님\n\n#DAILYDIRECTION \n#ATEEZ #에이티즈 \n#GOLDENHOUR_Part6 #UP",
+   "images": [
+    "https://i1.ytimg.com/vi/HiZmzn1mtL0/hqdefault.jpg"
+   ],
+   "published": "2026-12-11T12:00:07Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ's YouTube Short \"Yeah we go up\" Features 김주형",
+   "summary_en": "ATEEZ posted a new YouTube Short titled \"Yeah we go up 🆙 w/ 김주형 님,\" tagged #DAILYDIRECTION and #GOLDENHOUR_Part6 #UP. No upcoming dates were mentioned.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-11T12:17:00Z",
+   "topic": "taaf51eae68"
+  },
   {
    "id": "x:2131336248099021099",
    "source": "x",
