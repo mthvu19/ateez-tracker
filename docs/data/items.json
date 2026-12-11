@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:17:54Z",
+ "updated": "2026-12-11T12:00:34Z",
  "items": [
   {
    "id": "x:2131336248099021099",
@@ -292,6 +292,32 @@
    "fetched": "2026-12-11T11:17:01Z",
    "img_hash": [],
    "topic": "t54ba3996f3"
+  },
+  {
+   "id": "news:에이티즈인기만점",
+   "source": "news",
+   "platform": "News",
+   "account": "뉴스1",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5wQlgwNW5Id3p0NHNlVkNZMlJ0YXpXZTZFQlJ3X2FXblE4Y2tsOU91RV9lMHMtWDNab1JGRmd0eTEwaFJIanJtbUtqVQ?oc=5",
+   "title": "에이티즈, 인기만점",
+   "text": "에이티즈, 인기만점 뉴스1\n\n[포토] 에이티즈 윤호, 일본팬 만나러 떠나요 매일경제\n\n에이티즈 민기-여상 '다정하게'[엑's HD포토] 엑스포츠뉴스",
+   "images": [],
+   "published": "2026-12-11T06:55:40Z",
+   "category": "press",
+   "members": [
+    "Yunho",
+    "Mingi",
+    "Yeosang"
+   ],
+   "events": [],
+   "title_en": "ATEEZ Photo Roundup: Yunho Heads Out to Meet Japanese Fans",
+   "summary_en": "A roundup of recent ATEEZ photos includes Yunho leaving to meet fans in Japan and Mingi and Yeosang sharing a friendly moment. The photos come from several outlets.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-11T12:00:34Z",
+   "img_hash": [],
+   "topic": "tbc93dde982"
   },
   {
    "id": "x:2131277750942286324",
@@ -2263,6 +2289,30 @@
    "fetched": "2026-12-10T03:17:01Z",
    "img_hash": [],
    "topic": "tc4bd61dcd0"
+  },
+  {
+   "id": "news:포토에이티즈여상핸섬아이돌어벤져스",
+   "source": "news",
+   "platform": "News",
+   "account": "iMBC 연예",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9tNG9IaldMdEN6SnJXYmFQdUgyVi16RHFNRFk5SUlGMWl1amUwNmRnbEpDeUxoYW5HcXk5QlRvR3Y4dk9aeDRFUEVkczBpbXM?oc=5",
+   "title": "[포토] 에이티즈 여상, 핸섬 아이돌 어벤져스",
+   "text": "[포토] 에이티즈 여상, 핸섬 아이돌 어벤져스 iMBC 연예",
+   "images": [],
+   "published": "2026-12-10T01:34:00Z",
+   "category": "press",
+   "members": [
+    "Yeosang"
+   ],
+   "events": [],
+   "title_en": "Yeosang Shines as the Handsome Idol Avenger in New Photos",
+   "summary_en": "iMBC Entertainment has released new photos of Yeosang, dubbed a handsome idol Avengers-style member. No upcoming dates are mentioned.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-11T12:00:34Z",
+   "img_hash": [],
+   "topic": "t5ea5545d5d"
   },
   {
    "id": "x:2130836348861133001",
