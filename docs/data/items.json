@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:17:01Z",
+ "updated": "2026-12-11T11:17:54Z",
  "items": [
   {
    "id": "x:2131336248099021099",
@@ -96,6 +96,81 @@
    "fetched": "2026-12-11T11:17:01Z",
    "img_hash": [],
    "topic": "t487045f575"
+  },
+  {
+   "id": "news:ateezswooyoungandmingiflashvsignsmkphoto",
+   "source": "news",
+   "platform": "News",
+   "account": "매일경제",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5oUHNucXRiY3RYSC1UdldHd1VrNWRoMGVMRGJzMFZUNUpJVUt3RjN5OU0tYzktbllaNEdnb2NKbVBQQTBlNHAwdkhGVy1uWmRrZHBLZA?oc=5",
+   "title": "ATEEZ's Wooyoung and Mingi Flash V Signs [MK Photo]",
+   "text": "ATEEZ's Wooyoung and Mingi Flash V Signs [MK Photo] 매일경제",
+   "images": [],
+   "published": "2026-12-11T07:25:10Z",
+   "category": "press",
+   "members": [
+    "Wooyoung",
+    "Mingi"
+   ],
+   "events": [],
+   "title_en": "Wooyoung and Mingi flash V signs in new photos",
+   "summary_en": "Wooyoung and Mingi posed for MK Photo's camera, flashing V signs in a lighthearted set of pictures.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-11T11:17:54Z",
+   "img_hash": [],
+   "topic": "tda1b9be4dc"
+  },
+  {
+   "id": "news:ateezsseonghwaandwooyounglookhandsomeevenwithfacescoveredmkphoto",
+   "source": "news",
+   "platform": "News",
+   "account": "매일경제",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXOEJpdkdyMERLeEEyd3lQNFNfbENPSF9iTllJMk5ETk9KeC1KM2Z0YVZwaXFrMkpjeU5PbW01bUZyVGUyRHcxb2M0Tmc3VFRjVzFldg?oc=5",
+   "title": "ATEEZ's Seonghwa and Wooyoung Look Handsome Even With Faces Covered [MK Photo]",
+   "text": "ATEEZ's Seonghwa and Wooyoung Look Handsome Even With Faces Covered [MK Photo] 매일경제",
+   "images": [],
+   "published": "2026-12-11T07:25:10Z",
+   "category": "press",
+   "members": [
+    "Seonghwa",
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Seonghwa and Wooyoung look handsome even with faces covered",
+   "summary_en": "Seonghwa and Wooyoung drew attention with their striking style in MK Photo's pictures, even with their faces covered.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-11T11:17:54Z",
+   "img_hash": [],
+   "topic": "t64fb2e6dc8"
+  },
+  {
+   "id": "news:ateezsmingiandyeosangshareabromancemkphoto",
+   "source": "news",
+   "platform": "News",
+   "account": "매일경제",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40eDN2VVJVODJkOVhrcXBCd2t2TUFwRzU0OE9YOFFsTWlpdS1iUDNiZEZYa0JvRFhfS1lxc0lWLW5yTlZUSDZqU0p3dGpFanIwY0NveQ?oc=5",
+   "title": "ATEEZ’s Mingi and Yeosang Share a ‘Bromance’ [MK Photo]",
+   "text": "ATEEZ’s Mingi and Yeosang Share a ‘Bromance’ [MK Photo] 매일경제",
+   "images": [],
+   "published": "2026-12-11T07:25:10Z",
+   "category": "press",
+   "members": [
+    "Mingi",
+    "Yeosang"
+   ],
+   "events": [],
+   "title_en": "Mingi and Yeosang share a 'bromance' in new photos",
+   "summary_en": "Mingi and Yeosang showed off their close friendship in MK Photo's pictures, earning praise for their 'bromance' chemistry.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-11T11:17:54Z",
+   "img_hash": [],
+   "topic": "t6aa0099c66"
   },
   {
    "id": "news:photoateezswooyoungbundlesupbehindmaskandhat",
