@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-12T05:17:00Z",
+ "updated": "2026-12-12T05:50:21Z",
  "items": [
+  {
+   "id": "news:theplaylistateezshongjoongsharesthesongsthathealhim",
+   "source": "news",
+   "platform": "News",
+   "account": "The Hollywood Reporter",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQU9Zd3R1WGtnX2hZeVJGYlJZUTVNSk5MWkdwU0VuYzgxdlRVcklFdHNBS0FmNy1fUVpxMklHa2JYZkxyVlJLRGVicW96eEt3RkhNaXQ2X3dwalhwQWFmRkswS0tUY2dSRlQya1BJUEp3bkV0RHpSbk5yN1pBc012OU9rN19vT0ZWMnNXdTVfVGdsaWhSOTNDcjZRbw?oc=5",
+   "title": "The Playlist: ATEEZ’s Hongjoong Shares the Songs That Heal Him",
+   "text": "The Playlist: ATEEZ’s Hongjoong Shares the Songs That Heal Him The Hollywood Reporter",
+   "images": [],
+   "published": "2026-12-12T04:53:24Z",
+   "category": "press",
+   "members": [
+    "Hongjoong"
+   ],
+   "events": [],
+   "title_en": "Hongjoong shares the songs that heal him in The Hollywood Reporter's Playlist",
+   "summary_en": "In The Hollywood Reporter's 'The Playlist' feature, ATEEZ's Hongjoong picks the songs that help him heal.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-12T05:50:21Z",
+   "img_hash": [],
+   "topic": "t72ce98e577"
+  },
+  {
+   "id": "news:ateezschoisanproposedtheviralbouncychallengesegment",
+   "source": "news",
+   "platform": "News",
+   "account": "www.famtimes.co.kr",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DaVhGTkp5cHU5N3k0VU9LdTNGYWFfX3RiY3ZUQmtaeTlOcURqWlRyWFg1QkJlZkhhM2RYX2d5dmktZUNsRTZxdGFOdUFiczhSSno5czd2ZXZ5dW1WNExWMGs0aEJtY01OdUJvZndxNjFQdw?oc=5",
+   "title": "ATEEZ's Choi San proposed the viral 'BOUNCY' challenge segment",
+   "text": "ATEEZ's Choi San proposed the viral 'BOUNCY' challenge segment www.famtimes.co.kr",
+   "images": [],
+   "published": "2026-12-11T21:25:00Z",
+   "category": "video",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "Choi San proposed the viral 'BOUNCY' challenge segment",
+   "summary_en": "According to Famtimes, Choi San came up with the idea for the viral 'BOUNCY' challenge segment.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-12T05:50:21Z",
+   "img_hash": [],
+   "topic": "t1e3a5e0987"
+  },
   {
    "id": "x:2131399903909925035",
    "source": "x",
@@ -683,6 +731,30 @@
     "d69978a2c68ec4d3"
    ],
    "topic": "t85b35ece02"
+  },
+  {
+   "id": "news:포토에이티즈윤호뚜렷한볼하트",
+   "source": "news",
+   "platform": "News",
+   "account": "MBC",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9hUFFFRWR4dFFVbXNCZkVXbVROd3llM3lGLUJIc1UwVDZYZlFRWkdMdXBWQ2dlOUxiX3NuNnQ0MXktT3RhakFOSnppUXQ?oc=5",
+   "title": "[포토] 에이티즈 윤호, 뚜렷한 볼하트",
+   "text": "[포토] 에이티즈 윤호, 뚜렷한 볼하트 MBC",
+   "images": [],
+   "published": "2026-12-11T06:37:00Z",
+   "category": "press",
+   "members": [
+    "Yunho"
+   ],
+   "events": [],
+   "title_en": "Yunho poses with a bold heart-shaped cheek pose in new photos",
+   "summary_en": "MBC photos show Yunho making a clear heart-shaped cheek pose.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-12T05:50:21Z",
+   "img_hash": [],
+   "topic": "tab318896b8"
   },
   {
    "id": "x:2131275309085590002",
