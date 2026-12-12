@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:17:14Z",
+ "updated": "2026-12-12T17:59:56Z",
  "events": [
   {
    "label": "ATEEZ 2027 SEASON'S GREETINGS pre-orders (UNIVERSAL MUSIC STORE)",
@@ -882,6 +882,36 @@
    "category": "release",
    "members": [
     "San"
+   ]
+  },
+  {
+   "label": "Amazing Saturday episode with Seonghwa, San and Wooyoung airs",
+   "start": "2026-12-19T10:30:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2131733317842276824",
+   "title": "Seonghwa, San and Wooyoung preview their Amazing Saturday appearance",
+   "url": "https://x.com/ATEEZUD/status/2131733317842276824",
+   "category": "video",
+   "members": [
+    "Seonghwa",
+    "San",
+    "Wooyoung"
+   ]
+  },
+  {
+   "label": "Amazing Saturday appearance by Seonghwa, San and Wooyoung airs",
+   "start": "2026-12-19T10:30:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2131725714990965092",
+   "title": "Seonghwa, San and Wooyoung to appear on Amazing Saturday next week",
+   "url": "https://x.com/1024updates/status/2131725714990965092",
+   "category": "video",
+   "members": [
+    "Seonghwa",
+    "San",
+    "Wooyoung"
    ]
   },
   {

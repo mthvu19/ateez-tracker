@@ -1,6 +1,136 @@
 {
- "updated": "2026-12-12T17:17:14Z",
+ "updated": "2026-12-12T17:59:56Z",
  "items": [
+  {
+   "id": "x:2131775675870965969",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2131775675870965969",
+   "title": "[📷] 261213 IG Story: YEOSANG",
+   "text": "[📷] 261213 IG Story: YEOSANG\n\n#ATEEZ #에이티즈 #YEOSANG @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HZWWqr4aEAAdZG9.jpg"
+   ],
+   "published": "2026-12-12T15:38:22Z",
+   "category": "sns",
+   "members": [
+    "Yeosang"
+   ],
+   "events": [],
+   "title_en": "Yeosang shares a new Instagram story",
+   "summary_en": "Yeosang posted a new Instagram story, shared by ATEEZ fan accounts.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-12T17:59:56Z",
+   "img_hash": [
+    "e48bc3c4c6967899"
+   ],
+   "topic": "t5c9caee394"
+  },
+  {
+   "id": "x:2131733317842276824",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2131733317842276824",
+   "title": "[🎬] SEONGHWA, SAN and WOOYOUNG on Amazing Saturday Preview for next week episode December 19, 7:30PM KST",
+   "text": "[🎬] SEONGHWA, SAN and WOOYOUNG on Amazing Saturday Preview for next week episode December 19, 7:30PM KST\n.\n#ATEEZ #에이티즈 #SEONGHWA #CHOISAN #WOOYOUNG @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2131732963121635329/img/ubA3DVlL-P1qsliJ.jpg"
+   ],
+   "published": "2026-12-12T12:50:03Z",
+   "category": "video",
+   "members": [
+    "Seonghwa",
+    "San",
+    "Wooyoung"
+   ],
+   "events": [
+    {
+     "label": "Amazing Saturday episode with Seonghwa, San and Wooyoung airs",
+     "start": "2026-12-19T10:30:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "Seonghwa, San and Wooyoung preview their Amazing Saturday appearance",
+   "summary_en": "A preview clip shows Seonghwa, San and Wooyoung on the next episode of Amazing Saturday, airing December 19 at 7:30 PM KST.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-12T17:59:56Z",
+   "img_hash": [
+    "00003d4ecccc0001"
+   ],
+   "topic": "tc670fd079f"
+  },
+  {
+   "id": "x:2131725714990965092",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2131725714990965092",
+   "title": "[🎬] Seonghwa, San and Wooyoung will appear on 'Amazing Saturday' next week Dec 19 (Sat) 7:30pm KST",
+   "text": "[🎬] Seonghwa, San and Wooyoung will appear on 'Amazing Saturday' next week Dec 19 (Sat) 7:30pm KST\n\n#ATEEZ #에이티즈 @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2131725675199598592/img/0N7M7G-lfuqfug5_.jpg"
+   ],
+   "published": "2026-12-12T12:19:50Z",
+   "category": "video",
+   "members": [
+    "Seonghwa",
+    "San",
+    "Wooyoung"
+   ],
+   "events": [
+    {
+     "label": "Amazing Saturday appearance by Seonghwa, San and Wooyoung airs",
+     "start": "2026-12-19T10:30:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "Seonghwa, San and Wooyoung to appear on Amazing Saturday next week",
+   "summary_en": "Seonghwa, San and Wooyoung will appear on Amazing Saturday next week, airing December 19 (Saturday) at 7:30 PM KST.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-12T17:59:56Z",
+   "img_hash": [
+    "521253676766a646"
+   ],
+   "topic": "tc670fd079f"
+  },
+  {
+   "id": "x:2131723102480691516",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2131723102480691516",
+   "title": "[🎬] Hongjoong 'WHICH WAY' Challenge with DAILY:DIRECTION Kim Joohyoung",
+   "text": "[🎬] Hongjoong 'WHICH WAY' Challenge with DAILY:DIRECTION Kim Joohyoung\n\n#ATEEZ #에이티즈 #HONGJOONG",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2131723071950401536/img/81U4GidIZFIHLPey.jpg"
+   ],
+   "published": "2026-12-12T12:09:27Z",
+   "category": "video",
+   "members": [
+    "Hongjoong"
+   ],
+   "events": [],
+   "title_en": "Hongjoong takes on the WHICH WAY challenge with Kim Joohyoung",
+   "summary_en": "Hongjoong joined a 'WHICH WAY' dance challenge with DAILY:DIRECTION's Kim Joohyoung.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-12T17:59:56Z",
+   "img_hash": [
+    "780278d48296b2a2"
+   ],
+   "topic": "t2ed8d4d0b2"
+  },
   {
    "id": "x:2131685806851199400",
    "source": "x",
