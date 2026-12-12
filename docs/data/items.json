@@ -1,6 +1,84 @@
 {
- "updated": "2026-12-12T10:17:00Z",
+ "updated": "2026-12-12T11:17:01Z",
  "items": [
+  {
+   "id": "x:2131685806851199400",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2131685806851199400",
+   "title": "[📷] 261212 IG Story: HONGJOONG",
+   "text": "[📷] 261212 IG Story: HONGJOONG\n\n#ATEEZ #에이티즈 #HONGJOONG @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HZVE8PkacAAZrWp.jpg"
+   ],
+   "published": "2026-12-12T09:41:15Z",
+   "category": "sns",
+   "members": [
+    "Hongjoong"
+   ],
+   "events": [],
+   "title_en": "Hongjoong posts a new Instagram story",
+   "summary_en": "Hongjoong shared a new photo on his Instagram story, dated December 12, 2026, as reported by @ATEEZUD on X.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-12T11:17:01Z",
+   "img_hash": [
+    "51090f4f3a6e4f57"
+   ],
+   "topic": "t828bbb8c3c"
+  },
+  {
+   "id": "x:2131685035116052677",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2131685035116052677",
+   "title": "[📷] #HONGJOONG instagram story",
+   "text": "[📷] #HONGJOONG instagram story",
+   "images": [
+    "https://pbs.twimg.com/media/HZVEPYEakAA1hAu.jpg"
+   ],
+   "published": "2026-12-12T09:38:11Z",
+   "category": "sns",
+   "members": [
+    "Hongjoong"
+   ],
+   "events": [],
+   "title_en": "Hongjoong shares a new Instagram story",
+   "summary_en": "Hongjoong shared a new photo on his Instagram story, as reported by @1024updates on X.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-12T11:17:01Z",
+   "img_hash": [
+    "311351090f6fcf4d"
+   ],
+   "topic": "t828bbb8c3c"
+  },
+  {
+   "id": "news:ateezreleasessixthjapanesesingleaimformore",
+   "source": "news",
+   "platform": "News",
+   "account": "재경일보",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9zbjZ0R0RBNFFLYkJ3ZjQ3REpXNkdZZnJqOHBlUXBaWEV6dGV6NktxdTJxVVpsSkg3dXZOcVp3R04wWUQzeGttMG9lMGlsVVAtUVBWa2xuOXJWRVRWMFlYWTVR?oc=5",
+   "title": "ATEEZ releases sixth Japanese single \"AIM FOR MORE\"",
+   "text": "ATEEZ releases sixth Japanese single \"AIM FOR MORE\" 재경일보",
+   "images": [],
+   "published": "2026-12-12T07:45:08Z",
+   "category": "release",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ releases sixth Japanese single \"AIM FOR MORE\"",
+   "summary_en": "ATEEZ has released its sixth Japanese single, \"AIM FOR MORE.\"",
+   "ai": "en",
+   "category_label": "Release",
+   "fetched": "2026-12-12T11:17:01Z",
+   "img_hash": [],
+   "topic": "tad824ff91b"
+  },
   {
    "id": "news:theplaylistateezshongjoongsharesthesongsthathealhim",
    "source": "news",
@@ -24,6 +102,111 @@
    "fetched": "2026-12-12T05:50:21Z",
    "img_hash": [],
    "topic": "t72ce98e577"
+  },
+  {
+   "id": "x:2131613213884395830",
+   "source": "x",
+   "platform": "X",
+   "account": "@THR (repost by @ATEEZofficial)",
+   "tier": "official",
+   "url": "https://x.com/THR/status/2131613213884395830",
+   "title": "The Playlist: ATEEZ's Hongjoong Shares the Songs That Heal Him https://www.hollywoodreporter.com/music/music-features/the-playlist-ateez-ho…",
+   "text": "The Playlist: ATEEZ's Hongjoong Shares the Songs That Heal Him https://www.hollywoodreporter.com/music/music-features/the-playlist-ateez-hongjoong-1236775313/",
+   "images": [],
+   "published": "2026-12-12T04:52:48Z",
+   "category": "press",
+   "members": [
+    "Hongjoong"
+   ],
+   "events": [],
+   "title_en": "Hongjoong shares the songs that heal him in The Hollywood Reporter playlist",
+   "summary_en": "In a Hollywood Reporter playlist feature, Hongjoong shares the songs that help heal him. ATEEZ's official account reposted the article.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-12T11:17:01Z",
+   "img_hash": [],
+   "topic": "t72ce98e577"
+  },
+  {
+   "id": "x:2131607099528667618",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2131607099528667618",
+   "title": "[📷] 261212 IG Story: WOOYOUNG",
+   "text": "[📷] 261212 IG Story: WOOYOUNG\n\n#ATEEZ #에이티즈 #WOOYOUNG @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HZT9WzzaAAEVJdj.jpg"
+   ],
+   "published": "2026-12-12T04:28:30Z",
+   "category": "sns",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Wooyoung posts a new Instagram story",
+   "summary_en": "Wooyoung shared a new photo on his Instagram story, dated December 12, 2026, as reported by @ATEEZUD on X.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-12T11:17:01Z",
+   "img_hash": [
+    "47810c0d8b8f98c0"
+   ],
+   "topic": "tabdadfcce0"
+  },
+  {
+   "id": "x:2131584848049635669",
+   "source": "x",
+   "platform": "X",
+   "account": "@fromm_store (repost by @ATEEZofficial)",
+   "tier": "official",
+   "url": "https://x.com/fromm_store/status/2131584848049635669",
+   "title": "#에이티즈 #ATEEZ 15TH MINI ALBUM [GOLDEN HOUR : Part.6] 1:1 VIDEO CALL FANSIGN EVENT CLOSING D-DAY ⏰",
+   "text": "#에이티즈 #ATEEZ 15TH MINI ALBUM [GOLDEN HOUR : Part.6] 1:1 VIDEO CALL FANSIGN EVENT CLOSING D-DAY ⏰\n\n오늘 23:59 (KST)에 응모가 마감됩니다!\nEVENT will be closing tonight!",
+   "images": [],
+   "published": "2026-12-12T03:00:05Z",
+   "category": "event",
+   "members": [],
+   "events": [
+    {
+     "label": "GOLDEN HOUR: Part.6 1:1 video call fansign entry closes",
+     "start": "2026-12-12T14:59:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "Last day to enter GOLDEN HOUR: Part.6 1:1 video call fansign draw",
+   "summary_en": "Entries for the 1:1 video call fansign event for ATEEZ's 15th mini album GOLDEN HOUR: Part.6 close tonight at 23:59 KST, as announced by the fromm store.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-12T11:17:01Z",
+   "img_hash": [],
+   "topic": "tcd57603c36"
+  },
+  {
+   "id": "news:에이티즈최산베드퍼포먼스비결은멤버들과직접만든챌린지구간",
+   "source": "news",
+   "platform": "News",
+   "account": "www.famtimes.co.kr",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16aUJfdi1SajNSckdDWGpCLWdvdzFHWXFzVF81clBCTXV1aXRadTM2c1N4b3lfaWNXRUI0Mk8wWC1pR3BZTklUSmpMZXliRFlMSnZPdlc4Rkg4dW0wOGtaRjRkUHNMaE5NZjdRLWNn?oc=5",
+   "title": "에이티즈 최산, '베드' 퍼포먼스 비결은 \"멤버들과 직접 만든 챌린지 구간\"",
+   "text": "에이티즈 최산, '베드' 퍼포먼스 비결은 \"멤버들과 직접 만든 챌린지 구간\" www.famtimes.co.kr",
+   "images": [],
+   "published": "2026-12-11T21:25:00Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San reveals the secret behind his \"Bed\" performance: a challenge section made with members",
+   "summary_en": "San says the challenge section in his \"Bed\" performance was created directly with the other members. The interview highlights how the group shaped the choreography together.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-12T11:17:01Z",
+   "img_hash": [],
+   "topic": "t6dfecb274e"
   },
   {
    "id": "news:ateezschoisanproposedtheviralbouncychallengesegment",
@@ -1028,6 +1211,30 @@
     "1508496071696981"
    ],
    "topic": "t1ea27bb1cb"
+  },
+  {
+   "id": "news:영상에이티즈ateez산섹시함과세련미의월드스타",
+   "source": "news",
+   "platform": "News",
+   "account": "CBC뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yemYwemhDVFk1MlRjLWFTNjNNQlF4ckRYYUs5Z0I5WWhvYmtBbXdZLWhuRjFMbFNtRC05MGhwRGtoU0FMbXg1c2pNdkZ4VHlUWWFaa2RCbW15TFdoTnZWa3h2VWdPQWxM?oc=5",
+   "title": "[영상] 에이티즈(ATEEZ) 산, 섹시함과 세련미의 월드스타",
+   "text": "[영상] 에이티즈(ATEEZ) 산, 섹시함과 세련미의 월드스타 CBC뉴스",
+   "images": [],
+   "published": "2026-12-10T17:41:13Z",
+   "category": "video",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "Video: ATEEZ's San shines as a world star with sexy yet refined charm",
+   "summary_en": "A CBC News video spotlights San's mix of sexy and sophisticated style, presenting him as a world star.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-12T11:17:01Z",
+   "img_hash": [],
+   "topic": "t2e49fadb5a"
   },
   {
    "id": "x:2131071455769354433",
