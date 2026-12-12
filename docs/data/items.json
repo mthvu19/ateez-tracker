@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:17:16Z",
+ "updated": "2026-12-12T03:17:00Z",
  "items": [
   {
    "id": "x:2131399903909925035",
@@ -1236,6 +1236,30 @@
    "topic": "t324d447e79"
   },
   {
+   "id": "news:photoateezssanwavesgracefully",
+   "source": "news",
+   "platform": "News",
+   "account": "Chosunbiz",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRWczVDdCNlprME11MF81WEhJa2ZTZkVvbEh6dWo5NmxyRmhfdFdiN2t0QnpPNUppQVlZNkMyeF94bS1MQUswU3Y3RmRENnVCcENPR2tZak5TWnpTc2d3ck0tTXdEZjl2VzNuNFJGSVNkOU1kZS1lLTJ1ZGl5OE5DWlpLUdIBlwFBVV95cUxPc0NFdzVSU0k0THB2S0dmcS01TnN2eUNpTWNBTDl6ZThoMU13SVk1N0dld2VmTEU4OTJsdy1RRXdkZGFYc3k1Mks5S0dYdnF1T1JoYU5TRlFCRlVXRFhiekdIbTViZkQ0X0ZKS295RlNlLUhmSGxpNVlLc2dVX0xXam80YmtmNUpQaFVZSk5mRXR3NWF5TGNJ?oc=5",
+   "title": "[Photo] ATEEZ's San waves gracefully",
+   "text": "[Photo] ATEEZ's San waves gracefully Chosunbiz",
+   "images": [],
+   "published": "2026-12-10T12:21:00Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San waves gracefully in new photos",
+   "summary_en": "Chosunbiz shared a photo feature of ATEEZ's San waving with a graceful look.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-12T03:17:00Z",
+   "img_hash": [],
+   "topic": "t7ef3fed5d5"
+  },
+  {
    "id": "news:photoateezssanflashesagentlemanlysmile",
    "source": "news",
    "platform": "News",
@@ -1496,6 +1520,30 @@
     "f38ae9f999d1d927"
    ],
    "topic": "tf5ae9d8c8a"
+  },
+  {
+   "id": "news:et포토에이티즈산날것의매력",
+   "source": "news",
+   "platform": "News",
+   "account": "전자신문",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1yaWNLY0dFY19SWXJfNjJNN3NDS0piQ3BGUW02UkloeTVwSWpyUDlRY0E4OXBfU2tsZUJid3VQLXFMLVNWQlpYa1hXZ18xQQ?oc=5",
+   "title": "[ET포토] 에이티즈 산, '날것의 매력'",
+   "text": "[ET포토] 에이티즈 산, '날것의 매력' 전자신문",
+   "images": [],
+   "published": "2026-12-10T11:25:50Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San shows off his raw charm in ET photo feature",
+   "summary_en": "The ET Photo feature from the Electronic Times captures San's raw, natural charm.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-12T03:17:00Z",
+   "img_hash": [],
+   "topic": "t5356f55650"
   },
   {
    "id": "x:2130986687715225906",
@@ -3050,6 +3098,30 @@
     "785999e46569f8d1"
    ],
    "topic": "t7e5a72c6f2"
+  },
+  {
+   "id": "news:photoateezsyeosangshowsoffsharpjawline",
+   "source": "news",
+   "platform": "News",
+   "account": "Chosunbiz",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdVFYMzBlZFowNjUzVUpzak8tcElrZmpfSkRXZ2hNX1lmUTNYYm1nTHRteDVQSlBwcHNTc2dkbTZZR01PeHZFcF9aWDUwbGJvNjFkLXlSSU50V3RHdHhqR2N3dk04VHRrS0J1eGF2dFdDRV9Yc18tTGxnYV9VOFAtUXFodw?oc=5",
+   "title": "[Photo] ATEEZ's Yeo-sang shows off sharp jawline",
+   "text": "[Photo] ATEEZ's Yeo-sang shows off sharp jawline Chosunbiz",
+   "images": [],
+   "published": "2026-12-10T00:41:00Z",
+   "category": "press",
+   "members": [
+    "Yeosang"
+   ],
+   "events": [],
+   "title_en": "Yeosang shows off his sharp jawline in photos",
+   "summary_en": "Chosunbiz published a photo feature highlighting Yeosang's sharp jawline.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-12T03:17:00Z",
+   "img_hash": [],
+   "topic": "tac4f448138"
   },
   {
    "id": "news:에이티즈여상독보적인비주얼",
