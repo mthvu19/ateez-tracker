@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:17:00Z",
+ "updated": "2026-12-12T22:02:23Z",
  "items": [
   {
    "id": "x:2131775675870965969",
@@ -712,6 +712,30 @@
    "topic": "t3b173a34ae"
   },
   {
+   "id": "news:사진에이티즈성화매력적인눈빛",
+   "source": "news",
+   "platform": "News",
+   "account": "Chosunbiz",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdDJxVDNtUkxoWlB0N21RUFZpVllkQUNQLWtudWQ5bWc4LVcyWVV1d1R2dUpERGdFbEVuOGlEUDVzZzlYejI3SjdaZ1ZUWnRIbFVOWTN3VjBnYmxMUmhsYWx1ell3akFoczlBSHVWOElwLVFLZjhURnJMVTNaOU5Yem9vTnlBS3ZUbjhUXzZiRGs3bWdKdF9ma2FfY9IBrwFBVV95cUxNUjNqQ2JDMVlsRVVRbE8zNDFSR0dsMlp6Sk1YenA3M0xEV2lJWWFxX0c4ZkZ3elBTQ3YxWjgtMGMxU2RZMmg4b1ZwaXN2azdUSXhnZXN0Qjh6V2M5ejhvTGxoeG1YbnlFaFFQM19NaEQteUVEcW9CX0hoRUFTcFBNRnpwTGF1VzJMZDhwWHlvdHQzd3hYNzg5V0dad3VIdXFMTkE1X25qWmV5RmRxckxr?oc=5",
+   "title": "[사진]에이티즈 성화, 매력적인 눈빛",
+   "text": "[사진]에이티즈 성화, 매력적인 눈빛 Chosunbiz",
+   "images": [],
+   "published": "2026-12-11T07:49:00Z",
+   "category": "press",
+   "members": [
+    "Seonghwa"
+   ],
+   "events": [],
+   "title_en": "Seonghwa Turns Heads With a Captivating Gaze in New Photos",
+   "summary_en": "Chosunbiz published a photo feature of Seonghwa showing off his charming, intense eyes. No schedule or event is mentioned.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-12T22:02:23Z",
+   "img_hash": [],
+   "topic": "tb66aea7950"
+  },
+  {
    "id": "news:ateezdepartsfortokyotoattendmusicbankglobalfestival",
    "source": "news",
    "platform": "News",
@@ -956,6 +980,30 @@
    "topic": "tbc93dde982"
   },
   {
+   "id": "news:포토에이티즈종호가족오락관고요속의외침",
+   "source": "news",
+   "platform": "News",
+   "account": "iMBC 연예",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KUGVnODl6SklUNzFmMkVxWFJXbjJkejg0Ty1YSlZocGZxNHBIS2hhSURHWHBpaWhwbmJ4WlFJUUFURXRZaVViQW9pY0dMZVBHWTZzUXdYOUNUMXhkd2xBeg?oc=5",
+   "title": "[포토] 에이티즈 종호, 가족오락관 고요속의 외침",
+   "text": "[포토] 에이티즈 종호, 가족오락관 고요속의 외침 iMBC 연예",
+   "images": [],
+   "published": "2026-12-11T06:51:00Z",
+   "category": "press",
+   "members": [
+    "Jongho"
+   ],
+   "events": [],
+   "title_en": "Jongho Photographed at Family Entertainment Hall for 'Scream in Silence'",
+   "summary_en": "iMBC Entertainment ran a photo report of Jongho appearing on Family Entertainment Hall (가족오락관), during the segment 'Scream in Silence' (고요속의 외침).",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-12T22:02:23Z",
+   "img_hash": [],
+   "topic": "tb25c25cf60"
+  },
+  {
    "id": "x:2131277750942286324",
    "source": "x",
    "platform": "X",
@@ -1094,6 +1142,30 @@
     "7c660707323a4e86"
    ],
    "topic": "t487045f575"
+  },
+  {
+   "id": "news:에이티즈우영호수같은눈망울엑shd포토",
+   "source": "news",
+   "platform": "News",
+   "account": "엑스포츠뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95NGdkTkkycGF4U1JyYklDZ2wzWDlUc29PNmp3ZkxFZFVZX3AxRmJNSzhTQnVoM1BsNEIwNUJsZnhnOEhLTEtyWXZkNnBoNkp2LWduXw?oc=5",
+   "title": "에이티즈 우영 '호수같은 눈망울'[엑's HD포토]",
+   "text": "에이티즈 우영 '호수같은 눈망울'[엑's HD포토] 엑스포츠뉴스",
+   "images": [],
+   "published": "2026-12-11T06:09:33Z",
+   "category": "press",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Wooyoung's Lake-Like Eyes Steal the Spotlight in X-Sports HD Photos",
+   "summary_en": "X-Sports News shared an HD photo feature of Wooyoung with striking, lake-like eyes. No schedule or event is mentioned.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-12T22:02:23Z",
+   "img_hash": [],
+   "topic": "tf2a46934fb"
   },
   {
    "id": "x:2131266452640678343",
