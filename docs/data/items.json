@@ -1,6 +1,138 @@
 {
- "updated": "2026-12-13T17:17:00Z",
+ "updated": "2026-12-13T17:29:11Z",
  "items": [
+  {
+   "id": "x:2132116802612453530",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2132116802612453530",
+   "title": "[🎬] #HONGJOONG instagram story",
+   "text": "[🎬] #HONGJOONG instagram story",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2132116785810051073/img/3ixDFpQ94ka9WFoJ.jpg"
+   ],
+   "published": "2026-12-13T14:13:53Z",
+   "category": "sns",
+   "members": [
+    "Hongjoong"
+   ],
+   "events": [],
+   "title_en": "Hongjoong's Instagram story video is shared by fan account",
+   "summary_en": "A fan account shared a video clip of Hongjoong's Instagram story posted on December 13, 2026.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-13T17:29:11Z",
+   "img_hash": [
+    "c6616195b6b6e231"
+   ],
+   "topic": "t73213eb8c9"
+  },
+  {
+   "id": "x:2132116348813873483",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2132116348813873483",
+   "title": "[📷] 261213 IG: HONGJOONG",
+   "text": "[📷] 261213 IG: HONGJOONG\n\n\" 💛 \"\n\nhttps://www.instagram.com/p/Dg5DTbcH89K/?jplx=MXd2cWw4c2d6bHNhMQ==\n#ATEEZ #에이티즈 #HONGJOONG @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HZbMZ76aQAEvm0W.jpg",
+    "https://pbs.twimg.com/media/HZbManIbMAAqkOr.jpg",
+    "https://pbs.twimg.com/media/HZbMbMAb0AEEwUP.jpg",
+    "https://pbs.twimg.com/media/HZbMb1fbAAA2KsI.jpg",
+    "https://pbs.twimg.com/media/HZbMcc0bMAAqA9c.jpg",
+    "https://pbs.twimg.com/media/HZbMdFBbcAAL6AS.jpg",
+    "https://pbs.twimg.com/media/HZbMeYWboAA34Wu.jpg",
+    "https://pbs.twimg.com/media/HZbMfGGbQAAhJrQ.jpg",
+    "https://pbs.twimg.com/media/HZbMfzya8AAzW5A.jpg",
+    "https://pbs.twimg.com/media/HZbMgWlbcAEXauT.jpg",
+    "https://pbs.twimg.com/media/HZbMg7VawAAuksI.jpg"
+   ],
+   "published": "2026-12-13T14:12:05Z",
+   "category": "sns",
+   "members": [
+    "Hongjoong"
+   ],
+   "events": [],
+   "title_en": "Hongjoong shares a new Instagram post with a yellow heart",
+   "summary_en": "Hongjoong posted a new photo on Instagram on December 13, 2026, captioned with a yellow heart emoji.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-13T17:29:11Z",
+   "img_hash": [
+    "3b7b72322327a626",
+    "27cfc7470d49f1f2",
+    "e8b8b0f0f1f373fb",
+    "e9996be3e3e9e6e6",
+    "8d8f8f8c8c1c1c1c",
+    "760e6d61f6c3a3e5",
+    "62e4f2bab3b3b382",
+    "e0e9643467676705",
+    "e3f8e6e8d8d8f8dc",
+    "ccf18dccc9f9f9c9",
+    "07c7767a72e4c6e4"
+   ],
+   "topic": "t9caf5037ba"
+  },
+  {
+   "id": "x:2132103369783410914",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2132103369783410914",
+   "title": "[📷] San visited Chef Son Jong-won's Eatanic Garden",
+   "text": "[📷] San visited Chef Son Jong-won's Eatanic Garden\n\n#ATEEZ #에이티즈 #CHOISAN",
+   "images": [
+    "https://pbs.twimg.com/media/HZbAtnragAAzFJ5.jpg"
+   ],
+   "published": "2026-12-13T13:20:30Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San visits Chef Son Jong-won's Eatanic Garden",
+   "summary_en": "San was spotted visiting Chef Son Jong-won's restaurant Eatanic Garden, according to photos shared on December 13, 2026.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-13T17:29:11Z",
+   "img_hash": [
+    "1f03038386e73305"
+   ],
+   "topic": "t11e408e0c8"
+  },
+  {
+   "id": "x:2132078205674848447",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2132078205674848447",
+   "title": "[📷] Jongho attended Jung Seung Hwan 10th Anniversary Concert",
+   "text": "[📷] Jongho attended Jung Seung Hwan 10th Anniversary Concert\n\n#ATEEZ #에이티즈 #JONGHO",
+   "images": [
+    "https://pbs.twimg.com/media/HZap05TaAAEsHtd.jpg"
+   ],
+   "published": "2026-12-13T11:40:30Z",
+   "category": "press",
+   "members": [
+    "Jongho"
+   ],
+   "events": [],
+   "title_en": "Jongho attends Jung Seung Hwan's 10th Anniversary Concert",
+   "summary_en": "Jongho attended singer Jung Seung Hwan's 10th Anniversary Concert, with photos shared on December 13, 2026.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-13T17:29:11Z",
+   "img_hash": [
+    "00c0c7e9d8ccc8c8"
+   ],
+   "topic": "t8e427713b9"
+  },
   {
    "id": "x:2132069598954745982",
    "source": "x",
