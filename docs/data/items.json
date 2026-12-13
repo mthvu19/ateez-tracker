@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-13T02:17:01Z",
+ "updated": "2026-12-13T03:17:00Z",
  "items": [
+  {
+   "id": "news:에이티즈배드신드롬타고빌보드200통산4번째1위데뷔9년차전성기",
+   "source": "news",
+   "platform": "News",
+   "account": "스페셜타임스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GZ1lYYThyTHM1NVp3WkNxSTlmc2JoYlZlN254a1VvaGVZLWNUcllGNVY3Q3JoeVBiSjlXZDU3YTFHQ0FpX1hyMkpOQnN1MGlkb1dzVHpsb1pHZzFVR1ExMDc4V29SLXExZXhGTmFGYzBvNnM?oc=5",
+   "title": "에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위…데뷔 9년 차 전성기",
+   "text": "에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위…데뷔 9년 차 전성기 스페셜타임스",
+   "images": [],
+   "published": "2026-12-12T23:28:17Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ hits No. 1 on Billboard 200 for the 4th time riding the 'Bad' wave",
+   "summary_en": "Riding the 'Bad' phenomenon, ATEEZ reached No. 1 on the Billboard 200 for the fourth time overall, a peak moment in their ninth year as a group.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-13T03:17:00Z",
+   "img_hash": [],
+   "topic": "t94ac2a23b5"
+  },
+  {
+   "id": "news:배드신기록세우고대상까지에이티즈9년차에맞은황금기n초점",
+   "source": "news",
+   "platform": "News",
+   "account": "뉴스1",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1hSkc5V3NhRkRNRFFSTTZtMDFmcWwyR21GTk5OR0hGd0VPQUVZUmZaTW55aDNpdGlqZkxRdmhralJWOGRHREFhU2VGbjlmRlNkQ0RzNjZOYw?oc=5",
+   "title": "'배드' 신기록 세우고 대상까지…에이티즈, 9년 차에 맞은 황금기 [N초점]",
+   "text": "'배드' 신기록 세우고 대상까지…에이티즈, 9년 차에 맞은 황금기 [N초점] 뉴스1",
+   "images": [],
+   "published": "2026-12-12T23:20:24Z",
+   "category": "press",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ's 'Bad' sets new records and brings a grand prize, a golden era in their ninth year",
+   "summary_en": "News1's feature looks at how ATEEZ's 'Bad' set new records and earned a top award, marking a golden period in the group's ninth year.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-13T03:17:00Z",
+   "img_hash": [],
+   "topic": "teaacb65d7a"
+  },
   {
    "id": "x:2131775675870965969",
    "source": "x",
@@ -1030,6 +1074,30 @@
     "ffe37362f29d9793"
    ],
    "topic": "te39b8f05d8"
+  },
+  {
+   "id": "news:에이티즈종호헤드셋으로힙하게",
+   "source": "news",
+   "platform": "News",
+   "account": "뉴스1",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1idm1XaE5GQTgxczFOejh5X1RNeml0anROMFNTYW5rQlp0bVA4Y19Bb3JfUVBldkI1anJsYXc2QWVlT3JiUXNjdzBmdw?oc=5",
+   "title": "에이티즈 종호, 헤드셋으로 힙하게",
+   "text": "에이티즈 종호, 헤드셋으로 힙하게 뉴스1",
+   "images": [],
+   "published": "2026-12-11T06:39:08Z",
+   "category": "press",
+   "members": [
+    "Jongho"
+   ],
+   "events": [],
+   "title_en": "Jongho looks effortlessly cool in headphones",
+   "summary_en": "News1 posted a photo of ATEEZ's Jongho with headphones, showing off a stylish, hip look.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-13T03:17:00Z",
+   "img_hash": [],
+   "topic": "t01805607c6"
   },
   {
    "id": "x:2131277534465859889",
