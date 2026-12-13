@@ -1,6 +1,88 @@
 {
- "updated": "2026-12-13T10:17:01Z",
+ "updated": "2026-12-13T11:17:00Z",
  "items": [
+  {
+   "id": "x:2132069598954745982",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2132069598954745982",
+   "title": "[🎬] Seonghwa 'Christmas Tree' Challenge with CHUU",
+   "text": "[🎬] Seonghwa 'Christmas Tree' Challenge with CHUU\n\n#ATEEZ #에이티즈 #SEONGHWA",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2132069562132922370/img/Vf3mVrMM9n6-YvQ3.jpg"
+   ],
+   "published": "2026-12-13T11:06:18Z",
+   "category": "video",
+   "members": [
+    "Seonghwa"
+   ],
+   "events": [],
+   "title_en": "Seonghwa joins CHUU for a Christmas Tree challenge video",
+   "summary_en": "Seonghwa took part in a 'Christmas Tree' challenge video with CHUU.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-13T11:17:00Z",
+   "img_hash": [
+    "78b8969b1b1f1713"
+   ],
+   "topic": "t77bfc10aba"
+  },
+  {
+   "id": "news:스키즈현진필릭스에이티즈우영메이크업한이사배복면가왕1라운드탈락",
+   "source": "news",
+   "platform": "News",
+   "account": "MHN스포츠",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Ra0FPNUt4b0QyaTZCYVU0R0RnM0JNWWR2cER4VWZiRHdDbk5mU3I3NEIwa0ZvMUxqcTZpdkstbm5IbGhRWEJJdExxSDYxM0hPWlBib0RBOHo1dEdsOEVZYlJTbw?oc=5",
+   "title": "스키즈 현진·필릭스, 에이티즈 우영 메이크업한 이사배…’복면가왕’ 1라운드 탈락",
+   "text": "스키즈 현진·필릭스, 에이티즈 우영 메이크업한 이사배…’복면가왕’ 1라운드 탈락 MHN스포츠",
+   "images": [],
+   "published": "2026-12-13T11:03:09Z",
+   "category": "press",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Hyunjin and Felix eliminated in Round 1 of King of the Masked Singer; Lee Sa-bae did Wooyoung's makeup",
+   "summary_en": "Stray Kids' Hyunjin and Felix were eliminated in the first round of King of the Masked Singer. Makeup artist Lee Sa-bae, who worked on ATEEZ's Wooyoung's look, was also mentioned in the report.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-13T11:17:00Z",
+   "img_hash": [],
+   "topic": "t17cb9a6962"
+  },
+  {
+   "id": "x:2132055074621034829",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2132055074621034829",
+   "title": "[✉️] 261213 | MINGI",
+   "text": "[✉️] 261213 | MINGI",
+   "images": [
+    "https://pbs.twimg.com/media/HZaUyblbAAAOVhG.jpg",
+    "https://pbs.twimg.com/media/HZaUybraIAAKb8Y.jpg"
+   ],
+   "published": "2026-12-13T10:08:36Z",
+   "category": "sns",
+   "members": [
+    "Mingi"
+   ],
+   "events": [],
+   "title_en": "Mingi shares a message dated December 13",
+   "summary_en": "Mingi posted a message dated December 13, 2026 (261213), as shared by a fan account.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-13T11:17:00Z",
+   "img_hash": [
+    "b5a63bf3c282c6ec",
+    "039b0f0b95273090"
+   ],
+   "topic": "te0dbfab33a"
+  },
   {
    "id": "news:ateez에이티즈숨길수없는남성미입국뉴스엔tv",
    "source": "news",
@@ -48,6 +130,32 @@
    "topic": "tba3e6ce965"
   },
   {
+   "id": "x:2132005960470417750",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2132005960470417750",
+   "title": "[🎬] ATEEZ arriving in Korea",
+   "text": "[🎬] ATEEZ arriving in Korea\n.\n#ATEEZ #에이티즈 @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2132005691133177856/img/2L-1PmtL8p4hsBf8.jpg"
+   ],
+   "published": "2026-12-13T06:53:26Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ arrives in Korea, fan account shares clip",
+   "summary_en": "A fan account shared a video clip of ATEEZ arriving in Korea.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-13T11:17:00Z",
+   "img_hash": [
+    "4c69706173710919"
+   ],
+   "topic": "tca0ad27d1e"
+  },
+  {
    "id": "news:에이티즈성화뼈말라유행속연예인에맞출필요없어건강이최우선소신",
    "source": "news",
    "platform": "News",
@@ -70,6 +178,158 @@
    "fetched": "2026-12-13T09:39:29Z",
    "img_hash": [],
    "topic": "ta07fac114d"
+  },
+  {
+   "id": "x:2131999160303845873",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2131999160303845873",
+   "title": "[📷] 261213 IG Story: HONGJOONG",
+   "text": "[📷] 261213 IG Story: HONGJOONG\n\n#ATEEZ #에이티즈 #HONGJOONG @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HZZh6Pda4AAYHX2.jpg"
+   ],
+   "published": "2026-12-13T06:26:25Z",
+   "category": "sns",
+   "members": [
+    "Hongjoong"
+   ],
+   "events": [],
+   "title_en": "Hongjoong shares an Instagram Story dated December 13",
+   "summary_en": "Hongjoong posted an Instagram Story dated December 13, 2026 (261213), as shared by a fan account.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-13T11:17:00Z",
+   "img_hash": [
+    "660f9b16191b6769"
+   ],
+   "topic": "t73213eb8c9"
+  },
+  {
+   "id": "x:2131997226113348078",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2131997226113348078",
+   "title": "[🎬] ATEEZ arriving in Korea",
+   "text": "[🎬] ATEEZ arriving in Korea\n.\n#ATEEZ #에이티즈 @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2131996685786402816/img/zx1HlscRrPO1gCsL.jpg"
+   ],
+   "published": "2026-12-13T06:18:43Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ arrives in Korea, fan account shares clip",
+   "summary_en": "A fan account shared another video clip of ATEEZ arriving in Korea.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-13T11:17:00Z",
+   "img_hash": [
+    "0f00e35b5b133b7b"
+   ],
+   "topic": "tca0ad27d1e"
+  },
+  {
+   "id": "x:2131982502478881235",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2131982502478881235",
+   "title": "[🎬] Medipeel shared a teaser for their incoming new ambassador, SAN.",
+   "text": "[🎬] Medipeel shared a teaser for their incoming new ambassador, SAN.\n\nOfficial announcement will be on December 14\n.\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2131982481243230208/img/Bma9OL-d_zAChSSA.jpg"
+   ],
+   "published": "2026-12-13T05:20:13Z",
+   "category": "event",
+   "members": [
+    "San"
+   ],
+   "events": [
+    {
+     "label": "Medipeel ambassador official announcement",
+     "start": "2026-12-13T15:00:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "Medipeel teases SAN as its new ambassador, official announcement on December 14",
+   "summary_en": "Skincare brand Medipeel released a teaser for SAN as its incoming new ambassador. The official announcement is scheduled for December 14.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-13T11:17:00Z",
+   "img_hash": [
+    "1f2bd6ae8e9e9636"
+   ],
+   "topic": "td0ca1ad7e1"
+  },
+  {
+   "id": "x:2131980285692760566",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2131980285692760566",
+   "title": "https://www.instagram.com/reel/Dg4FDR7hCnr/?knvt=OHJsaHR1Ymx3djZl",
+   "text": "https://www.instagram.com/reel/Dg4FDR7hCnr/?knvt=OHJsaHR1Ymx3djZl",
+   "images": [],
+   "published": "2026-12-13T05:11:25Z",
+   "category": "sns",
+   "members": [],
+   "events": [],
+   "title_en": "New Instagram reel shared by ATEEZ",
+   "summary_en": "A new Instagram reel was shared, but the post contains no further details about its content or member.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-13T11:17:00Z",
+   "img_hash": [],
+   "topic": "t7dc3632fcb"
+  },
+  {
+   "id": "x:2131947225484067276",
+   "source": "x",
+   "platform": "X",
+   "account": "@applemusic_m (repost by @ATEEZofficial)",
+   "tier": "official",
+   "url": "https://x.com/applemusic_m/status/2131947225484067276",
+   "title": "[📢] #에이티즈 #ATEEZ",
+   "text": "[📢] #에이티즈 #ATEEZ \n15TH MINI ALBUM [#GOLDENHOUR_Part6]\nFAN SIGN & 1:1 VIDEO CALL EVENT OPEN💌\n\n🏫본 이벤트는 교복 착장으로 진행될 예정입니다🏫\n\n📌~12/15 (화) 11:59PM\n\n🎁애플뮤직 단독 당일 착장 셀피 포토카드 (교복 ver.) 1종 (8종 중 랜덤)\n✨DIGIPACK VER. 8장 구매 시, 애플뮤직 단독 당일 착장 증명 사진 (교복 ver.) 4종 추가 증정 (8종 중 랜덤)\n\n💚대면 당첨자 특전\n▶️친필 사인 폴라로이드 1매 (8명 추첨, 멤버 랜덤)\n\n🖤1:1 영상통화 당첨자 특전\n▶️스페셜 영상통화 진행 (멤버별 2명, 총 16명 추첨 / 당첨 멤버)\n▶️지정 포즈 폴라로이드 1매 (멤버별 2명, 총 16명 추첨 / 당첨 멤버)\n\n🗓12/19 (토)\n\n💚대면 8PM\nhttps://t.co/AZ27vpdEjZ\n\n🖤1:1 영상통화\n대면 종료 직후\n홍중▶️https://t.co/I4hH3vD6FL\n성화▶️https://t.co/IM1uYibmqW\n윤호▶️https://t.co/9Zmisy4as4\n여상▶️https://t.co/KnlFa0qHWL\n산▶️https://t.co/whXudCGQsT\n민기▶️https://t.co/0eookHxy44\n우영▶️https://t.co/7cIZtLStPT\n종호▶️https://t.co/MPNt3a5MKB",
+   "images": [
+    "https://pbs.twimg.com/media/HZPhsvRa0AAeQyW.jpg",
+    "https://pbs.twimg.com/media/HZPhsvRbUAAf8p8.jpg"
+   ],
+   "published": "2026-12-13T03:00:02Z",
+   "category": "event",
+   "members": [],
+   "events": [
+    {
+     "label": "Fan sign and 1:1 video call entry deadline",
+     "start": "2026-12-15T14:59:00Z",
+     "end": null,
+     "has_time": true
+    },
+    {
+     "label": "GOLDENHOUR Part 6 in-person fan sign",
+     "start": "2026-12-19T11:00:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "ATEEZ announces GOLDENHOUR Part 6 fan sign and 1:1 video call event with Apple Music",
+   "summary_en": "ATEEZ's 15th mini album GOLDENHOUR Part 6 has a fan sign and 1:1 video call event, with a school uniform theme and Apple Music-exclusive photocard perks. Entries close December 15 at 11:59 PM KST, and the in-person fan sign is set for December 19 at 8 PM KST.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-13T11:17:00Z",
+   "img_hash": [
+    "4d551f09614d6161",
+    "4d55170b71714d4d"
+   ],
+   "topic": "tf31e9ab0bc"
   },
   {
    "id": "news:에이티즈배드신드롬타고빌보드200통산4번째1위데뷔9년차전성기",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:17:01Z",
+ "updated": "2026-12-13T11:17:00Z",
  "events": [
   {
    "label": "ATEEZ 2027 SEASON'S GREETINGS pre-orders (UNIVERSAL MUSIC STORE)",
@@ -817,6 +817,19 @@
    "members": []
   },
   {
+   "label": "Medipeel ambassador official announcement",
+   "start": "2026-12-13T15:00:00Z",
+   "end": null,
+   "has_time": false,
+   "item_id": "x:2131982502478881235",
+   "title": "Medipeel teases SAN as its new ambassador, official announcement on December 14",
+   "url": "https://x.com/ATEEZUD/status/2131982502478881235",
+   "category": "event",
+   "members": [
+    "San"
+   ]
+  },
+  {
    "label": "Fromm ONE ON ONE VIDEO CALL result announcement",
    "start": "2026-12-14T08:00:00Z",
    "end": null,
@@ -847,6 +860,17 @@
    "title": "Upgrade ticket lottery open for 2027 ATEEZ WORLD TOUR [ZERO TO ALL] in Japan",
    "url": "https://x.com/ATEEZofficialjp/status/2130860068425900417",
    "category": "tour",
+   "members": []
+  },
+  {
+   "label": "Fan sign and 1:1 video call entry deadline",
+   "start": "2026-12-15T14:59:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2131947225484067276",
+   "title": "ATEEZ announces GOLDENHOUR Part 6 fan sign and 1:1 video call event with Apple Music",
+   "url": "https://x.com/applemusic_m/status/2131947225484067276",
+   "category": "event",
    "members": []
   },
   {
@@ -913,6 +937,17 @@
     "San",
     "Wooyoung"
    ]
+  },
+  {
+   "label": "GOLDENHOUR Part 6 in-person fan sign",
+   "start": "2026-12-19T11:00:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2131947225484067276",
+   "title": "ATEEZ announces GOLDENHOUR Part 6 fan sign and 1:1 video call event with Apple Music",
+   "url": "https://x.com/applemusic_m/status/2131947225484067276",
+   "category": "event",
+   "members": []
   },
   {
    "label": "One-on-one video call event",
