@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-14T17:17:01Z",
+ "updated": "2026-12-14T17:19:57Z",
  "items": [
+  {
+   "id": "news:ateez여상베이지가디건셀카",
+   "source": "news",
+   "platform": "News",
+   "account": "톱스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zbjk5LWN6ZnE2Vk9GTUI5RFhyd2JaTU5Rc2VIWmplcUVpM0ZnSzFPUkhWSkNZcEdfRlJvcXdRdjZrOTRBNGpmVGZWYWlwTUNvakp3ZDhsYUU4WHlrVnlwaUM1R3lCNmg5RUpNZU5HYmIyZw?oc=5",
+   "title": "ATEEZ 여상, 베이지 가디건 셀카",
+   "text": "ATEEZ 여상, 베이지 가디건 셀카 톱스타뉴스",
+   "images": [],
+   "published": "2026-12-14T14:58:22Z",
+   "category": "sns",
+   "members": [
+    "Yeosang"
+   ],
+   "events": [],
+   "title_en": "Yeosang Shares a Selfie in a Beige Cardigan",
+   "summary_en": "Yeosang posted a selfie wearing a beige cardigan, drawing attention from fans.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-14T17:19:57Z",
+   "img_hash": [],
+   "topic": "ta1a93aeca7"
+  },
   {
    "id": "yt:2tsTgnWstaU",
    "source": "youtube",
@@ -387,6 +411,32 @@
     "c096988cd63c3c34"
    ],
    "topic": "tf5ae9d8c8a"
+  },
+  {
+   "id": "news:놀토에이티즈성화x산x우영크리스마스접수",
+   "source": "news",
+   "platform": "News",
+   "account": "톱스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HLVE2a0ItQjVuWE5tc2RfN0JUd3lGc2VFbHl2MWhQM2lEUlM0WEhmYWZYcGdFaTkwbDR5SmVrNTZHOXRieGlHUnFsT3RJRUI3WFlDTFNrSl96WUdDVTEwbFNoOTU1Q1UtazRTZndvaGdFUQ?oc=5",
+   "title": "놀토 에이티즈 성화X산X우영 크리스마스 접수",
+   "text": "놀토 에이티즈 성화X산X우영 크리스마스 접수 톱스타뉴스",
+   "images": [],
+   "published": "2026-12-14T03:33:06Z",
+   "category": "press",
+   "members": [
+    "Seonghwa",
+    "San",
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Seonghwa, San and Wooyoung's Christmas Request Accepted on Amazing Saturday",
+   "summary_en": "Seonghwa, San and Wooyoung have been reported as part of a Christmas segment on the variety show Amazing Saturday (Nolto).",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-14T17:19:57Z",
+   "img_hash": [],
+   "topic": "t0665c801c2"
   },
   {
    "id": "news:enjoyateezgoldenhourpart6makestaristhepuppyonyourshoulderyourpetphotocardswithme",
@@ -1417,6 +1467,28 @@
     "311351090f6fcf4d"
    ],
    "topic": "t828bbb8c3c"
+  },
+  {
+   "id": "news:anighttoremembersanaateezaespamoresparkthestageat2026musicbankglobalfestivalday1",
+   "source": "news",
+   "platform": "News",
+   "account": "EASTPAVILION",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTGtHTk41ejhJM3J5b2tmeTdIUk9BY1ItM0N4ZHlSQjZoLUhxY1Q5d041eGNpWTFGR0RxNmVfTDJTWXFIY0swckFLMFg4eWYxNnJ2NmFiODJhc0xiejdPMzh6RW1xMXNlN1FlSHA1aExFdGc1Vi05cGd5OGxzcTFpS2NjYTk?oc=5",
+   "title": "A Night to Remember: SANA, ATEEZ, aespa & More Spark the Stage at 2026 Music Bank Global Festival Day 1",
+   "text": "A Night to Remember: SANA, ATEEZ, aespa & More Spark the Stage at 2026 Music Bank Global Festival Day 1 EASTPAVILION",
+   "images": [],
+   "published": "2026-12-12T08:00:00Z",
+   "category": "press",
+   "members": [],
+   "events": [],
+   "title_en": "SANA, ATEEZ, aespa and More Light Up Day 1 of the 2026 Music Bank Global Festival",
+   "summary_en": "ATEEZ joined SANA, aespa and other acts on the stage of Day 1 of the 2026 Music Bank Global Festival, as reported by EASTPAVILION.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-14T17:19:57Z",
+   "img_hash": [],
+   "topic": "t599efd2066"
   },
   {
    "id": "news:ateezreleasessixthjapanesesingleaimformore",
