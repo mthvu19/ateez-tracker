@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-14T13:17:00Z",
+ "updated": "2026-12-14T14:17:01Z",
  "items": [
+  {
+   "id": "yt:2tsTgnWstaU",
+   "source": "youtube",
+   "platform": "YouTube",
+   "account": "ATEEZ",
+   "tier": "official",
+   "url": "https://www.youtube.com/shorts/2tsTgnWstaU",
+   "title": "사랑하는 우리 둘이 언제나 이대로🍒 #Shorts",
+   "text": "사랑하는 우리 둘이 언제나 이대로🍒\n\n#ATEEZ #에이티즈",
+   "images": [
+    "https://i3.ytimg.com/vi/2tsTgnWstaU/hqdefault.jpg"
+   ],
+   "published": "2026-12-14T14:00:21Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ shares a new YouTube Short with a cherry-emoji caption about \"us two\"",
+   "summary_en": "ATEEZ posted a YouTube Short on their channel captioned \"Us two, let it always stay like this\" with a cherry emoji and the hashtags #ATEEZ and #에이티즈. The post doesn't name any specific members.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-14T14:17:01Z",
+   "topic": "tf45f3c1b6c"
+  },
   {
    "id": "x:2132432823026078196",
    "source": "x",
