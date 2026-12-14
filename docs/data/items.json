@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-14T01:17:00Z",
+ "updated": "2026-12-14T01:52:48Z",
  "items": [
+  {
+   "id": "news:빅데이터로본다보이그룹2026년12월브랜드평판1위방탄소년단2위에이티즈3위빅뱅",
+   "source": "news",
+   "platform": "News",
+   "account": "일간투데이",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZXzNTNHpsVktjTFV4OGszcUFNeEJZNmdIRHRMajJ5cHQ5YTVnSEVFQWszMk1GQ0N1emxUdVVBZ1JpZWU1amNBOWQwbUc0dWNkSG4xRURDa2tBRjM5R1dBdXBNYWp2cEM1U3Nj?oc=5",
+   "title": "[빅데이터로본다] 보이그룹 2026년 12월 브랜드평판... 1위 방탄소년단, 2위 에이티즈, 3위 빅뱅",
+   "text": "[빅데이터로본다] 보이그룹 2026년 12월 브랜드평판... 1위 방탄소년단, 2위 에이티즈, 3위 빅뱅 일간투데이",
+   "images": [],
+   "published": "2026-12-13T21:34:17Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ Ranks 2nd in December 2026 Boy Group Brand Reputation Chart",
+   "summary_en": "Big data brand reputation rankings for boy groups in December 2026 put BTS in 1st place, ATEEZ in 2nd, and BIGBANG in 3rd, according to Ilgan Tuday.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-14T01:52:48Z",
+   "img_hash": [],
+   "topic": "t8a73cb051d"
+  },
+  {
+   "id": "news:ateez홍중공연장백스테이지인증",
+   "source": "news",
+   "platform": "News",
+   "account": "톱스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBhQ1N2NlZXOXJYc09EcVNvSnlRYlAzOTlGZlNrdHA2WmU0RHRNazYtZFhWeF93OV9aemZfeElzV1JHSC1yUHBubDQ4amxfYWlEOFRfTjhZbFJ1ZnJjenhWNGxSRmt2RS1saWxQRmhCTlBOUQ?oc=5",
+   "title": "ATEEZ 홍중, 공연장 백스테이지 인증",
+   "text": "ATEEZ 홍중, 공연장 백스테이지 인증 톱스타뉴스",
+   "images": [],
+   "published": "2026-12-13T14:22:15Z",
+   "category": "sns",
+   "members": [
+    "Hongjoong"
+   ],
+   "events": [],
+   "title_en": "Hongjoong Shares Backstage Photo From Concert Venue",
+   "summary_en": "Top Star News reports that Hongjoong posted a backstage certification photo from a concert venue.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-14T01:52:48Z",
+   "img_hash": [],
+   "topic": "ta700089522"
+  },
   {
    "id": "x:2132116802612453530",
    "source": "x",
@@ -260,6 +306,30 @@
    "fetched": "2026-12-13T09:39:29Z",
    "img_hash": [],
    "topic": "tba3e6ce965"
+  },
+  {
+   "id": "news:에이티즈종호모자와마스크로완벽무장포토엔hd",
+   "source": "news",
+   "platform": "News",
+   "account": "뉴스엔",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TYkN2ci13VEFtSVljWXdaQWhqUTBBdFkxLXNkbnpMdTU4R1FYZnhUNTVXVl9DajFySTk2c0FxRlcwRkFLNlNPdG5DdmU5T1FxeEtQTlljUU9MLVhDWXBJNEVzN2x2TkVn?oc=5",
+   "title": "에이티즈 종호 ‘모자와 마스크로 완벽 무장’[포토엔HD]",
+   "text": "에이티즈 종호 ‘모자와 마스크로 완벽 무장’[포토엔HD] 뉴스엔",
+   "images": [],
+   "published": "2026-12-13T07:59:03Z",
+   "category": "press",
+   "members": [
+    "Jongho"
+   ],
+   "events": [],
+   "title_en": "Jongho Goes Fully Covered in Hat and Mask in New Photos",
+   "summary_en": "Newsen's Photo N HD feature shows ATEEZ's Jongho arriving in a hat and mask for a fully covered look.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-14T01:52:48Z",
+   "img_hash": [],
+   "topic": "tce32f45d30"
   },
   {
    "id": "x:2132005960470417750",
