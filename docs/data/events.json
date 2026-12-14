@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:17:00Z",
+ "updated": "2026-12-14T03:17:00Z",
  "events": [
   {
    "label": "ATEEZ 2027 SEASON'S GREETINGS pre-orders (UNIVERSAL MUSIC STORE)",
@@ -863,6 +863,17 @@
    "members": []
   },
   {
+   "label": "Sale ends",
+   "start": "2026-12-15T14:59:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2132274658816688232",
+   "title": "ATEEZ one-on-one video call via Apple Music on Dec 19 at 9 PM KST",
+   "url": "https://x.com/fansign_info/status/2132274658816688232",
+   "category": "event",
+   "members": []
+  },
+  {
    "label": "Fan sign and 1:1 video call entry deadline",
    "start": "2026-12-15T14:59:00Z",
    "end": null,
@@ -870,6 +881,17 @@
    "item_id": "x:2131947225484067276",
    "title": "ATEEZ announces GOLDENHOUR Part 6 fan sign and 1:1 video call event with Apple Music",
    "url": "https://x.com/applemusic_m/status/2131947225484067276",
+   "category": "event",
+   "members": []
+  },
+  {
+   "label": "Result announcement",
+   "start": "2026-12-16T08:00:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2132274658816688232",
+   "title": "ATEEZ one-on-one video call via Apple Music on Dec 19 at 9 PM KST",
+   "url": "https://x.com/fansign_info/status/2132274658816688232",
    "category": "event",
    "members": []
   },
@@ -946,6 +968,17 @@
    "item_id": "x:2131947225484067276",
    "title": "ATEEZ announces GOLDENHOUR Part 6 fan sign and 1:1 video call event with Apple Music",
    "url": "https://x.com/applemusic_m/status/2131947225484067276",
+   "category": "event",
+   "members": []
+  },
+  {
+   "label": "One-on-one video call",
+   "start": "2026-12-19T12:00:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2132274658816688232",
+   "title": "ATEEZ one-on-one video call via Apple Music on Dec 19 at 9 PM KST",
+   "url": "https://x.com/fansign_info/status/2132274658816688232",
    "category": "event",
    "members": []
   },
@@ -1049,6 +1082,17 @@
    "members": [
     "San"
    ]
+  },
+  {
+   "label": "2026 MBC Gayo Daejejeon broadcast",
+   "start": "2026-12-31T11:50:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2132263084752560352",
+   "title": "ATEEZ Confirmed for 2026 MBC Gayo Daejejeon Lineup on December 31",
+   "url": "https://x.com/1024updates/status/2132263084752560352",
+   "category": "schedule",
+   "members": []
   },
   {
    "label": "MUSIC EXPO 2026 in TAIPEI ARENA SPECIAL EDITION on NHK BS",

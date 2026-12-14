@@ -1,6 +1,206 @@
 {
- "updated": "2026-12-14T02:17:00Z",
+ "updated": "2026-12-14T03:17:00Z",
  "items": [
+  {
+   "id": "news:enjoyateezgoldenhourpart6makestaristhepuppyonyourshoulderyourpetphotocardswithme",
+   "source": "news",
+   "platform": "News",
+   "account": "Howl.Link",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE81MElQYTEwZmp6VzNYRHk5a1diQTdQdTdjd0doelY5V0lPcV94WVVfbXVwRExGeGR3R3dF?oc=5",
+   "title": "Enjoy ATEEZ Golden Hour Part 6 Makestar \"Is The Puppy on Your Shoulder Your Pet?\" Photocards With Me",
+   "text": "Enjoy ATEEZ Golden Hour Part 6 Makestar \"Is The Puppy on Your Shoulder Your Pet?\" Photocards With Me Howl.Link",
+   "images": [],
+   "published": "2026-12-14T02:26:50Z",
+   "category": "event",
+   "members": [],
+   "events": [],
+   "title_en": "Makestar Promotes Golden Hour Part 6 Photocards Featuring ATEEZ",
+   "summary_en": "Makestar is promoting photocards tied to ATEEZ's Golden Hour Part 6, including a design titled 'Is The Puppy on Your Shoulder Your Pet?'.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-14T03:17:00Z",
+   "img_hash": [],
+   "topic": "t1dad1e7339"
+  },
+  {
+   "id": "x:2132274658816688232",
+   "source": "x",
+   "platform": "X",
+   "account": "@fansign_info",
+   "tier": "partner",
+   "url": "https://x.com/fansign_info/status/2132274658816688232",
+   "title": "#Ateez #에이티즈",
+   "text": "#Ateez #에이티즈\nhttps://buff.ly/ShHdqEA\n\n🛍️Store: Applemusic\n😎Event: ONE ON ONE VIDEO CALL\n🕑Date: Dec 19 21:00 KST\n🌟Sale Ends: Dec 15 23:59 KST\n🥳Result: Dec 16 17:00 KST\nhttps://bit.ly/xfansigninfo\n\n#kpop #fansign #videocall",
+   "images": [
+    "https://pbs.twimg.com/media/HZdcgNJXwAArD9z.jpg"
+   ],
+   "published": "2026-12-14T00:41:09Z",
+   "category": "event",
+   "members": [],
+   "events": [
+    {
+     "label": "Sale ends",
+     "start": "2026-12-15T14:59:00Z",
+     "end": null,
+     "has_time": true
+    },
+    {
+     "label": "Result announcement",
+     "start": "2026-12-16T08:00:00Z",
+     "end": null,
+     "has_time": true
+    },
+    {
+     "label": "One-on-one video call",
+     "start": "2026-12-19T12:00:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "ATEEZ one-on-one video call via Apple Music on Dec 19 at 9 PM KST",
+   "summary_en": "Apple Music is holding a one-on-one video call event with ATEEZ on December 19 at 21:00 KST. Sales close December 15 at 23:59 KST, and results will be announced December 16 at 17:00 KST.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-14T03:17:00Z",
+   "img_hash": [
+    "7151d8c8ece43b2f"
+   ],
+   "topic": "tf31e9ab0bc"
+  },
+  {
+   "id": "x:2132263084752560352",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2132263084752560352",
+   "title": "ATEEZ is on the lineup for 2026 MBC Gayo Daejejeon to be held on Dec 31 (Thu) 8:50pm KST",
+   "text": "ATEEZ is on the lineup for 2026 MBC Gayo Daejejeon to be held on Dec 31 (Thu) 8:50pm KST\n\n#ATEEZ #에이티즈 @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HZdR-U2bMAAvpsB.jpg"
+   ],
+   "published": "2026-12-13T23:55:09Z",
+   "category": "schedule",
+   "members": [],
+   "events": [
+    {
+     "label": "2026 MBC Gayo Daejejeon broadcast",
+     "start": "2026-12-31T11:50:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "ATEEZ Confirmed for 2026 MBC Gayo Daejejeon Lineup on December 31",
+   "summary_en": "ATEEZ is on the lineup for the 2026 MBC Gayo Daejejeon, set for Thursday, December 31 at 8:50 PM KST.",
+   "ai": "en",
+   "category_label": "Schedule",
+   "fetched": "2026-12-14T03:17:00Z",
+   "img_hash": [
+    "0e868e8e0f170705"
+   ],
+   "topic": "t237d390ee1"
+  },
+  {
+   "id": "x:2132250609407467759",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2132250609407467759",
+   "title": "BAD” has surpassed 30 Million streams on Melon.",
+   "text": "BAD” has surpassed 30 Million streams on Melon.\n \n*It also remains the most streamed song and the song with the highest number of unique listeners by a  4th gen boy group releases in 2026 \n\n#에이티즈 @ATEEZofficial #ATEEZ",
+   "images": [
+    "https://pbs.twimg.com/media/HZdGoKVWwAEZ0dF.jpg"
+   ],
+   "published": "2026-12-13T23:05:35Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "BAD Surpasses 30 Million Streams on Melon",
+   "summary_en": "ATEEZ's BAD has passed 30 million streams on Melon and remains the most streamed song by a 4th gen boy group release in 2026, with the highest number of unique listeners.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-14T03:17:00Z",
+   "img_hash": [
+    "4074391d595d1de1"
+   ],
+   "topic": "t9af0e7f60d"
+  },
+  {
+   "id": "x:2132249985848672702",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2132249985848672702",
+   "title": ".@ATEEZofficial BAD has now re-entered the top 10 on YouTube South Korea 🇰🇷 Weekly Top Songs",
+   "text": ".@ATEEZofficial BAD has now re-entered the top 10 on YouTube South Korea 🇰🇷 Weekly Top Songs\n\n #에이티즈 #ATEEZ",
+   "images": [
+    "https://pbs.twimg.com/media/HZdGD5HXsAArmrc.jpg"
+   ],
+   "published": "2026-12-13T23:03:06Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "BAD Returns to Top 10 on YouTube South Korea Weekly Top Songs",
+   "summary_en": "BAD has re-entered the top 10 of the YouTube South Korea Weekly Top Songs chart.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-14T03:17:00Z",
+   "img_hash": [
+    "3939313931393931"
+   ],
+   "topic": "te1af5ef289"
+  },
+  {
+   "id": "x:2132248800077205529",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2132248800077205529",
+   "title": "Worldwide Apple Music Song Chart",
+   "text": "Worldwide Apple Music Song Chart\n\n144. BAD (+2)\n\n*161 days on the chart / 49 peak \n\n@ATEEZofficial \n#ATEEZ #에이티즈\n#GOLDENHOUR #GOLDENHOUR_Part5 #BAD",
+   "images": [],
+   "published": "2026-12-13T22:58:23Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "BAD Ranks No. 144 on Worldwide Apple Music Song Chart",
+   "summary_en": "BAD climbed two spots to No. 144 on the Worldwide Apple Music Song Chart, has been on the chart for 161 days, and has peaked at No. 49.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-14T03:17:00Z",
+   "img_hash": [],
+   "topic": "t69266782d8"
+  },
+  {
+   "id": "x:2132248391505633668",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2132248391505633668",
+   "title": "BAD’ has now re-entered the Spotify Daily Top Songs chart in Japan 🇯🇵",
+   "text": "BAD’ has now re-entered the Spotify Daily Top Songs chart in Japan 🇯🇵\n\n@ATEEZofficial \n#에이티즈 #ATEEZ",
+   "images": [
+    "https://pbs.twimg.com/media/HZdEnEfXMAADCmP.jpg"
+   ],
+   "published": "2026-12-13T22:56:46Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "BAD' re-enters Spotify Daily Top Songs chart in Japan",
+   "summary_en": "ATEEZ's BAD' has returned to the Spotify Daily Top Songs chart in Japan.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-14T03:17:00Z",
+   "img_hash": [
+    "642421e9c9c24101"
+   ],
+   "topic": "t44ddfea1b2"
+  },
   {
    "id": "news:빅데이터로본다보이그룹2026년12월브랜드평판1위방탄소년단2위에이티즈3위빅뱅",
    "source": "news",
@@ -22,6 +222,28 @@
    "fetched": "2026-12-14T01:52:48Z",
    "img_hash": [],
    "topic": "t8a73cb051d"
+  },
+  {
+   "id": "news:txtateezstraykidscortisillitenhypenp1harmonybtslngshotandmoreclaimtopspotsonbill",
+   "source": "news",
+   "platform": "News",
+   "account": "Soompi",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSzBMTUFSM3pwb3JQUFRFaE9ETy16U3ZTc0ZUY2dIbFNkb1dMUG5KTWpWVHNiWGFUWnA0UURlR0hVUEhOUWxmWXp1cU92MGNHTDZ1MXNmMlZqcG4zajRwcURnTkNvR0F0d2s2cHo0QWN0czZqRThuTmxhbnBudW9abkVSNGNncDY1UkJSZVNjR2VPamgwak01dVZ5bjFRbXYxMi1mRmNLd2FZN2pGOXVPZERFU1o0YWRZeE1PNktSOUloUXB1TTRsWFQzanRsVXpaWVpORml4MnFLeXFqdUZsNVFOekw3SjZfU0l5TmlYQ01vVGxY?oc=5",
+   "title": "TXT, ATEEZ, Stray Kids, CORTIS, ILLIT, ENHYPEN, P1Harmony, BTS, LNGSHOT, And More Claim Top Spots On Billboard World Albums Chart",
+   "text": "TXT, ATEEZ, Stray Kids, CORTIS, ILLIT, ENHYPEN, P1Harmony, BTS, LNGSHOT, And More Claim Top Spots On Billboard World Albums Chart Soompi",
+   "images": [],
+   "published": "2026-12-13T16:11:26Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ Claims a Top Spot on Billboard World Albums Chart Alongside Major K-pop Acts",
+   "summary_en": "ATEEZ is among the K-pop groups that took top spots on the Billboard World Albums Chart, alongside TXT, Stray Kids, ENHYPEN, BTS, and others.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-14T03:17:00Z",
+   "img_hash": [],
+   "topic": "t597614be60"
   },
   {
    "id": "news:ateez홍중공연장백스테이지인증",
@@ -1766,6 +1988,28 @@
    "fetched": "2026-12-12T22:02:23Z",
    "img_hash": [],
    "topic": "tf2a46934fb"
+  },
+  {
+   "id": "news:ateezdashingeightmenvideo",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5weW5sS0JOUUxVSkk2bmhmRDVhb0MzZldFTm9hX3hQMzNtS3I2VWs1MjBTSWQ3dFp6Y3g5VUhtNTJDTzRZT3REXzk2RDdvbHVJOEU0a2IteFRNZU5Yai0yN2xlQ1NadlpCT0VoTkI0cE5VY2tBZ01CbA?oc=5",
+   "title": "ATEEZ 'Dashing Eight Men!' [★Video]",
+   "text": "ATEEZ 'Dashing Eight Men!' [★Video] 스타뉴스",
+   "images": [],
+   "published": "2026-12-11T06:07:30Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ Features in a New Video for 'Dashing Eight Men!'",
+   "summary_en": "Star News has shared a video centered on ATEEZ's 'Dashing Eight Men!'.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-14T03:17:00Z",
+   "img_hash": [],
+   "topic": "t716d17915c"
   },
   {
    "id": "x:2131266452640678343",
