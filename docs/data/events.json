@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:17:01Z",
+ "updated": "2026-12-14T11:17:00Z",
  "events": [
   {
    "label": "ATEEZ 2027 SEASON'S GREETINGS pre-orders (UNIVERSAL MUSIC STORE)",
@@ -883,6 +883,20 @@
    "url": "https://x.com/applemusic_m/status/2131947225484067276",
    "category": "event",
    "members": []
+  },
+  {
+   "label": "KakaoTalk emoticon release '9트쫑 | 이모티콘 이리 오너라'",
+   "start": "2026-12-15T15:00:00Z",
+   "end": null,
+   "has_time": false,
+   "item_id": "x:2132432823026078196",
+   "title": "San and Wooyoung KakaoTalk Emoticons Set for December 16 Release",
+   "url": "https://x.com/ATEEZUD/status/2132432823026078196",
+   "category": "release",
+   "members": [
+    "San",
+    "Wooyoung"
+   ]
   },
   {
    "label": "Result announcement",
