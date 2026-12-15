@@ -1,6 +1,187 @@
 {
- "updated": "2026-12-15T02:17:01Z",
+ "updated": "2026-12-15T03:17:00Z",
  "items": [
+  {
+   "id": "x:2132674602275057946",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2132674602275057946",
+   "title": "[🎬] SAN on Medipeel's SAN-Kissed Skin Challenge",
+   "text": "[🎬] SAN on Medipeel's SAN-Kissed Skin Challenge\n\n#SANxMEDIPEEL #CHOISAN #산 #메디필 @medipeel_ @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2132674582364798976/img/bt2jVdFHToWIyaoV.jpg"
+   ],
+   "published": "2026-12-15T03:10:23Z",
+   "category": "video",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "SAN Takes On Medipeel's SAN-Kissed Skin Challenge",
+   "summary_en": "ATEEZ's San has shared a video for the Medipeel SAN-Kissed Skin Challenge, posted on the ATEEZ UD account and tagging Medipeel and ATEEZ.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-15T03:17:00Z",
+   "img_hash": [
+    "0be3a39911248d8f"
+   ],
+   "topic": "t663ddeecdc"
+  },
+  {
+   "id": "x:2132672102637699133",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficialjp",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficialjp/status/2132672102637699133",
+   "title": "[📢] 2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN アップグレードチケットのお申し込みは本日12時スタート！",
+   "text": "[📢] 2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN アップグレードチケットのお申し込みは本日12時スタート！\n\n🎫【アップグレードチケット抽選受付】\n📅 ~ 2026年12月21日(月) 23:59\n\n#ATEEZ #에이티즈 #エイティーズ \n#Zero_To_All https://twitter.com/ateezofficialjp/status/2130860068425900417",
+   "images": [],
+   "published": "2026-12-15T03:00:27Z",
+   "category": "tour",
+   "members": [],
+   "events": [
+    {
+     "label": "Upgrade ticket lottery application opens",
+     "start": "2026-12-15T03:00:00Z",
+     "end": "2026-12-21T14:59:00Z",
+     "has_time": true
+    }
+   ],
+   "title_en": "2027 ATEEZ World Tour ZERO TO ALL Japan Leg: Upgrade Ticket Lottery Open Now",
+   "summary_en": "Upgrade ticket applications for the 2027 ATEEZ World Tour [ZERO TO ALL] in Japan opened today at 12:00 and close on December 21, 2026 at 23:59.",
+   "ai": "en",
+   "category_label": "Concert/Tour",
+   "fetched": "2026-12-15T03:17:00Z",
+   "img_hash": [],
+   "topic": "t7156ab0da3"
+  },
+  {
+   "id": "news:santakarinamemegrowsaschoisanandtwsjointhetrendkpopkhallyu",
+   "source": "news",
+   "platform": "News",
+   "account": "Howl.Link",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAtcm53dmlKelBFU0hrbmNFQ3JtZS1GYXlncm4zeHVQV0FmQmN3a1JnYjJQeURJQ2NyalVr?oc=5",
+   "title": "'Santa Karina' Meme Grows as Choi San and TWS Join the Trend | K-POP | K-HALLYU",
+   "text": "'Santa Karina' Meme Grows as Choi San and TWS Join the Trend | K-POP | K-HALLYU Howl.Link",
+   "images": [],
+   "published": "2026-12-14T23:25:44Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "'Santa Karina' Meme Spreads as Choi San and TWS Join the Trend",
+   "summary_en": "The 'Santa Karina' meme is gaining traction after Choi San and TWS joined in, according to Howl.Link.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-15T03:17:00Z",
+   "img_hash": [],
+   "topic": "tec16a9971f"
+  },
+  {
+   "id": "x:2132573610623582252",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2132573610623582252",
+   "title": "@ATEEZofficial https://www.billboard.com/lists/best-k-pop-songs-2026/unchild-ting-ting/?taid=6b2049e498e58d0001063909&utm_campaign=trueanth…",
+   "text": "@ATEEZofficial https://www.billboard.com/lists/best-k-pop-songs-2026/unchild-ting-ting/?taid=6b2049e498e58d0001063909&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+   "images": [],
+   "published": "2026-12-14T20:29:04Z",
+   "category": "press",
+   "members": [],
+   "events": [],
+   "title_en": "Billboard's Best K-pop Songs of 2026 list features ATEEZ",
+   "summary_en": "A post tagging ATEEZ's official account shared a link to Billboard's list of the best K-pop songs of 2026. The link is the only detail given, so the specific song featured is not confirmed here.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-15T03:17:00Z",
+   "img_hash": [],
+   "topic": "tfd6bd2abd0"
+  },
+  {
+   "id": "x:2132573496429424676",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2132573496429424676",
+   "title": "'BAD' has been named as one of the 'Best K-pop Songs of 2026' by Billboard",
+   "text": "'BAD' has been named as one of the 'Best K-pop Songs of 2026' by Billboard \n\n#ATEEZ #에이티즈 @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HZhsSD3WEAAXokg.jpg",
+    "https://pbs.twimg.com/media/HZhsSi-XAAA4vwm.jpg"
+   ],
+   "published": "2026-12-14T20:28:37Z",
+   "category": "press",
+   "members": [],
+   "events": [],
+   "title_en": "BAD named one of the Best K-pop Songs of 2026 by Billboard",
+   "summary_en": "ATEEZ's BAD has been named one of the Best K-pop Songs of 2026 by Billboard. The honor puts the track on the publication's year-end list.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-15T03:17:00Z",
+   "img_hash": [
+    "42409ac0d0969492",
+    "a8d094a484948894"
+   ],
+   "topic": "tfd6bd2abd0"
+  },
+  {
+   "id": "x:2132571661668868195",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2132571661668868195",
+   "title": "@ATEEZofficial https://www.teenvogue.com/story/best-k-pop-music-videos-of-2026",
+   "text": "@ATEEZofficial https://www.teenvogue.com/story/best-k-pop-music-videos-of-2026",
+   "images": [],
+   "published": "2026-12-14T20:21:20Z",
+   "category": "press",
+   "members": [],
+   "events": [],
+   "title_en": "Teen Vogue's Best K-pop Music Videos of 2026 list includes ATEEZ",
+   "summary_en": "A post tagging ATEEZ's official account shared a link to Teen Vogue's roundup of the best K-pop music videos of 2026. The post itself gives no further detail on which video is featured.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-15T03:17:00Z",
+   "img_hash": [],
+   "topic": "t27e4f6b44e"
+  },
+  {
+   "id": "x:2132571600020979838",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2132571600020979838",
+   "title": "'BAD' has been named as one of the 'Best K-pop Music Videos of 2026' by Teen Vogue",
+   "text": "'BAD' has been named as one of the 'Best K-pop Music Videos of 2026' by Teen Vogue\n\n#ATEEZ #에이티즈 @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HZhqj4UXoAE6hDI.jpg",
+    "https://pbs.twimg.com/media/HZhqkNnWgAAFd26.jpg"
+   ],
+   "published": "2026-12-14T20:21:05Z",
+   "category": "press",
+   "members": [],
+   "events": [],
+   "title_en": "BAD named one of the Best K-pop Music Videos of 2026 by Teen Vogue",
+   "summary_en": "ATEEZ's BAD music video has been named one of the Best K-pop Music Videos of 2026 by Teen Vogue. The recognition adds to the track's year-end press coverage.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-15T03:17:00Z",
+   "img_hash": [
+    "0080aeaa8ea4b200",
+    "80d0cc8090d880e0"
+   ],
+   "topic": "t27e4f6b44e"
+  },
   {
    "id": "news:ateez여상베이지가디건셀카",
    "source": "news",
