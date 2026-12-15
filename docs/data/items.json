@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-15T09:17:00Z",
+ "updated": "2026-12-15T10:17:00Z",
  "items": [
+  {
+   "id": "yt:sdfIgsEwsFA",
+   "source": "youtube",
+   "platform": "YouTube",
+   "account": "ATEEZ",
+   "tier": "official",
+   "url": "https://www.youtube.com/watch?v=sdfIgsEwsFA",
+   "title": "ATEEZ(에이티즈) - SAN in DOLCE & GABBANA WOMEN’S SPRING / SUMMER 2027 FASHION SHOW",
+   "text": "▶ ATEEZ Official Platform:\nhttp://ateez.kqent.com\n▶ ATEEZ Official X:\nhttps://twitter.com/ATEEZofficial\n▶ ATEEZ Official Instagram:\nhttps://instagram.com/ATEEZ_official_\n▶ ATEEZ Official TikTok:\nhttps://www.tiktok.com/@ateez_official_\n▶ ATEEZ Official Facebook:\nhttps://facebook.com/ATEEZofficial\n\n#ATEEZ #에이티즈 #SAN #산",
+   "images": [
+    "https://i4.ytimg.com/vi/sdfIgsEwsFA/hqdefault.jpg"
+   ],
+   "published": "2026-12-15T10:00:36Z",
+   "category": "video",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San Attends Dolce & Gabbana Women's Spring/Summer 2027 Fashion Show",
+   "summary_en": "ATEEZ's official YouTube channel posted a video of San at the Dolce & Gabbana Women's Spring/Summer 2027 fashion show. The description contains only the group's official social links and hashtags.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-15T10:17:00Z",
+   "topic": "tb1fc1ac2cb"
+  },
   {
    "id": "yt:rOPLfaeLyrU",
    "source": "youtube",
