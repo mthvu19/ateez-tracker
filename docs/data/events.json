@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:17:24Z",
+ "updated": "2026-12-15T11:17:01Z",
  "events": [
   {
    "label": "ATEEZ 2027 SEASON'S GREETINGS pre-orders (UNIVERSAL MUSIC STORE)",
@@ -874,6 +874,17 @@
    "members": []
   },
   {
+   "label": "GOLDENHOUR_Part6 fan sign and 1:1 video call entry deadline",
+   "start": "2026-12-15T14:59:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2132762600035287435",
+   "title": "GOLDENHOUR_Part6 fan sign and video call entries close tonight",
+   "url": "https://x.com/applemusic_m/status/2132762600035287435",
+   "category": "event",
+   "members": []
+  },
+  {
    "label": "Sale ends",
    "start": "2026-12-15T14:59:00Z",
    "end": null,
@@ -940,6 +951,17 @@
    "title": "GOLDEN HOUR : Part.6 fan sign event applications open until December 2",
    "url": "https://x.com/kpopstorecokr1/status/2127281480665534662",
    "category": "event",
+   "members": []
+  },
+  {
+   "label": "WOWOW member presale opens",
+   "start": "2026-12-18T03:00:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2132672000523153830",
+   "title": "ATEEZ 2027 World Tour [ZERO TO ALL] Japan dates announced, WOWOW presale opens Dec 18",
+   "url": "https://x.com/wowow_mj/status/2132672000523153830",
+   "category": "tour",
    "members": []
   },
   {
@@ -1234,6 +1256,28 @@
    "members": []
   },
   {
+   "label": "Tokyo show 1",
+   "start": "2027-02-02T09:30:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2132672000523153830",
+   "title": "ATEEZ 2027 World Tour [ZERO TO ALL] Japan dates announced, WOWOW presale opens Dec 18",
+   "url": "https://x.com/wowow_mj/status/2132672000523153830",
+   "category": "tour",
+   "members": []
+  },
+  {
+   "label": "Tokyo show 2",
+   "start": "2027-02-03T09:30:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2132672000523153830",
+   "title": "ATEEZ 2027 World Tour [ZERO TO ALL] Japan dates announced, WOWOW presale opens Dec 18",
+   "url": "https://x.com/wowow_mj/status/2132672000523153830",
+   "category": "tour",
+   "members": []
+  },
+  {
    "label": "JAPAN 6TH SINGLE AIM FOR MORE release",
    "start": "2027-02-09T15:00:00Z",
    "end": null,
@@ -1296,6 +1340,28 @@
    "item_id": "kq:6ac915ceb899027df4664814",
    "title": "ATEEZ announces 2027 world tour ZERO TO ALL",
    "url": "https://ateez.kqent.com/contents/6ac915ceb899027df4664814",
+   "category": "tour",
+   "members": []
+  },
+  {
+   "label": "Kobe show 1",
+   "start": "2027-02-13T08:30:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2132672000523153830",
+   "title": "ATEEZ 2027 World Tour [ZERO TO ALL] Japan dates announced, WOWOW presale opens Dec 18",
+   "url": "https://x.com/wowow_mj/status/2132672000523153830",
+   "category": "tour",
+   "members": []
+  },
+  {
+   "label": "Kobe show 2",
+   "start": "2027-02-14T06:30:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2132672000523153830",
+   "title": "ATEEZ 2027 World Tour [ZERO TO ALL] Japan dates announced, WOWOW presale opens Dec 18",
+   "url": "https://x.com/wowow_mj/status/2132672000523153830",
    "category": "tour",
    "members": []
   },

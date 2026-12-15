@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-15T10:17:24Z",
+ "updated": "2026-12-15T11:17:01Z",
  "items": [
+  {
+   "id": "x:2132791814939902059",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2132791814939902059",
+   "title": "[📷] 261215 IG Story: YEOSANG",
+   "text": "[📷] 261215 IG Story: YEOSANG\n.\n#ATEEZ #에이티즈 #YEOSANG @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HZky2YhagAACgB2.jpg"
+   ],
+   "published": "2026-12-15T10:56:08Z",
+   "category": "sns",
+   "members": [
+    "Yeosang"
+   ],
+   "events": [],
+   "title_en": "Yeosang posts an Instagram story",
+   "summary_en": "Yeosang shared a new Instagram story on December 15, tagging the official ATEEZ account.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-15T11:17:01Z",
+   "img_hash": [
+    "66e7113c3f1f8f13"
+   ],
+   "topic": "t21e7ad1b40"
+  },
   {
    "id": "yt:sdfIgsEwsFA",
    "source": "youtube",
@@ -27,6 +55,135 @@
    "topic": "tb1fc1ac2cb"
   },
   {
+   "id": "x:2132777693859193248",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficial",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficial/status/2132777693859193248",
+   "title": "[🎬] ATEEZ(에이티즈) - SAN in DOLCE &amp; GABBANA WOMEN’S SPRING / SUMMER 2027 FASHION SHOW",
+   "text": "[🎬] ATEEZ(에이티즈) - SAN in DOLCE &amp; GABBANA WOMEN’S SPRING / SUMMER 2027 FASHION SHOW\n\nhttps://youtu.be/sdfIgsEwsFA\n\n#ATEEZ #에이티즈 #SAN #산",
+   "images": [],
+   "published": "2026-12-15T10:00:01Z",
+   "category": "video",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San walks in Dolce & Gabbana Women's Spring/Summer 2027 fashion show",
+   "summary_en": "ATEEZ's official account shared a video of San at the Dolce & Gabbana Women's Spring/Summer 2027 fashion show. The video is posted on YouTube.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-15T11:17:01Z",
+   "img_hash": [],
+   "topic": "tb1fc1ac2cb"
+  },
+  {
+   "id": "x:2132762600035287435",
+   "source": "x",
+   "platform": "X",
+   "account": "@applemusic_m (repost by @ATEEZofficial)",
+   "tier": "official",
+   "url": "https://x.com/applemusic_m/status/2132762600035287435",
+   "title": "[⌛] #에이티즈 #ATEEZ",
+   "text": "[⌛] #에이티즈 #ATEEZ \n15TH MINI ALBUM [#GOLDENHOUR_Part6]\nFAN SIGN & 1:1 VIDEO CALL EVENT💌\n\n⏰이벤트 마감 D-DAY⏰\n오늘 오후 11시 59분 이벤트 응모가 마감됩니다.\n\n🏫ATEEZ와 함께 즐거운 시간 보내러🏫\n🍎애플뮤직🍎으로 GO💚",
+   "images": [],
+   "published": "2026-12-15T09:00:03Z",
+   "category": "event",
+   "members": [],
+   "events": [
+    {
+     "label": "GOLDENHOUR_Part6 fan sign and 1:1 video call entry deadline",
+     "start": "2026-12-15T14:59:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "GOLDENHOUR_Part6 fan sign and video call entries close tonight",
+   "summary_en": "ATEEZ's Apple Music fan sign and 1:1 video call event for the 15th mini album GOLDENHOUR_Part6 closes today at 11:59 PM KST. Fans can enter through Apple Music.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-15T11:17:01Z",
+   "img_hash": [],
+   "topic": "t85de0d10fc"
+  },
+  {
+   "id": "x:2132748496545726946",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficial",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficial/status/2132748496545726946",
+   "title": "[🎬] NINA 님과 해, 쩌는 짓 😎",
+   "text": "[🎬] NINA 님과 해, 쩌는 짓 😎\n\n🔗 https://youtu.be/rOPLfaeLyrU\n🔗 https://vt.tiktok.com/ZSGyUWeXM/\n🔗 https://bit.ly/49tomeK \n\n#NiziU @NiziU__official \n#ATEEZ #에이티즈 \n#GOLDENHOUR_Part6 #Drip",
+   "images": [],
+   "published": "2026-12-15T08:04:00Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ and NINA share a new video together",
+   "summary_en": "ATEEZ posted a video featuring NINA, with links to YouTube and TikTok. The post is tagged with NiziU and the GOLDENHOUR_Part6 hashtag.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-15T11:17:01Z",
+   "img_hash": [],
+   "topic": "tee562b7b0c"
+  },
+  {
+   "id": "x:2132748051718812042",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2132748051718812042",
+   "title": "[🎬] NINA 님과 해, 쩌는 짓 😎",
+   "text": "[🎬] NINA 님과 해, 쩌는 짓 😎\n\n#ATEEZ #에이티즈 #JONGHO",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2132747982554718208/img/qYSb-6UmrZkyqKdB.jpg"
+   ],
+   "published": "2026-12-15T08:02:14Z",
+   "category": "video",
+   "members": [
+    "Jongho"
+   ],
+   "events": [],
+   "title_en": "Jongho appears in a video with NINA",
+   "summary_en": "A new video featuring NINA and Jongho was shared, tagged with ATEEZ and Jongho's name.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-15T11:17:01Z",
+   "img_hash": [
+    "0f034cccc3c1c301"
+   ],
+   "topic": "tee562b7b0c"
+  },
+  {
+   "id": "x:2132747623744602211",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2132747623744602211",
+   "title": "MelOn Top 50 Artists Chart —",
+   "text": "MelOn Top 50 Artists Chart — \n2026.12.14 \n\n#2. @ATEEZofficial (+2) \n\n#ATEEZ",
+   "images": [
+    "https://pbs.twimg.com/media/HZkKqKrWEAAnTUy.jpg"
+   ],
+   "published": "2026-12-15T08:00:32Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ climbs to No. 2 on MelOn Top 50 Artists chart",
+   "summary_en": "ATEEZ rose two spots to No. 2 on the MelOn Top 50 Artists chart dated December 14, 2026.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-15T11:17:01Z",
+   "img_hash": [
+    "695c4f5c5c6a5cce"
+   ],
+   "topic": "td2c5668ea0"
+  },
+  {
    "id": "yt:rOPLfaeLyrU",
    "source": "youtube",
    "platform": "YouTube",
@@ -48,6 +205,180 @@
    "category_label": "Video",
    "fetched": "2026-12-15T08:17:01Z",
    "topic": "tee562b7b0c"
+  },
+  {
+   "id": "x:2132747125121224972",
+   "source": "x",
+   "platform": "X",
+   "account": "@ateez_charts",
+   "tier": "fan",
+   "url": "https://x.com/ateez_charts/status/2132747125121224972",
+   "title": "Almost 6 months after its release, BAD” is still pulling over 100K daily streams on Melon for 162 consecutive days",
+   "text": "Almost 6 months after its release, BAD” is still pulling over 100K daily streams on Melon for 162 consecutive days\n\n@ATEEZofficial \n#ATEEZ #에이티즈\n#GOLDENHOUR #GOLDENHOUR_Part5 #BAD",
+   "images": [
+    "https://pbs.twimg.com/media/HZkKNMMXEAAYMp6.jpg"
+   ],
+   "published": "2026-12-15T07:58:33Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "BAD still tops 100K daily Melon streams 162 days after release",
+   "summary_en": "Almost six months after its release, BAD from GOLDENHOUR_Part5 continues to pull over 100K daily streams on Melon. It has now held that level for 162 consecutive days.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-15T11:17:01Z",
+   "img_hash": [
+    "0b55d0f89898c064"
+   ],
+   "topic": "te376bbe8df"
+  },
+  {
+   "id": "x:2132733574944342173",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2132733574944342173",
+   "title": "[✉️] 261215 | YUNHO",
+   "text": "[✉️] 261215 | YUNHO",
+   "images": [
+    "https://pbs.twimg.com/media/HZj94a3aIAAREsx.jpg"
+   ],
+   "published": "2026-12-15T07:04:43Z",
+   "category": "sns",
+   "members": [
+    "Yunho"
+   ],
+   "events": [],
+   "title_en": "Yunho posts a message dated December 15",
+   "summary_en": "Yunho shared a message dated 261215, which is December 15, 2026. The post has no further text in the item.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-15T11:17:01Z",
+   "img_hash": [
+    "fb75d5dececfcdd8"
+   ],
+   "topic": "t673361a80c"
+  },
+  {
+   "id": "x:2132728074588606728",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2132728074588606728",
+   "title": "• hiphye https://www.instagram.com/p/Dg9KbOyozWl/?jplx=N29tODk1dTR5b3Nw",
+   "text": "• hiphye https://www.instagram.com/p/Dg9KbOyozWl/?jplx=N29tODk1dTR5b3Nw\n\n• tripinko https://www.instagram.com/p/Dg9LYLEn6tF/?gwpx=MW5kY2g1ZGpnc3Npeg==\n\n• hypebeast korea https://www.instagram.com/p/Dg8vifyk_3m/?gwpx=dnpsY3B6NmJsNjI5\n\n• men's now https://www.instagram.com/p/Dg9WCZ5gf6s/?lqvp=YzZibmV6c2c4dHV2\n\nMEDIPEEL AMBASSADOR CHOISAN\n#SANxMEDIPEEL #CHOISAN #산 #메디필 @medipeel_ @ATEEZofficial",
+   "images": [],
+   "published": "2026-12-15T06:42:51Z",
+   "category": "event",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San named Medipeel's new ambassador",
+   "summary_en": "San was announced as the ambassador for skincare brand Medipeel. Magazines and media outlets including hiphye, tripinko, Hypebeast Korea and Men's Now covered the news.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-15T11:17:01Z",
+   "img_hash": [],
+   "topic": "td1ed6a9599"
+  },
+  {
+   "id": "news:에이티즈산메디필신입사원으로변신글로벌모델첫화보",
+   "source": "news",
+   "platform": "News",
+   "account": "뉴스탭",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54Ulk3cTVhazczSjRpbDhILUc2U3Q5aTQ0UjBZOVhJVWw3Q0pTMjhNdkN1X0ZpWmdLQkRVSUpmRXFMMzJhRlV3N2VIYUpoRnpqS0NZX3hibng0d3U2LXh6bTR0SjA5Rjh2VDF1OA?oc=5",
+   "title": "에이티즈 산, 메디필 신입사원으로 변신…글로벌 모델 첫 화보",
+   "text": "에이티즈 산, 메디필 신입사원으로 변신…글로벌 모델 첫 화보 뉴스탭",
+   "images": [],
+   "published": "2026-12-15T06:42:13Z",
+   "category": "event",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San transforms into Medi-Peel new employee for first global model pictorial",
+   "summary_en": "San appears in his first global model pictorial for Medi-Peel, dressed as a new employee. The campaign marks his debut as the brand's model.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-15T11:17:01Z",
+   "img_hash": [],
+   "topic": "tbce5930087"
+  },
+  {
+   "id": "x:2132727690155409538",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2132727690155409538",
+   "title": "https://www.instagram.com/reel/Dg8zJUrhhjE/?dmpr=ZXRjcnluaW54OGZv",
+   "text": "https://www.instagram.com/reel/Dg8zJUrhhjE/?dmpr=ZXRjcnluaW54OGZv",
+   "images": [],
+   "published": "2026-12-15T06:41:20Z",
+   "category": "sns",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ shares a new Instagram reel",
+   "summary_en": "A new Instagram reel from ATEEZ was shared, but the post has no accompanying text describing its content.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-15T11:17:01Z",
+   "img_hash": [],
+   "topic": "t85c912232a"
+  },
+  {
+   "id": "x:2132689084464460149",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2132689084464460149",
+   "title": "[📷] 261215 IG Story: SAN",
+   "text": "[📷] 261215 IG Story: SAN\n.\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HZjVamHa8AAf75j.jpg"
+   ],
+   "published": "2026-12-15T04:07:55Z",
+   "category": "sns",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San shares an Instagram story",
+   "summary_en": "San posted a new Instagram story on December 15, tagging the official ATEEZ account.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-15T11:17:01Z",
+   "img_hash": [
+    "bd481c93a1489c9d"
+   ],
+   "topic": "t6fb40fc288"
+  },
+  {
+   "id": "x:2132681678124716119",
+   "source": "x",
+   "platform": "X",
+   "account": "@1024updates",
+   "tier": "fan",
+   "url": "https://x.com/1024updates/status/2132681678124716119",
+   "title": "https://www.instagram.com/reel/Dg8zJUrhhjE/?jplx=bDJiaGprZWY5dnU3",
+   "text": "https://www.instagram.com/reel/Dg8zJUrhhjE/?jplx=bDJiaGprZWY5dnU3",
+   "images": [],
+   "published": "2026-12-15T03:38:30Z",
+   "category": "sns",
+   "members": [],
+   "events": [],
+   "title_en": "New Instagram reel shared by ATEEZ",
+   "summary_en": "A new Instagram reel was posted, but the item contains only the link and no further details.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-15T11:17:01Z",
+   "img_hash": [],
+   "topic": "t73e8229f74"
   },
   {
    "id": "x:2132674602275057946",
@@ -105,6 +436,63 @@
    "fetched": "2026-12-15T03:17:00Z",
    "img_hash": [],
    "topic": "t7156ab0da3"
+  },
+  {
+   "id": "x:2132672000523153830",
+   "source": "x",
+   "platform": "X",
+   "account": "@wowow_mj (repost by @ATEEZofficialjp)",
+   "tier": "official",
+   "url": "https://x.com/wowow_mj/status/2132672000523153830",
+   "title": "📢WOWOW主催イベント",
+   "text": "📢WOWOW主催イベント\n\n💎＼＼#ATEEZ ワールドツアー／／💎\n2027 ATEEZ WORLD TOUR [ZERO TO ALL] IN JAPAN\nWOWOW加入者限定先行📅12/18(金)正午～受付開始🎉\n\n🗼東京：2/2(火) 18:30、2/3(水) 18:30\n⚓神戸：2/13(土) 17:30、2/14(日) 15:30\n\n🎫受付はこちら！\nhttps://auth.wowow.co.jp/realms/wip/member/membership?check_parameter=ticketboard_ateez",
+   "images": [
+    "https://pbs.twimg.com/media/HZebQ4sbkAAiWkK.jpg"
+   ],
+   "published": "2026-12-15T03:00:02Z",
+   "category": "tour",
+   "members": [],
+   "events": [
+    {
+     "label": "WOWOW member presale opens",
+     "start": "2026-12-18T03:00:00Z",
+     "end": null,
+     "has_time": true
+    },
+    {
+     "label": "Tokyo show 1",
+     "start": "2027-02-02T09:30:00Z",
+     "end": null,
+     "has_time": true
+    },
+    {
+     "label": "Tokyo show 2",
+     "start": "2027-02-03T09:30:00Z",
+     "end": null,
+     "has_time": true
+    },
+    {
+     "label": "Kobe show 1",
+     "start": "2027-02-13T08:30:00Z",
+     "end": null,
+     "has_time": true
+    },
+    {
+     "label": "Kobe show 2",
+     "start": "2027-02-14T06:30:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "ATEEZ 2027 World Tour [ZERO TO ALL] Japan dates announced, WOWOW presale opens Dec 18",
+   "summary_en": "ATEEZ's 2027 World Tour [ZERO TO ALL] will stop in Tokyo on February 2 and 3 and in Kobe on February 13 and 14, 2027. WOWOW members can book from noon KST on December 18, 2026.",
+   "ai": "en",
+   "category_label": "Concert/Tour",
+   "fetched": "2026-12-15T11:17:01Z",
+   "img_hash": [
+    "14690a0f6abbb4cd"
+   ],
+   "topic": "t6062dcc4d0"
   },
   {
    "id": "news:santakarinamemegrowsaschoisanandtwsjointhetrendkpopkhallyu",
