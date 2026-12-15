@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-15T07:17:01Z",
+ "updated": "2026-12-15T08:17:01Z",
  "items": [
+  {
+   "id": "yt:rOPLfaeLyrU",
+   "source": "youtube",
+   "platform": "YouTube",
+   "account": "ATEEZ",
+   "tier": "official",
+   "url": "https://www.youtube.com/shorts/rOPLfaeLyrU",
+   "title": "NINA 님과 해, 쩌는 짓 😎 #Shorts",
+   "text": "NINA 님과 해, 쩌는 짓 😎\n\n#NiziU \n#ATEEZ #에이티즈 \n#GOLDENHOUR_Part6 #Drip",
+   "images": [
+    "https://i3.ytimg.com/vi/rOPLfaeLyrU/hqdefault.jpg"
+   ],
+   "published": "2026-12-15T08:00:18Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ and NiziU's NINA Team Up for a Playful YouTube Short",
+   "summary_en": "ATEEZ posted a YouTube Short featuring NiziU's NINA doing fun, cool antics together. The post is tagged #GOLDENHOUR_Part6 and #Drip.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-15T08:17:01Z",
+   "topic": "tee562b7b0c"
+  },
   {
    "id": "x:2132674602275057946",
    "source": "x",
