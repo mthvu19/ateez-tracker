@@ -1,6 +1,141 @@
 {
- "updated": "2026-12-15T22:17:01Z",
+ "updated": "2026-12-15T22:56:17Z",
  "items": [
+  {
+   "id": "x:2132846895970369609",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2132846895970369609",
+   "title": "[📷] 261215 IG Story: HONGJOONG",
+   "text": "[📷] 261215 IG Story: HONGJOONG\n.\n#ATEEZ #에이티즈 #HONGJOONG @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HZlk8OAasAEC7M3.jpg"
+   ],
+   "published": "2026-12-15T14:35:01Z",
+   "category": "sns",
+   "members": [
+    "Hongjoong"
+   ],
+   "events": [],
+   "title_en": "Hongjoong posts new Instagram story",
+   "summary_en": "Hongjoong shared an Instagram story on December 15, as reported by a fan account.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-15T22:56:17Z",
+   "img_hash": [
+    "fe7ee3f2f26a6464"
+   ],
+   "topic": "t0158af8d10"
+  },
+  {
+   "id": "x:2132846760183910584",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2132846760183910584",
+   "title": "[📷] 261215 IG Story: MINGI",
+   "text": "[📷] 261215 IG Story: MINGI\n.\n#ATEEZ #에이티즈 #MINGI @ATEEZofficial (2)",
+   "images": [
+    "https://pbs.twimg.com/media/HZlk0gtaYAAQDxg.jpg"
+   ],
+   "published": "2026-12-15T14:34:28Z",
+   "category": "sns",
+   "members": [
+    "Mingi"
+   ],
+   "events": [],
+   "title_en": "Mingi posts new Instagram story",
+   "summary_en": "Mingi shared an Instagram story on December 15, as reported by a fan account.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-15T22:56:17Z",
+   "img_hash": [
+    "91e3e4ecec183081"
+   ],
+   "topic": "tf23403e645"
+  },
+  {
+   "id": "x:2132846671126302909",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2132846671126302909",
+   "title": "[🎬] Don’t touch that",
+   "text": "[🎬] Don’t touch that\n\n🔗 https://youtube.com/shorts/demUFcfDp8o?si=LyiirKIUOo194azx\n🔗 https://vt.tiktok.com/ZSGffevWx/\n🔗 https://www.instagram.com/reel/Dg-MXUWhXsG/?gwpx=MW1qNmRnenI5Nmdpbw==\n\n#ATEEZ #에이티즈 #CHOISAN @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2132846650746077184/img/4ncq2N0ru1NqU_ry.jpg"
+   ],
+   "published": "2026-12-15T14:34:07Z",
+   "category": "video",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San tagged in 'Don't touch that' clip",
+   "summary_en": "A fan account shared a clip from 'Don't touch that' tagged to San, with links on YouTube Shorts, TikTok and Instagram Reels.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-15T22:56:17Z",
+   "img_hash": [
+    "1211170b4606065a"
+   ],
+   "topic": "t0950791833"
+  },
+  {
+   "id": "x:2132841860553163247",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZstaff",
+   "tier": "official",
+   "url": "https://x.com/ATEEZstaff/status/2132841860553163247",
+   "title": "[🔔] 261225 (금) ‘2026 SBS 가요대전’ 생방송 참여 명단 안내",
+   "text": "[🔔] 261225 (금) ‘2026 SBS 가요대전’ 생방송 참여 명단 안내\n\nhttps://bit.ly/4jP8IPr\n\n#ATEEZ #에이티즈",
+   "images": [],
+   "published": "2026-12-15T14:15:00Z",
+   "category": "schedule",
+   "members": [],
+   "events": [
+    {
+     "label": "2026 SBS Gayo Daejeon live broadcast",
+     "start": "2026-12-24T15:00:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "ATEEZ confirmed for 2026 SBS Gayo Daejeon live broadcast",
+   "summary_en": "ATEEZ's staff account announced the group's participation list for the live broadcast of the 2026 SBS Gayo Daejeon on Friday, December 25. Full lineup details are available via the linked announcement.",
+   "ai": "en",
+   "category_label": "Schedule",
+   "fetched": "2026-12-15T22:56:17Z",
+   "img_hash": [],
+   "topic": "t882c700ebd"
+  },
+  {
+   "id": "x:2132839658849739230",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZofficial",
+   "tier": "official",
+   "url": "https://x.com/ATEEZofficial/status/2132839658849739230",
+   "title": "[🎬] Don’t touch that",
+   "text": "[🎬] Don’t touch that \n\n🔗 https://youtu.be/demUFcfDp8o\n🔗 https://vt.tiktok.com/ZSGfSv8jJ/\n🔗 https://bit.ly/3VRvYVg \n\n#ATEEZ #에이티즈",
+   "images": [],
+   "published": "2026-12-15T14:06:15Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ shares 'Don't touch that' video links across platforms",
+   "summary_en": "ATEEZ's official account posted a video titled 'Don't touch that' with links to YouTube, TikTok and a third short link.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-15T22:56:17Z",
+   "img_hash": [],
+   "topic": "t0950791833"
+  },
   {
    "id": "yt:demUFcfDp8o",
    "source": "youtube",
@@ -23,6 +158,62 @@
    "category_label": "Video",
    "fetched": "2026-12-15T14:17:00Z",
    "topic": "t0950791833"
+  },
+  {
+   "id": "x:2132827391244579079",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2132827391244579079",
+   "title": "[📷] 261215 IG Story: MINGI",
+   "text": "[📷] 261215 IG Story: MINGI\n.\n#ATEEZ #에이티즈 #MINGI @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/media/HZlTNLebMAAMb8q.jpg"
+   ],
+   "published": "2026-12-15T13:17:30Z",
+   "category": "sns",
+   "members": [
+    "Mingi"
+   ],
+   "events": [],
+   "title_en": "Mingi posts Instagram story on December 15",
+   "summary_en": "Mingi shared an Instagram story on December 15, as reported by a fan account.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-15T22:56:17Z",
+   "img_hash": [
+    "79e6c1c886f0f0f8"
+   ],
+   "topic": "tf23403e645"
+  },
+  {
+   "id": "x:2132802124308435332",
+   "source": "x",
+   "platform": "X",
+   "account": "@ATEEZUD",
+   "tier": "fan",
+   "url": "https://x.com/ATEEZUD/status/2132802124308435332",
+   "title": "[🎬]  SAN in DOLCE &amp; GABBANA WOMEN’S SPRING / SUMMER 2027 FASHION SHOW",
+   "text": "[🎬]  SAN in DOLCE &amp; GABBANA WOMEN’S SPRING / SUMMER 2027 FASHION SHOW\n\n▶️ https://youtu.be/sdfIgsEwsFA\n\n#ATEEZ #에이티즈 #CHOISAN #산  @ATEEZofficial",
+   "images": [
+    "https://pbs.twimg.com/amplify_video_thumb/2132802067291160576/img/EFMZIPhlm9OHeCG7.jpg"
+   ],
+   "published": "2026-12-15T11:37:06Z",
+   "category": "video",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San appears at Dolce & Gabbana Spring/Summer 2027 fashion show",
+   "summary_en": "A video of San at the Dolce & Gabbana Women's Spring/Summer 2027 fashion show has been shared with a YouTube link.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-15T22:56:17Z",
+   "img_hash": [
+    "f8c2aed8f8980c6f"
+   ],
+   "topic": "tb1fc1ac2cb"
   },
   {
    "id": "x:2132791814939902059",
