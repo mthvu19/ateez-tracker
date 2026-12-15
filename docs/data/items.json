@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:17:00Z",
+ "updated": "2026-12-15T13:52:35Z",
  "items": [
   {
    "id": "x:2132791814939902059",
@@ -493,6 +493,30 @@
     "14690a0f6abbb4cd"
    ],
    "topic": "t6062dcc4d0"
+  },
+  {
+   "id": "news:ateezjonghocũngđượcmờinhómpháthànhbảnsắpxếplạiyêuthươngbaonhiêusau19năm",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56UDZLN2R1NVk3b1ppbjFQa092cHFlbHpZZFdBSG5LLUJmM2xIRkhadHRsOU1qeHQ2OVQtTVNtdmlINy1kVi1qOFY5Yk85Q2pGeUVVTE40TFltaGg2MzdsQk5vUkQtdUx5Y0NSNEZlQ2hkOHcwd2lLUQ?oc=5",
+   "title": "ATEEZ Jongho cũng được mời...Nhóm phát hành bản sắp xếp lại 'Yêu thương bao nhiêu' sau 19 năm",
+   "text": "ATEEZ Jongho cũng được mời...Nhóm phát hành bản sắp xếp lại 'Yêu thương bao nhiêu' sau 19 năm 스타뉴스",
+   "images": [],
+   "published": "2026-12-15T02:55:35Z",
+   "category": "release",
+   "members": [
+    "Jongho"
+   ],
+   "events": [],
+   "title_en": "Jongho invited to rearranged release of 'Yêu thương bao nhiêu' after 19 years",
+   "summary_en": "Vietnamese outlet Star News reports that Jongho was also invited to take part in a rearranged version of the song 'Yêu thương bao nhiêu', released 19 years after the original. The article does not state a release date.",
+   "ai": "en",
+   "category_label": "Release",
+   "fetched": "2026-12-15T13:52:35Z",
+   "img_hash": [],
+   "topic": "t922dcec195"
   },
   {
    "id": "news:santakarinamemegrowsaschoisanandtwsjointhetrendkpopkhallyu",
@@ -2043,6 +2067,28 @@
    "fetched": "2026-12-13T03:17:00Z",
    "img_hash": [],
    "topic": "teaacb65d7a"
+  },
+  {
+   "id": "news:uzresceneateezhoànthànhsưutậpyoonkyunghokhobáuaaađầyắpfocus",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iRkdPVXNwaFM3TFJSWnh3eFFvNklISmdkVl9HNDVhT045YU9yLURmLVZGRHM2OGl4ZjNQZ3d2MnQ5dnNPRTVDOXY5bVhoZzlqbVBMSk1hTlVGSVYtRXZ2TjhUQm05S3N3bXUyaVM2VVpNanJIeGZV?oc=5",
+   "title": "Uz, Rescene, ATEEZ 'hoàn thành sưu tập'..Yoon Kyung-ho, 'kho báu AAA' đầy ắp[★FOCUS]",
+   "text": "Uz, Rescene, ATEEZ 'hoàn thành sưu tập'..Yoon Kyung-ho, 'kho báu AAA' đầy ắp[★FOCUS] 스타뉴스",
+   "images": [],
+   "published": "2026-12-12T21:53:28Z",
+   "category": "press",
+   "members": [],
+   "events": [],
+   "title_en": "Uz, Rescene and ATEEZ 'complete the collection' in Star News focus piece",
+   "summary_en": "A Star News focus article names Uz, Rescene and ATEEZ as having 'completed the collection', alongside a piece on Yoon Kyung-ho's packed 'AAA treasure trove'. The item is vague and the context is not clear from the headline alone.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-15T13:52:35Z",
+   "img_hash": [],
+   "topic": "t2fd86f1ede"
   },
   {
    "id": "x:2131775675870965969",
