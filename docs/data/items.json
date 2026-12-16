@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-16T14:14:02Z",
+ "updated": "2026-12-16T17:56:15Z",
  "items": [
+  {
+   "id": "news:에이티즈우영산밀어내고메인mc등극꺼져후드티까지제작9트쫑",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fUWRmdmUyRVVJMGhBQVNBZEJWR05pczdzamVXM2phY3pua0prY1JEc0ZsYWtJcXViQzNtQ0w3Ry16OUNJWXpYdHZKZFRaSlFTMzB6YVJmdXVaTkhlOHhycF9pdG9tYjZ3RkJFZC1RcUYxcXM?oc=5",
+   "title": "에이티즈 우영, 산 밀어내고 메인 MC 등극..'꺼져' 후드티까지 제작?[9트쫑]",
+   "text": "에이티즈 우영, 산 밀어내고 메인 MC 등극..'꺼져' 후드티까지 제작?[9트쫑] 스타뉴스",
+   "images": [],
+   "published": "2026-12-16T15:53:29Z",
+   "category": "press",
+   "members": [
+    "Yunho",
+    "San"
+   ],
+   "events": [],
+   "title_en": "Yunho Reportedly Takes Over as Main MC From San, Kkeojyeo Hoodie Rumored",
+   "summary_en": "Star News' 9 Trash Gossip segment reports that Yunho has taken over as main MC from San. It also raises the question of whether a Kkeojyeo hoodie is being produced, though this is presented as unconfirmed.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-16T17:56:15Z",
+   "img_hash": [],
+   "topic": "t491636a309"
+  },
   {
    "id": "x:2133203032578150890",
    "source": "x",
@@ -739,6 +764,32 @@
    "topic": "t5d4dcdabdc"
   },
   {
+   "id": "news:에이티즈성화민기우영극강비주얼영상",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mWXl4QWhrVU9zUDBKT1dwUVNqZGNwVVFmanJPd2p2QW1kdDQxelVTbUpQX1pobFBOcXdWWk9CUEZlZ0RxTnByb2hRSTBsWUxlWTIwbjhWLUZGczY1cFlRaTd1Qk14T2ZXVk9VQXB0UXc4YkdS?oc=5",
+   "title": "에이티즈 성화-민기-우영 '극강 비주얼!' [★영상]",
+   "text": "에이티즈 성화-민기-우영 '극강 비주얼!' [★영상] 스타뉴스",
+   "images": [],
+   "published": "2026-12-16T08:07:34Z",
+   "category": "video",
+   "members": [
+    "Seonghwa",
+    "Mingi",
+    "Yunho"
+   ],
+   "events": [],
+   "title_en": "Seonghwa, Mingi and Yunho Show Off Striking Visuals in New Video",
+   "summary_en": "Star News shared a video clip of Seonghwa, Mingi and Yunho with striking visuals. The report does not include further details.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-16T17:56:15Z",
+   "img_hash": [],
+   "topic": "t8ba841b68a"
+  },
+  {
    "id": "x:2133110597231448542",
    "source": "x",
    "platform": "X",
@@ -1054,6 +1105,28 @@
    "fetched": "2026-12-16T03:17:00Z",
    "img_hash": [],
    "topic": "t386fde1f3c"
+  },
+  {
+   "id": "news:ateezgoesbacktotheconfession",
+   "source": "news",
+   "platform": "News",
+   "account": "PAP Magazine",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYzVJY0tGNG5hTnlyN0tlU05zbW5DcXFwU1BKUDdXV1c0Z0IwVWxTQmRxZUh3MjNfZDY2cEtvZ3lyRHF2dkEyUkVYZUtuc2xiNEtWS2hmRmk5QWUyZE5QM3lsUHFQdlFSZEpkQlVYcW5VNE15QjZlbE1jNjBhcVVWeGZpSm9PMDJZVTlkbXRNUHJsSlZJ?oc=5",
+   "title": "ATEEZ Goes Back to the Confession",
+   "text": "ATEEZ Goes Back to the Confession PAP Magazine",
+   "images": [],
+   "published": "2026-12-16T00:00:00Z",
+   "category": "press",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ Goes Back to the Confession",
+   "summary_en": "PAP Magazine reports that ATEEZ has returned to The Confession. The available text does not include further details.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-16T17:56:15Z",
+   "img_hash": [],
+   "topic": "t2cda4b18ae"
   },
   {
    "id": "news:ateezlands3albumsonbillboard200foratleast4weekseachin2026",
