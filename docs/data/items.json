@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:17:13Z",
+ "updated": "2026-12-16T06:58:15Z",
  "items": [
   {
    "id": "x:2133019281918931317",
@@ -61,6 +61,28 @@
    "topic": "t386fde1f3c"
   },
   {
+   "id": "news:ateezlands3albumsonbillboard200foratleast4weekseachin2026",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5RVEg0ZXZiVWFFNDlrNGtfLXg1enFYeGl4ZEdQT2s4VzVHTDltdHhsTzlsS2pVNHdWY3F3T3prb29IVFVkVVdfeHZRYno4clRMdFN6SVY3aHo1cmRVMjdIQnRVUUpWRU1fbXo5RHh4aGhmZ3VqNDNobw?oc=5",
+   "title": "ATEEZ Lands 3 Albums on Billboard 200 for at Least 4 Weeks Each in 2026",
+   "text": "ATEEZ Lands 3 Albums on Billboard 200 for at Least 4 Weeks Each in 2026 스타뉴스",
+   "images": [],
+   "published": "2026-12-15T23:16:52Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ Lands 3 Albums on Billboard 200 for at Least 4 Weeks Each in 2026",
+   "summary_en": "ATEEZ has placed three albums on the Billboard 200, with each staying on the chart for at least four weeks in 2026.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-16T06:58:15Z",
+   "img_hash": [],
+   "topic": "t7d403e6f4f"
+  },
+  {
    "id": "news:리센느bts에이티즈제치고12월아이돌그룹파워1위",
    "source": "news",
    "platform": "News",
@@ -81,6 +103,28 @@
    "fetched": "2026-12-16T03:17:00Z",
    "img_hash": [],
    "topic": "tca7624b581"
+  },
+  {
+   "id": "news:rescenetopsdecemberidolgroupbrandrankingsaheadofbtsandateez",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrbnJBNURLb2hzTFJ6aHAwQ3pZdTNTUDhHUmtlZnVha2d0WE0wcUpnWnlqNlhiaHZTdUN0T1p4dFBjSWw0alJmU1dBYXowQkI3WENDajZhTmlHUF81RV8teG13WlA4dmtHb05TS2FFdE1oOXFPenN5Vg?oc=5",
+   "title": "RESCENE Tops December Idol Group Brand Rankings Ahead of BTS and ATEEZ",
+   "text": "RESCENE Tops December Idol Group Brand Rankings Ahead of BTS and ATEEZ 스타뉴스",
+   "images": [],
+   "published": "2026-12-15T22:36:49Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "RESCENE Tops December Idol Group Brand Rankings Ahead of BTS and ATEEZ",
+   "summary_en": "RESCENE took first place in the December idol group brand reputation rankings, ahead of BTS and ATEEZ.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-16T06:58:15Z",
+   "img_hash": [],
+   "topic": "t1ed0b7d5ed"
   },
   {
    "id": "news:mylovelyminsangthischristmasseasonateezkpopfancallyeosangyeosangtiktok",
