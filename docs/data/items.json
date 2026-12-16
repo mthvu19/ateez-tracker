@@ -1,6 +1,111 @@
 {
- "updated": "2026-12-16T02:17:00Z",
+ "updated": "2026-12-16T03:17:00Z",
  "items": [
+  {
+   "id": "x:2133019281918931317",
+   "source": "x",
+   "platform": "X",
+   "account": "@fromm_store (repost by @ATEEZofficial)",
+   "tier": "official",
+   "url": "https://x.com/fromm_store/status/2133019281918931317",
+   "title": "#에이티즈 #ATEEZ 15TH MINI ALBUM [GOLDEN HOUR : Part.6] 1:1 VIDEO CALL FANSIGN EVENT OPEN🎉",
+   "text": "#에이티즈 #ATEEZ 15TH MINI ALBUM [GOLDEN HOUR : Part.6] 1:1 VIDEO CALL FANSIGN EVENT OPEN🎉\n\n🔗https://t.co/hnZUVFGI62\n\n👉프롬스토어 단독 포토카드 8종 중 1종 증정 (후드볼콕 ver.)\n\n🖤당첨자 추첨, 사인 폴라로이드\n🖤당첨자 추첨, 스페셜 3분 영상통화\n\n📆 ~ 12.18 11:59 (KST)",
+   "images": [
+    "https://pbs.twimg.com/media/HZjmkIoaoAARbLx.jpg",
+    "https://pbs.twimg.com/media/HZjmkIrbMAAEIqr.jpg",
+    "https://pbs.twimg.com/media/HZjmkIpaYAAaVMV.jpg"
+   ],
+   "published": "2026-12-16T02:00:01Z",
+   "category": "event",
+   "members": [],
+   "events": [
+    {
+     "label": "Fromm Store GOLDEN HOUR: Part.6 1:1 video call fansign entry deadline",
+     "start": "2026-12-18T02:59:00Z",
+     "end": null,
+     "has_time": true
+    }
+   ],
+   "title_en": "Golden Hour: Part.6 1:1 Video Call Fansign Event Opens at Fromm Store",
+   "summary_en": "Fromm Store is holding a 1:1 video call fansign event for ATEEZ's 15th mini album GOLDEN HOUR: Part.6. Buyers can win a signed Polaroid or a special 3-minute video call through a lucky draw, and a Fromm Store exclusive photocard (Hoodie Vol. Cock ver.) is included, with entries closing December 18 at 11:59 KST.",
+   "ai": "en",
+   "category_label": "Events & Collabs",
+   "fetched": "2026-12-16T03:17:00Z",
+   "img_hash": [
+    "6539ddd58c0b1b4c",
+    "9191999181858181",
+    "3371e0e8f0b4cccc"
+   ],
+   "topic": "tcd57603c36"
+  },
+  {
+   "id": "news:ateezeuropeantoursellsoutupentersbillboardforfourthweek",
+   "source": "news",
+   "platform": "News",
+   "account": "DIPE.CO.KR",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9VTm1MUGl4LUhNWGxyU2xUcG9KRnFPY083SWRUZnhfbVV2SW54QmFBbzRxNmNsWTBzRDZxa0I0c0ktM2xa?oc=5",
+   "title": "ATEEZ, European Tour Sells Out…'UP' Enters Billboard for Fourth Week",
+   "text": "ATEEZ, European Tour Sells Out…'UP' Enters Billboard for Fourth Week DIPE.CO.KR",
+   "images": [],
+   "published": "2026-12-16T01:39:00Z",
+   "category": "tour",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ's European Tour Sells Out as 'UP' Enters Billboard for Fourth Week",
+   "summary_en": "ATEEZ's European tour dates have sold out, and their song 'UP' has stayed on the Billboard chart for a fourth consecutive week.",
+   "ai": "en",
+   "category_label": "Concert/Tour",
+   "fetched": "2026-12-16T03:17:00Z",
+   "img_hash": [],
+   "topic": "t386fde1f3c"
+  },
+  {
+   "id": "news:리센느bts에이티즈제치고12월아이돌그룹파워1위",
+   "source": "news",
+   "platform": "News",
+   "account": "싱글리스트",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EWDRhZk9mS0FuXzJhaHRWa1JyUE1JMDJYTHpUbDg3eE5DampmMVBWQnFNa3NIbHZtWEZFbFFuVDVPeVpuRDFRTVhlRDVCY1cydWk0eHJaNmlJbXFwWHlRUmhKeTBsQQ?oc=5",
+   "title": "리센느, BTS·에이티즈 제치고 12월 아이돌그룹 파워 1위",
+   "text": "리센느, BTS·에이티즈 제치고 12월 아이돌그룹 파워 1위 싱글리스트",
+   "images": [],
+   "published": "2026-12-15T22:49:48Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "RIIZE Tops December Idol Group Power Ranking, Ahead of BTS and ATEEZ",
+   "summary_en": "RIIZE took first place in the December idol group power ranking, placing above BTS and ATEEZ.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-16T03:17:00Z",
+   "img_hash": [],
+   "topic": "tca7624b581"
+  },
+  {
+   "id": "news:mylovelyminsangthischristmasseasonateezkpopfancallyeosangyeosangtiktok",
+   "source": "news",
+   "platform": "News",
+   "account": "Howl.Link",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE40c0xPTjNJWHpRV2p4TTF3bjdDZlJSTzgyaFNrcWNpVmJybkZ0U3JDNU9KUTJ2cllLTWpN?oc=5",
+   "title": "my lovely minsang this Christmas season #ateez #kpop #fancall #yeosang... | Yeosang | TikTok",
+   "text": "my lovely minsang this Christmas season #ateez #kpop #fancall #yeosang... | Yeosang | TikTok Howl.Link",
+   "images": [],
+   "published": "2026-12-15T15:49:54Z",
+   "category": "sns",
+   "members": [
+    "Yeosang"
+   ],
+   "events": [],
+   "title_en": "Yeosang Shares a Christmas-Season TikTok Tagged #fancall",
+   "summary_en": "Yeosang posted a TikTok video for the Christmas season, tagged with #ateez, #kpop, and #fancall.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-16T03:17:00Z",
+   "img_hash": [],
+   "topic": "td99c493b07"
+  },
   {
    "id": "x:2132846895970369609",
    "source": "x",
