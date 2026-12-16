@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:17:01Z",
+ "updated": "2026-12-16T14:14:02Z",
  "events": [
   {
    "label": "ATEEZ 2027 SEASON'S GREETINGS pre-orders (UNIVERSAL MUSIC STORE)",
@@ -954,6 +954,17 @@
    "members": []
   },
   {
+   "label": "Fromm one-on-one video call sale ends",
+   "start": "2026-12-18T02:59:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2133102807683117339",
+   "title": "Fromm one-on-one ATEEZ video call sale closes Dec 18, call on Dec 23",
+   "url": "https://x.com/fansign_info/status/2133102807683117339",
+   "category": "event",
+   "members": []
+  },
+  {
    "label": "Fromm Store GOLDEN HOUR: Part.6 1:1 video call fansign entry deadline",
    "start": "2026-12-18T02:59:00Z",
    "end": null,
@@ -973,6 +984,17 @@
    "title": "ATEEZ 2027 World Tour [ZERO TO ALL] Japan dates announced, WOWOW presale opens Dec 18",
    "url": "https://x.com/wowow_mj/status/2132672000523153830",
    "category": "tour",
+   "members": []
+  },
+  {
+   "label": "Fromm one-on-one video call results announced",
+   "start": "2026-12-18T09:00:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2133102807683117339",
+   "title": "Fromm one-on-one ATEEZ video call sale closes Dec 18, call on Dec 23",
+   "url": "https://x.com/fansign_info/status/2133102807683117339",
+   "category": "event",
    "members": []
   },
   {
@@ -1074,6 +1096,17 @@
    "members": []
   },
   {
+   "label": "Fromm one-on-one video call",
+   "start": "2026-12-22T15:00:00Z",
+   "end": null,
+   "has_time": false,
+   "item_id": "x:2133102807683117339",
+   "title": "Fromm one-on-one ATEEZ video call sale closes Dec 18, call on Dec 23",
+   "url": "https://x.com/fansign_info/status/2133102807683117339",
+   "category": "event",
+   "members": []
+  },
+  {
    "label": "ATEEZ video call signing event",
    "start": "2026-12-22T15:00:00Z",
    "end": null,
@@ -1139,6 +1172,21 @@
    "category": "merch",
    "members": [
     "San"
+   ]
+  },
+  {
+   "label": "9트쫑 Episode 2 'Team Project Despair' release",
+   "start": "2026-12-30T10:00:00Z",
+   "end": null,
+   "has_time": true,
+   "item_id": "x:2133183323971412245",
+   "title": "9트쫑 episode 2 'Team Project Despair' set to drop December 30",
+   "url": "https://x.com/ATEEZUD/status/2133183323971412245",
+   "category": "video",
+   "members": [
+    "San",
+    "Wooyoung",
+    "Jongho"
    ]
   },
   {
