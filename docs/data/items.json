@@ -1,6 +1,53 @@
 {
- "updated": "2026-12-17T00:00:03Z",
+ "updated": "2026-12-17T05:45:50Z",
  "items": [
+  {
+   "id": "news:ateezinyourfantasy2025",
+   "source": "news",
+   "platform": "News",
+   "account": "IMDb",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fdjhnQkg3UlZYaXFHejdicGdLc2czZ3BGV2I0dmxFYUVJdGJwejhaNUk5TEk3dzlHajNDRFpQRVhtZm85dGw3OWFXZXZzbUJHTHNvU2RUc19xRW9oa3FOSEk1M054ekFLNVRONnE1RDBnM2hJ?oc=5",
+   "title": "Ateez: In Your Fantasy (2025)",
+   "text": "Ateez: In Your Fantasy (2025) IMDb",
+   "images": [],
+   "published": "2026-12-16T17:48:07Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ: In Your Fantasy (2025) listed on IMDb",
+   "summary_en": "IMDb has posted a news entry for ATEEZ: In Your Fantasy (2025). The item gives no further details about the title.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-17T05:45:50Z",
+   "img_hash": [],
+   "topic": "t4fe947e975"
+  },
+  {
+   "id": "news:ateezwooyoungvượtquasantrởthànhmcchínhthậmchícònsảnxuấtáohoodiebiếnđi9tzzong",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nQm8yMVBDd1laaC1tMW5pa2U4RWhmOEwwMTBlZjZWRUlvMUkyS1dwMW1NMllWMS1EYjRoYmh1LWdoV3ctZjJUQ2Y0aFJjc2l2RjQwcjdNS2txU3E4LUo1bVZUQkxWN05tN2NoM3ZudVZQaGExSDRJ?oc=5",
+   "title": "ATEEZ Woo-young vượt qua San trở thành MC chính.. Thậm chí còn sản xuất áo hoodie 'Biến đi'?[9Tzzong]",
+   "text": "ATEEZ Woo-young vượt qua San trở thành MC chính.. Thậm chí còn sản xuất áo hoodie 'Biến đi'?[9Tzzong] 스타뉴스",
+   "images": [],
+   "published": "2026-12-16T16:44:28Z",
+   "category": "press",
+   "members": [
+    "Wooyoung",
+    "San"
+   ],
+   "events": [],
+   "title_en": "Wooyoung reportedly overtakes San as main MC and may have made a 'Biến đi' hoodie",
+   "summary_en": "Star News reports that Wooyoung has surpassed San to become a main MC, and that he may even have produced a hoodie called 'Biến đi'.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-17T05:45:50Z",
+   "img_hash": [],
+   "topic": "t38ae778a8c"
+  },
   {
    "id": "news:video20bestkpopmusicvideosof2026btslisaandateezleadayearofcinematichitsandrecord",
    "source": "news",
@@ -716,6 +763,30 @@
     "e6622bb6fcdc7c3a"
    ],
    "topic": "t5d4dcdabdc"
+  },
+  {
+   "id": "news:youtubernhậtbảnthànhviênateezchoisanbịphânbiệtchủngtộcsaukhigâytranhcãilénlútxóa",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ya19TeGsySlhoZW05MlM4SWx5VXZHY2c4ekdWT21FTUViQWRGYURBMW5yekJtRGl6Zy1LcHBnS2NxcjBMUDVDVUpCWm1wRkJDS2xxQ0poZGtBSEU0dFJwdV91WDJ3d2U3SWt4dFZ5U3JVbnVNTjZHSQ?oc=5",
+   "title": "Youtuber Nhật Bản, thành viên ATEEZ Choi San bị phân biệt chủng tộc..sau khi gây tranh cãi, lén lút 'xóa'",
+   "text": "Youtuber Nhật Bản, thành viên ATEEZ Choi San bị phân biệt chủng tộc..sau khi gây tranh cãi, lén lút 'xóa' 스타뉴스",
+   "images": [],
+   "published": "2026-12-16T08:30:22Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "Japanese YouTuber's remarks about San spark racism controversy, content quietly deleted",
+   "summary_en": "A Japanese YouTuber faced backlash for remarks about ATEEZ's Choi San that were described as racial discrimination. The YouTuber reportedly deleted the content quietly after the controversy.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-17T05:45:50Z",
+   "img_hash": [],
+   "topic": "t1b2793f5bc"
   },
   {
    "id": "x:2133113672746823999",
