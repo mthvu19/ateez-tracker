@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-16T17:56:15Z",
+ "updated": "2026-12-17T00:00:03Z",
  "items": [
+  {
+   "id": "news:video20bestkpopmusicvideosof2026btslisaandateezleadayearofcinematichitsandrecord",
+   "source": "news",
+   "platform": "News",
+   "account": "International Business Times Australia",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qS0JVblNiMnN4c2NJcmNGNEM1WDlGeUc4MWlhX29rOUhCUURQT19HRGxJRHdNb3NUNTE3M2UtX0ZueDNUUW1NUTNXWFRQeVB2NU5LSlVMYTByLTVrZTdVeFYydmhmeUFuMnFfVkFlUQ?oc=5",
+   "title": "(VIDEO) 20 Best K-pop Music Videos Of 2026: BTS, Lisa And ATEEZ Lead A Year Of Cinematic Hits And Record Views",
+   "text": "(VIDEO) 20 Best K-pop Music Videos Of 2026: BTS, Lisa And ATEEZ Lead A Year Of Cinematic Hits And Record Views International Business Times Australia",
+   "images": [],
+   "published": "2026-12-16T16:13:57Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ Among Best K-pop Music Videos of 2026 Alongside BTS and Lisa",
+   "summary_en": "International Business Times Australia lists ATEEZ among the 20 best K-pop music videos of 2026, alongside BTS and Lisa, highlighting the year's cinematic hits and record views.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-17T00:00:03Z",
+   "img_hash": [],
+   "topic": "tecfc39a3ba"
+  },
   {
    "id": "news:에이티즈우영산밀어내고메인mc등극꺼져후드티까지제작9트쫑",
    "source": "news",
@@ -596,6 +618,56 @@
     "aa1b1390980c4d6d"
    ],
    "topic": "t93b7378dbb"
+  },
+  {
+   "id": "news:ateezssansparksmajorcontroversywithhisnewinstagrampost",
+   "source": "news",
+   "platform": "News",
+   "account": "Koreaboo",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBSUjkyR3NOXzB3WkZzbDczRzVfaEhBTlFoRUllWVBxNDFqeVNIM3Y4ZHRYN0JuaTJXamtmRHFLWUdpNTlJc2t0Rmt4OEJVdmJuZzFwWkwza1hBRVhTb1k5SGlvZmVKTUQ5Y09OaGVXTklWdUo3MFE?oc=5",
+   "title": "ATEEZ’s San Sparks Major Controversy With His New Instagram Post",
+   "text": "ATEEZ’s San Sparks Major Controversy With His New Instagram Post Koreaboo",
+   "images": [],
+   "published": "2026-12-16T09:05:11Z",
+   "category": "sns",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San Sparks Major Controversy With His New Instagram Post",
+   "summary_en": "Koreaboo reports that San has sparked a major controversy with his latest Instagram post. The headline does not give details of the post or the reaction.",
+   "ai": "en",
+   "category_label": "SNS",
+   "fetched": "2026-12-17T00:00:03Z",
+   "img_hash": [],
+   "topic": "t5ca528e4b9"
+  },
+  {
+   "id": "news:ateezsseonghwamingiandwooyoungposeat2026asiaartistawardsstarvideo",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFByMk1KS18wU3RSOVc3SjVCUWtNU285QURrc3RqT1FoRjhYNUJvNlNYRmdRd1NjallqdmwwRjhwQkhMV0hxdTNrNVVpbV8wV3BoOXNlcTFacUJ2TThYME9STnpmMHFqa0N1cFo5ZC1hR1VVOGdkcFN2SA?oc=5",
+   "title": "ATEEZ's Seonghwa, Mingi and Wooyoung Pose at 2026 Asia Artist Awards [Star Video]",
+   "text": "ATEEZ's Seonghwa, Mingi and Wooyoung Pose at 2026 Asia Artist Awards [Star Video] 스타뉴스",
+   "images": [],
+   "published": "2026-12-16T08:40:26Z",
+   "category": "press",
+   "members": [
+    "Seonghwa",
+    "Mingi",
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Seonghwa, Mingi and Wooyoung Pose at 2026 Asia Artist Awards",
+   "summary_en": "Seonghwa, Mingi and Wooyoung were photographed posing at the 2026 Asia Artist Awards, as shown in a Star News video.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-17T00:00:03Z",
+   "img_hash": [],
+   "topic": "ta93ddccb58"
   },
   {
    "id": "x:2133119799228321864",
