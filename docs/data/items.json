@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-17T09:40:53Z",
+ "updated": "2026-12-17T12:55:59Z",
  "items": [
+  {
+   "id": "yt:ycXOH2b32sQ",
+   "source": "youtube",
+   "platform": "YouTube",
+   "account": "ATEEZ",
+   "tier": "official",
+   "url": "https://www.youtube.com/watch?v=ycXOH2b32sQ",
+   "title": "ATEEZ(에이티즈) log_logbook#244",
+   "text": "▶ ATEEZ Official Platform:\nhttp://ateez.kqent.com\n▶ ATEEZ Official X:\nhttps://twitter.com/ATEEZofficial\n▶ ATEEZ Official Instagram:\nhttps://instagram.com/ATEEZ_official_\n▶ ATEEZ Official TikTok:\nhttps://www.tiktok.com/@ateez_official_\n▶ ATEEZ Official Facebook:\nhttps://facebook.com/ATEEZofficial\n\n#ATEEZ #에이티즈 #ATEEZ_log",
+   "images": [
+    "https://i2.ytimg.com/vi/ycXOH2b32sQ/hqdefault.jpg"
+   ],
+   "published": "2026-12-17T10:00:23Z",
+   "category": "video",
+   "members": [],
+   "events": [],
+   "title_en": "New ATEEZ log_logbook #244 video is up on YouTube",
+   "summary_en": "The group's YouTube channel has posted log_logbook #244. The description contains only links to ATEEZ's official X, Instagram, TikTok, Facebook, and platform pages.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-17T12:55:59Z",
+   "topic": "t07281dc440"
+  },
   {
    "id": "news:ateezinyourfantasy2025",
    "source": "news",
@@ -1226,28 +1249,6 @@
     "3371e0e8f0b4cccc"
    ],
    "topic": "tcd57603c36"
-  },
-  {
-   "id": "news:ateezeuropeantoursellsoutupentersbillboardforfourthweek",
-   "source": "news",
-   "platform": "News",
-   "account": "DIPE.CO.KR",
-   "tier": "news",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9VTm1MUGl4LUhNWGxyU2xUcG9KRnFPY083SWRUZnhfbVV2SW54QmFBbzRxNmNsWTBzRDZxa0I0c0ktM2xa?oc=5",
-   "title": "ATEEZ, European Tour Sells Out…'UP' Enters Billboard for Fourth Week",
-   "text": "ATEEZ, European Tour Sells Out…'UP' Enters Billboard for Fourth Week DIPE.CO.KR",
-   "images": [],
-   "published": "2026-12-16T01:39:00Z",
-   "category": "tour",
-   "members": [],
-   "events": [],
-   "title_en": "ATEEZ's European Tour Sells Out as 'UP' Enters Billboard for Fourth Week",
-   "summary_en": "ATEEZ's European tour dates have sold out, and their song 'UP' has stayed on the Billboard chart for a fourth consecutive week.",
-   "ai": "en",
-   "category_label": "Concert/Tour",
-   "fetched": "2026-12-16T03:17:00Z",
-   "img_hash": [],
-   "topic": "t386fde1f3c"
   },
   {
    "id": "news:ateezgoesbacktotheconfession",
