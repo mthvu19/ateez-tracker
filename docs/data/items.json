@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-18T02:15:42Z",
+ "updated": "2026-12-18T08:18:31Z",
  "items": [
+  {
+   "id": "news:comedianshimjinhwapraisesateezssanafterradiostarappearance",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rTWdBbF9JNkc5dERrdGpaek1GdllBOHAzaDJSVkNFM1hOdFVSMXk3eFhVSU92Q250bVJJOXpQWGdQdC0yUGZsNUJJTHdjbktxTHRFR0dOc2VFYzEwNkdfbEx0MFcxUUNaeUhLcWpvVVdmTkFSNnFF?oc=5",
+   "title": "Comedian Shim Jin-hwa Praises ATEEZ's San After \"Radio Star\" Appearance",
+   "text": "Comedian Shim Jin-hwa Praises ATEEZ's San After \"Radio Star\" Appearance 스타뉴스",
+   "images": [],
+   "published": "2026-12-18T05:02:05Z",
+   "category": "press",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "Comedian Shim Jin-hwa Praises ATEEZ's San After Radio Star Appearance",
+   "summary_en": "Comedian Shim Jin-hwa has praised ATEEZ's San following his appearance on the variety show Radio Star.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-18T08:18:31Z",
+   "img_hash": [],
+   "topic": "taa9a784b16"
+  },
+  {
+   "id": "news:영상클립가슴춤하나로여심사로잡은에이티즈최산4년간13kg증량한이유",
+   "source": "news",
+   "platform": "News",
+   "account": "뉴스워커",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FMWp5OVBTV3RCaHJsazU3S2tyb2hvMnJHaXU4V1FzVVFYTG9CaGxCZ21JMEZsTDAzZTY3QkEwMUp6N2gycDNjdmxmajdMUW1SYkU0YWtQUHV0OGN5UTlSUW5LRnZ2b182bDQxZ29VbGbSAXRBVV95cUxQQ3ZSeG1VYVFHN25lbk5EUFQyRUVtT0V2Rmg0N1ExV2RFM3BRMkx4dlhpdExLZ0pKd2s0RDZ6YTNGS1lpZ2dKcDloR05halk4WHlLWEhwdnZJbnhGejFYSFhNbFJyMndhY3JLMmQyRzR4WmxzZA?oc=5",
+   "title": "[영상클립] 가슴춤 하나로 여심 사로잡은 에이티즈 최산…4년간 13kg 증량한 이유",
+   "text": "[영상클립] 가슴춤 하나로 여심 사로잡은 에이티즈 최산…4년간 13kg 증량한 이유 뉴스워커",
+   "images": [],
+   "published": "2026-12-18T04:58:46Z",
+   "category": "video",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "ATEEZ's San Wins Hearts With Chest Dance and Explains 13kg Weight Gain",
+   "summary_en": "A video clip highlights ATEEZ's San, who has won fans over with his chest dance, and reports on why he gained 13kg over four years.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-18T08:18:31Z",
+   "img_hash": [],
+   "topic": "tb08c346428"
+  },
   {
    "id": "news:exclusiveactorheosungtaehopestomeetateezswooyoungat2026aaaaaa2026interview",
    "source": "news",
@@ -24,6 +72,30 @@
    "fetched": "2026-12-18T02:15:42Z",
    "img_hash": [],
    "topic": "t691581f32e"
+  },
+  {
+   "id": "news:sansribbonpullupseenfrombehind",
+   "source": "news",
+   "platform": "News",
+   "account": "PAP Magazine",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZV9pTkpvX3VkaDhmbVlNdjFrcE16dDhRS2E2blRqLWV3WE1MVkZaak1xLUZub1JKcFdrOUhrUGdOQng1c29TdWdsMWU4NkpWZVpkdTJleXNyU0p4SzROaTNqcy1XeDBuajZpLUkwaTBSZjJaX2paak5QZl9uaDRZM09R?oc=5",
+   "title": "San's Ribbon Pull-Up, Seen From Behind",
+   "text": "San's Ribbon Pull-Up, Seen From Behind PAP Magazine",
+   "images": [],
+   "published": "2026-12-18T00:00:00Z",
+   "category": "video",
+   "members": [
+    "San"
+   ],
+   "events": [],
+   "title_en": "San's Ribbon Pull-Up, Seen From Behind",
+   "summary_en": "A video shows ATEEZ's San doing a pull-up with a ribbon, filmed from behind.",
+   "ai": "en",
+   "category_label": "Video",
+   "fetched": "2026-12-18T08:18:31Z",
+   "img_hash": [],
+   "topic": "tb5312eecbf"
   },
   {
    "id": "yt:ycXOH2b32sQ",
