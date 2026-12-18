@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-17T22:47:28Z",
+ "updated": "2026-12-18T02:15:42Z",
  "items": [
+  {
+   "id": "news:exclusiveactorheosungtaehopestomeetateezswooyoungat2026aaaaaa2026interview",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92VERqWVJpYTFoZWtNOFMzQ3lFNEJnTTB6STR0dGJaZ1o1QzIwNVFxeWpHR0EtM3R5UkxXZmpDN2RDeG5fYW02emdXMHVfRGRwNVc2eDJ2WHlrR21LQ2I1aFMxclpFSGhDVmRsVG15T1JERVR1Q21N?oc=5",
+   "title": "Exclusive Actor Heo Sung-tae Hopes to Meet ATEEZ's Wooyoung at 2026 AAA [AAA 2026 Interview]",
+   "text": "Exclusive Actor Heo Sung-tae Hopes to Meet ATEEZ's Wooyoung at 2026 AAA [AAA 2026 Interview] 스타뉴스",
+   "images": [],
+   "published": "2026-12-18T01:45:24Z",
+   "category": "press",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "Actor Heo Sung-tae Hopes to Meet ATEEZ's Wooyoung at 2026 AAA",
+   "summary_en": "In an exclusive AAA 2026 interview, actor Heo Sung-tae said he hopes to meet ATEEZ's Wooyoung.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-18T02:15:42Z",
+   "img_hash": [],
+   "topic": "t691581f32e"
+  },
   {
    "id": "yt:ycXOH2b32sQ",
    "source": "youtube",
@@ -1214,6 +1238,28 @@
    "topic": "t5d4dcdabdc"
   },
   {
+   "id": "news:rescenetopbtsandateezagainindecemberidolgroupbrandrankings",
+   "source": "news",
+   "platform": "News",
+   "account": "allkpop",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVnhnU2JwWkJiSFdOSHJKNVdhMGFXMVRWV2gzNEh3X2JMeVZZYWVvcW8zQl9ORFVSb2hSb1RVSFdobFBLTnNFM2J2dDBPUF9NaW03X3Fpb01wczk0RUczX0pRNlRaUS1ZYzlfNE03WURZZVhfa0hhU2p6REZJWThlRUZCNXBMc2JBU1ZBbEVtVHBFN3hvaktHcDFkUkYzQ2U0WTV2Y0dPN0I3VGhfYUE?oc=5",
+   "title": "RESCENE top BTS and ATEEZ again in December idol group brand rankings",
+   "text": "RESCENE top BTS and ATEEZ again in December idol group brand rankings allkpop",
+   "images": [],
+   "published": "2026-12-16T07:00:52Z",
+   "category": "charts",
+   "members": [],
+   "events": [],
+   "title_en": "RESCENE Tops December Idol Group Brand Rankings Again, Ahead of BTS and ATEEZ",
+   "summary_en": "RESCENE placed first again in the December idol group brand rankings, ahead of BTS and ATEEZ.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-18T02:15:42Z",
+   "img_hash": [],
+   "topic": "t4434651419"
+  },
+  {
    "id": "x:2133019281918931317",
    "source": "x",
    "platform": "X",
@@ -1315,28 +1361,6 @@
    "fetched": "2026-12-16T03:17:00Z",
    "img_hash": [],
    "topic": "tca7624b581"
-  },
-  {
-   "id": "news:rescenetopsdecemberidolgroupbrandrankingsaheadofbtsandateez",
-   "source": "news",
-   "platform": "News",
-   "account": "스타뉴스",
-   "tier": "news",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrbnJBNURLb2hzTFJ6aHAwQ3pZdTNTUDhHUmtlZnVha2d0WE0wcUpnWnlqNlhiaHZTdUN0T1p4dFBjSWw0alJmU1dBYXowQkI3WENDajZhTmlHUF81RV8teG13WlA4dmtHb05TS2FFdE1oOXFPenN5Vg?oc=5",
-   "title": "RESCENE Tops December Idol Group Brand Rankings Ahead of BTS and ATEEZ",
-   "text": "RESCENE Tops December Idol Group Brand Rankings Ahead of BTS and ATEEZ 스타뉴스",
-   "images": [],
-   "published": "2026-12-15T22:36:49Z",
-   "category": "charts",
-   "members": [],
-   "events": [],
-   "title_en": "RESCENE Tops December Idol Group Brand Rankings Ahead of BTS and ATEEZ",
-   "summary_en": "RESCENE took first place in the December idol group brand reputation rankings, ahead of BTS and ATEEZ.",
-   "ai": "en",
-   "category_label": "Charts & Records",
-   "fetched": "2026-12-16T06:58:15Z",
-   "img_hash": [],
-   "topic": "t1ed0b7d5ed"
   },
   {
    "id": "news:mylovelyminsangthischristmasseasonateezkpopfancallyeosangyeosangtiktok",
