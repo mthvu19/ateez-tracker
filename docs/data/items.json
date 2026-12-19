@@ -1,6 +1,52 @@
 {
- "updated": "2026-12-18T20:30:01Z",
+ "updated": "2026-12-19T00:26:39Z",
  "items": [
+  {
+   "id": "news:btsjimintakesno1againbeatinggot7sjinyoungandateezswooyoung",
+   "source": "news",
+   "platform": "News",
+   "account": "매일경제",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ONFBaclFBOF9IbThfMzlDQ280alJ4c3dNSjhkSGVtRVYtdEEzOWN4MUQ0M2NvYkRPbnZsaEkyUnRFanZsM2x2OUJPd281aHVsWTFKOFpB?oc=5",
+   "title": "BTS' Jimin Takes No. 1 Again, Beating GOT7's JIN YOUNG and ATEEZ's Wooyoung",
+   "text": "BTS' Jimin Takes No. 1 Again, Beating GOT7's JIN YOUNG and ATEEZ's Wooyoung 매일경제",
+   "images": [],
+   "published": "2026-12-18T23:49:11Z",
+   "category": "charts",
+   "members": [
+    "Wooyoung"
+   ],
+   "events": [],
+   "title_en": "BTS' Jimin Takes No. 1 Again, Ahead of GOT7's JINYOUNG and ATEEZ's Wooyoung",
+   "summary_en": "BTS member Jimin reclaimed the top spot in a ranking, beating GOT7's JINYOUNG and ATEEZ's Wooyoung. The report was published by Maeil Business Newspaper.",
+   "ai": "en",
+   "category_label": "Charts & Records",
+   "fetched": "2026-12-19T00:26:39Z",
+   "img_hash": [],
+   "topic": "t88fa15d76a"
+  },
+  {
+   "id": "news:ateezsharedreamvacationsafter3comebacksataaa2026aaa2026behindthescenes",
+   "source": "news",
+   "platform": "News",
+   "account": "스타뉴스",
+   "tier": "news",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9oaWFYSGxac3JFTXFpTUJDeHJDdHRPRDk2SE9NbEM4a1VQdTFWS29DcjRxT1BOSWlkT0Q3elJYNlNBRlc5cjdBcWZKcVlCWXlULXFVUVZ4VXhXanB3aDNJY3V6aHhCSnNlVE55dDQyUWpOOVVfNWNZaw?oc=5",
+   "title": "ATEEZ Share Dream Vacations After 3 Comebacks at AAA 2026 [AAA 2026 Behind the Scenes]",
+   "text": "ATEEZ Share Dream Vacations After 3 Comebacks at AAA 2026 [AAA 2026 Behind the Scenes] 스타뉴스",
+   "images": [],
+   "published": "2026-12-18T22:30:39Z",
+   "category": "press",
+   "members": [],
+   "events": [],
+   "title_en": "ATEEZ Share Dream Vacation Plans in AAA 2026 Behind-the-Scenes Feature",
+   "summary_en": "In a behind-the-scenes feature from AAA 2026, ATEEZ talked about their dream vacations after three comebacks. The interview was published by Star News.",
+   "ai": "en",
+   "category_label": "Press",
+   "fetched": "2026-12-19T00:26:39Z",
+   "img_hash": [],
+   "topic": "t47376e8fc0"
+  },
   {
    "id": "news:에이티즈우영세로직캠4kupateezwooyoungfancammma2026",
    "source": "news",
